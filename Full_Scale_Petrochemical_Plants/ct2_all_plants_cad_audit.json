@@ -1,0 +1,3088 @@
+{
+  "CT2_Plant01_Crude_Refining_Complex": {
+    "slug": "CT2_Plant01_Crude_Refining_Complex",
+    "title": "Plant 01 (1:1 m): Crude Oil Primary Refining Complex",
+    "exam_part": "Part I (SR-C01..C04, SR-C13) & Part II (SB-C01..C07)",
+    "elapsed_sec": 630.51,
+    "scale_meta": {
+      "scale": "1:1 meters",
+      "operator_height_m": 1.75,
+      "grid_step_m": 5.0
+    },
+    "modes": {
+      "Complete": {
+        "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.SLDASM",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.glb",
+        "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.obj",
+        "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.mtl",
+        "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.stl",
+        "sldasm_bytes": 1878615,
+        "step_bytes": 9389415,
+        "glb_bytes": 4534072,
+        "obj_bytes": 10104728,
+        "stl_bytes": 8303284,
+        "bodies": 980,
+        "vertices": 174852,
+        "faces": 166064
+      },
+      "HalfCut": {
+        "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.SLDASM",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.glb",
+        "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.obj",
+        "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.mtl",
+        "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.stl",
+        "sldasm_bytes": 2255705,
+        "step_bytes": 20037661,
+        "glb_bytes": 4271912,
+        "obj_bytes": 9249541,
+        "stl_bytes": 7274684,
+        "bodies": 1081,
+        "vertices": 163910,
+        "faces": 145492
+      }
+    },
+    "units_meta": [
+      {
+        "id": "U200_Electric_Desalter",
+        "name": "V-101 Electric Desalter & P-101 Pump",
+        "pfd": "SR-PFD-05 / DWG-01",
+        "conditions": "OD 3.6 x 12 m | 20-30 kV AC | 90 C | 4-8% wash water",
+        "halfcut_inside": "Upper HV Gold Grid, Lower Ground Grid, Brine/Crude interface & P-101 Wash Pump",
+        "keywords": "Dipole coalescence (v prop d^2), MgCl2/CaCl2 HCl prevention, <0.5 hr, 0.01 kWh/bbl"
+      },
+      {
+        "id": "U300_LoboEvans_Furnace",
+        "name": "F-101 Lobo-Evans Box Pipe Still Furnace",
+        "pfd": "SR-PFD-06 / DWG-02",
+        "conditions": "11.3 x 6.4 x 8.5 m firebox + 35 m stack | V1 Tout = 369.37 C",
+        "halfcut_inside": "Twin-radiant chambers, twin bridge walls, 6 roof radiant tubes & 3x3 convection bank",
+        "keywords": "Row 1 absorbs 65-70% Q_rad, bridge wall, R = 100 / (1 + G*sqrt(Q/(alpha*Ac))/14200)"
+      },
+      {
+        "id": "U400_CDU_Column_Strippers",
+        "name": "T-101 CDU (42 m) & Side Strippers",
+        "pfd": "SR-PFD-03 / DWG-03",
+        "conditions": "OD 4.0 x 42 m | 1.2 atm | Flash 350 C | V-102 + P-102 loop",
+        "halfcut_inside": "10 sieve trays + downcomers, live bottom steam sparger (NO bottom reboiler), Kero/Diesel strippers",
+        "keywords": "C1-C4 (<35 C), Naphtha (35-180 C), Kero (170-250 C), Diesel (240-350 C), RCO (>350 C)"
+      },
+      {
+        "id": "U500_VDU_Vacuum_ToJets",
+        "name": "T-102 VDU ('To Jets', OD 8.46 m = 2.115x CDU)",
+        "pfd": "SR-PFD-07 / DWG-04",
+        "conditions": "OD 8.46 x 26 m | 30-40 mmHg | E-101/102 PA Coolers | J-101 Jets",
+        "halfcut_inside": "Structured packing beds, OD 3.0 m narrow boot, Upper/Lower PA coolers & 2-stage steam ejector",
+        "keywords": "Structured packing lower dP, narrow boot curbs coking, Top 'To Jets' ejectors + barometric V-103"
+      },
+      {
+        "id": "U600_Naphtha_Stabilizer",
+        "name": "V-104 & T-103..T-106 Stabilizer Train",
+        "pfd": "SB-PFD-02 Panel A",
+        "conditions": "GP -> PS -> PA -> SA -> Stripper -> Debutaniser -> Depropaniser",
+        "halfcut_inside": "Multi-stage tray absorption, lean/rich oil C3/C4 recovery & C5+ RVP stabilization",
+        "keywords": "GP -> PS -> PA -> SA -> Stripper -> Debutaniser -> Depropaniser exact sequence"
+      }
+    ],
+    "flow_paths": [
+      {
+        "name": "Raw Crude -> V-101 -> F-101 -> T-101 CDU",
+        "color": "#d97706",
+        "pts": [
+          [
+            -49.0,
+            4.2,
+            -3.0
+          ],
+          [
+            -37.0,
+            4.2,
+            -3.0
+          ],
+          [
+            -24.65,
+            4.2,
+            -3.0
+          ],
+          [
+            -13.35,
+            5.2,
+            -3.0
+          ],
+          [
+            -2.0,
+            5.2,
+            -3.0
+          ]
+        ]
+      },
+      {
+        "name": "RCO Bottoms -> T-102 VDU -> J-101 Jets -> V-103",
+        "color": "#475569",
+        "pts": [
+          [
+            -2.0,
+            2.2,
+            -3.0
+          ],
+          [
+            8.5,
+            2.2,
+            -3.0
+          ],
+          [
+            16.5,
+            11.5,
+            -3.0
+          ],
+          [
+            16.5,
+            27.5,
+            -3.0
+          ],
+          [
+            23.0,
+            27.5,
+            -3.0
+          ],
+          [
+            24.0,
+            21.0,
+            7.5
+          ]
+        ]
+      },
+      {
+        "name": "CDU Ovhd -> V-102 -> P-102 -> V-104 -> Depropaniser",
+        "color": "#10b981",
+        "pts": [
+          [
+            -2.0,
+            41.0,
+            -3.0
+          ],
+          [
+            -2.0,
+            43.8,
+            7.4
+          ],
+          [
+            -2.0,
+            14.0,
+            7.5
+          ],
+          [
+            -2.0,
+            1.9,
+            12.0
+          ],
+          [
+            31.0,
+            4.5,
+            8.0
+          ],
+          [
+            30.5,
+            22.5,
+            -3.5
+          ],
+          [
+            35.0,
+            26.5,
+            -3.5
+          ],
+          [
+            39.8,
+            30.5,
+            -3.5
+          ],
+          [
+            37.0,
+            28.5,
+            7.5
+          ]
+        ]
+      }
+    ],
+    "labels_3d": [
+      {
+        "kind": "equipment",
+        "unit_id": "U100_Structural_PipeRack",
+        "tag": "1:1 REF",
+        "title": "Operator 1.75m + 10m Scale Rod",
+        "dims": "True 1:1 Meter Scale",
+        "cond": "Reference Height",
+        "pos": [
+          -47.2,
+          10.5,
+          14.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_Electric_Desalter",
+        "tag": "V-101",
+        "title": "Electric Desalter",
+        "dims": "OD 3.6 x 12 m",
+        "cond": "25 kV AC | 90 C",
+        "pos": [
+          -37.0,
+          9.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_Electric_Desalter",
+        "tag": "P-101",
+        "title": "Wash-Water Pump",
+        "dims": "4-8% Wash H2O",
+        "cond": "-> V-101",
+        "pos": [
+          -40.0,
+          2.2,
+          8.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U300_LoboEvans_Furnace",
+        "tag": "F-101",
+        "title": "Lobo-Evans Box Furnace",
+        "dims": "11.3 x 6.4 x 8.5 m + 35m Stack",
+        "cond": "369 C | Rad/Conv",
+        "pos": [
+          -19.0,
+          12.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U400_CDU_Column_Strippers",
+        "tag": "T-101",
+        "title": "CDU Atmospheric Tower",
+        "dims": "OD 4.0 x 42.0 m",
+        "cond": "1.2 atm | 5 Cuts",
+        "pos": [
+          -2.0,
+          43.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U400_CDU_Column_Strippers",
+        "tag": "T-101A/B",
+        "title": "Kero & Diesel Strippers",
+        "dims": "OD 1.6 x 9.5 m",
+        "cond": "Side Steam Strip",
+        "pos": [
+          4.8,
+          29.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U400_CDU_Column_Strippers",
+        "tag": "V-102 / P-102",
+        "title": "CDU Reflux Drum & Pump",
+        "dims": "OD 2.2 x 6.5 m",
+        "cond": "Overhead Loop",
+        "pos": [
+          -2.0,
+          16.5,
+          9.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_VDU_Vacuum_ToJets",
+        "tag": "T-102",
+        "title": "VDU ('To Jets' 2.115x D_ADU)",
+        "dims": "OD 8.46 x 26 m",
+        "cond": "35 mmHg | 395 C",
+        "pos": [
+          16.5,
+          28.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_VDU_Vacuum_ToJets",
+        "tag": "J-101 / V-103",
+        "title": "2-Stg Ejector & Barometric Drum",
+        "dims": "OD 1.3->2.5 m",
+        "cond": "Vacuum System",
+        "pos": [
+          22.5,
+          25.0,
+          4.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_VDU_Vacuum_ToJets",
+        "tag": "E-101 / E-102",
+        "title": "Upper/Lower PA Coolers",
+        "dims": "Pump-Around HX",
+        "cond": "Heat Recovery",
+        "pos": [
+          22.5,
+          13.5,
+          4.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U600_Naphtha_Stabilizer",
+        "tag": "V-104",
+        "title": "Gas Plant Separator",
+        "dims": "OD 2.2 x 6.0 m",
+        "cond": "Dry/Wet Feed",
+        "pos": [
+          31.0,
+          7.0,
+          8.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U600_Naphtha_Stabilizer",
+        "tag": "T-103..106",
+        "title": "PA -> Strip -> DeC4 -> DeC3",
+        "dims": "OD 2.0-2.4 x 22-30 m",
+        "cond": "LPG/RVP Split",
+        "pos": [
+          36.5,
+          31.0,
+          -3.5
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U200_Electric_Desalter",
+        "tag": "HV GRIDS",
+        "title": "25 kV Electrode & Brine Layer",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          -37.0,
+          4.8,
+          -2.5
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U300_LoboEvans_Furnace",
+        "tag": "BRIDGE WALL",
+        "title": "Radiant Tubes & 3x3 Conv Bank",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          -19.0,
+          5.2,
+          -2.0
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U400_CDU_Column_Strippers",
+        "tag": "TRAYS + SPARG",
+        "title": "10 Trays & Bottom Steam (No Reboiler)",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          -2.0,
+          18.0,
+          -2.0
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U500_VDU_Vacuum_ToJets",
+        "tag": "PACKING + BOOT",
+        "title": "Structured Packing & OD 3.0m Boot",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          16.5,
+          12.5,
+          -2.0
+        ]
+      },
+      {
+        "kind": "stream",
+        "unit_id": "U300_LoboEvans_Furnace",
+        "tag": "STREAM",
+        "title": "369 C Transfer Line ->",
+        "dims": "",
+        "cond": "",
+        "pos": [
+          -8.5,
+          6.2,
+          -3.0
+        ]
+      },
+      {
+        "kind": "stream",
+        "unit_id": "U500_VDU_Vacuum_ToJets",
+        "tag": "STREAM",
+        "title": "RCO (>350 C) -> VDU",
+        "dims": "",
+        "cond": "",
+        "pos": [
+          7.5,
+          3.5,
+          -3.0
+        ]
+      }
+    ],
+    "connectivity_audit": {
+      "slug": "CT2_Plant01_Crude_Refining_Complex",
+      "equipment_count": 18,
+      "pipe_count": 26,
+      "connected_equipment_count": 18,
+      "orphan_count": 0,
+      "orphans": [],
+      "errors": [],
+      "passed": true
+    },
+    "unit_records": {
+      "U100_Structural_PipeRack_Shared": {
+        "unit_id": "U100_Structural_PipeRack",
+        "stem": "U100_Structural_PipeRack_Shared",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U100_Structural_PipeRack_Shared.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U100_Structural_PipeRack_Shared.glb",
+        "bodies": 75,
+        "vertices": 7368,
+        "faces": 6244,
+        "nodes": 47,
+        "bbox": [
+          -53.0,
+          -0.5,
+          -22.5,
+          53.0,
+          24.0,
+          18.5
+        ]
+      },
+      "U700_Interconnecting_Piping_Shared": {
+        "unit_id": "U700_Interconnecting_Piping",
+        "stem": "U700_Interconnecting_Piping_Shared",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U700_Interconnecting_Piping_Shared.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U700_Interconnecting_Piping_Shared.glb",
+        "bodies": 148,
+        "vertices": 25012,
+        "faces": 23828,
+        "nodes": 82,
+        "bbox": [
+          -49.06480026245117,
+          0.5460000038146973,
+          -11.255999565124512,
+          26.8799991607666,
+          45.25600051879883,
+          12.380000114440918
+        ]
+      },
+      "U200_Electric_Desalter_Complete": {
+        "unit_id": "U200_Electric_Desalter",
+        "stem": "U200_Electric_Desalter_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_Complete.glb",
+        "bodies": 46,
+        "vertices": 8694,
+        "faces": 8256,
+        "nodes": 35,
+        "bbox": [
+          -44.529998779296875,
+          0.0,
+          -4.800000190734863,
+          -29.469999313354492,
+          8.600000381469727,
+          10.350000381469727
+        ]
+      },
+      "U200_Electric_Desalter_HalfCut": {
+        "unit_id": "U200_Electric_Desalter",
+        "stem": "U200_Electric_Desalter_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_HalfCut.glb",
+        "bodies": 58,
+        "vertices": 8670,
+        "faces": 7476,
+        "nodes": 47,
+        "bbox": [
+          -44.529998779296875,
+          0.0,
+          -4.800000190734863,
+          -29.469999313354492,
+          8.600000381469727,
+          10.350000381469727
+        ]
+      },
+      "U300_LoboEvans_Furnace_Complete": {
+        "unit_id": "U300_LoboEvans_Furnace",
+        "stem": "U300_LoboEvans_Furnace_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_Complete.glb",
+        "bodies": 27,
+        "vertices": 3028,
+        "faces": 2776,
+        "nodes": 27,
+        "bbox": [
+          -24.899999618530273,
+          0.0,
+          -6.400000095367432,
+          -13.100000381469727,
+          35.0,
+          0.4000000059604645
+        ]
+      },
+      "U300_LoboEvans_Furnace_HalfCut": {
+        "unit_id": "U300_LoboEvans_Furnace",
+        "stem": "U300_LoboEvans_Furnace_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_HalfCut.glb",
+        "bodies": 28,
+        "vertices": 3052,
+        "faces": 2788,
+        "nodes": 28,
+        "bbox": [
+          -24.899999618530273,
+          0.0,
+          -6.400000095367432,
+          -13.100000381469727,
+          35.0,
+          0.4000000059604645
+        ]
+      },
+      "U400_CDU_Column_Strippers_Complete": {
+        "unit_id": "U400_CDU_Column_Strippers",
+        "stem": "U400_CDU_Column_Strippers_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_Complete.glb",
+        "bodies": 225,
+        "vertices": 42574,
+        "faces": 40616,
+        "nodes": 153,
+        "bbox": [
+          -6.184999942779541,
+          0.0,
+          -5.239999771118164,
+          5.599999904632568,
+          44.107200622558594,
+          13.850000381469727
+        ]
+      },
+      "U400_CDU_Column_Strippers_HalfCut": {
+        "unit_id": "U400_CDU_Column_Strippers",
+        "stem": "U400_CDU_Column_Strippers_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_HalfCut.glb",
+        "bodies": 267,
+        "vertices": 41262,
+        "faces": 36220,
+        "nodes": 193,
+        "bbox": [
+          -6.184999942779541,
+          0.0,
+          -5.239999771118164,
+          5.599999904632568,
+          44.107200622558594,
+          13.850000381469727
+        ]
+      },
+      "U500_VDU_Vacuum_ToJets_Complete": {
+        "unit_id": "U500_VDU_Vacuum_ToJets",
+        "stem": "U500_VDU_Vacuum_ToJets_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_Complete.glb",
+        "bodies": 196,
+        "vertices": 37831,
+        "faces": 36288,
+        "nodes": 114,
+        "bbox": [
+          12.277156829833984,
+          0.0,
+          -7.230000019073486,
+          27.3125,
+          28.247499465942383,
+          8.75
+        ]
+      },
+      "U500_VDU_Vacuum_ToJets_HalfCut": {
+        "unit_id": "U500_VDU_Vacuum_ToJets",
+        "stem": "U500_VDU_Vacuum_ToJets_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_HalfCut.glb",
+        "bodies": 206,
+        "vertices": 33194,
+        "faces": 29788,
+        "nodes": 124,
+        "bbox": [
+          12.270000457763672,
+          0.0,
+          -7.230000019073486,
+          27.3125,
+          28.247499465942383,
+          8.125
+        ]
+      },
+      "U600_Naphtha_Stabilizer_Complete": {
+        "unit_id": "U600_Naphtha_Stabilizer",
+        "stem": "U600_Naphtha_Stabilizer_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_Complete.glb",
+        "bodies": 263,
+        "vertices": 50345,
+        "faces": 48056,
+        "nodes": 198,
+        "bbox": [
+          27.065000534057617,
+          0.0,
+          -4.843999862670898,
+          42.54600143432617,
+          31.404800415039062,
+          9.100000381469727
+        ]
+      },
+      "U600_Naphtha_Stabilizer_HalfCut": {
+        "unit_id": "U600_Naphtha_Stabilizer",
+        "stem": "U600_Naphtha_Stabilizer_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_HalfCut.glb",
+        "bodies": 299,
+        "vertices": 45352,
+        "faces": 39148,
+        "nodes": 234,
+        "bbox": [
+          27.065000534057617,
+          0.0,
+          -4.843999862670898,
+          42.54600143432617,
+          31.404800415039062,
+          8.619999885559082
+        ]
+      }
+    }
+  },
+  "CT2_Plant02_HeavyOil_FCC_Coker_Sweetening": {
+    "slug": "CT2_Plant02_HeavyOil_FCC_Coker_Sweetening",
+    "title": "Plant 02 (1:1 m): Heavy Oil Conversion (FCC, Visbreaker, Coker) & Sweetening",
+    "exam_part": "Part I (SR-C06, SR-C08, SR-C09, SR-C18) & Part II (SB-C08, SB-C09, SB-C15)",
+    "elapsed_sec": 533.02,
+    "scale_meta": {
+      "scale": "1:1 meters",
+      "operator_height_m": 1.75,
+      "grid_step_m": 5.0
+    },
+    "modes": {
+      "Complete": {
+        "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.SLDASM",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.glb",
+        "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.obj",
+        "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.mtl",
+        "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.stl",
+        "sldasm_bytes": 1666059,
+        "step_bytes": 7991846,
+        "glb_bytes": 3921640,
+        "obj_bytes": 8470914,
+        "stl_bytes": 6989484,
+        "bodies": 773,
+        "vertices": 146853,
+        "faces": 139788
+      },
+      "HalfCut": {
+        "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.SLDASM",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.glb",
+        "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.obj",
+        "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.mtl",
+        "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.stl",
+        "sldasm_bytes": 2075330,
+        "step_bytes": 19393513,
+        "glb_bytes": 3542252,
+        "obj_bytes": 7494992,
+        "stl_bytes": 5829684,
+        "bodies": 884,
+        "vertices": 134108,
+        "faces": 116592
+      }
+    },
+    "units_meta": [
+      {
+        "id": "U200_FCC_Riser_Regen",
+        "name": "FCC Riser, Regenerator & T-201 Main Frac",
+        "pfd": "SR-PFD-12 / SR-PFD-13 / DWG-05",
+        "conditions": "Riser 500-540 C, 34 m | Regen OD 10.5 m, 650-730 C | Frac 36 m",
+        "halfcut_inside": "2 disengager cyclones, spent/regen standpipes & dense fluidized tan zeolite bed",
+        "keywords": "50 um feed drops <0.1s, carbonium ion cracking, attrition+shrinkage, Main Fractionator"
+      },
+      {
+        "id": "U300_Visbreaker_Soaker_1_7",
+        "name": "Visbreaker (Coil + 435 C Soaker + Frac)",
+        "pfd": "SR-PFD-11 / DWG-06",
+        "conditions": "Furnace 485 C | Soaker 435 C (OD 3.2 x 16 m) -> T-202 (28 m)",
+        "halfcut_inside": "Exposed heating coils + sieve-baffled Soaker Drum & Fractionator trays",
+        "keywords": "Lower Soaker T (435 C) + adiabatic soak yields LESS COKE than high-T coil VB"
+      },
+      {
+        "id": "U400_Delayed_Coker_Twin",
+        "name": "Delayed Coker Twin Drums & 64 m Derrick",
+        "pfd": "SR-PFD-16 / DWG-06",
+        "conditions": "OD 7.6 x 28 m drums on 10 m deck + 26 m derrick (top 64 m)",
+        "halfcut_inside": "Drum A filled w/ pet-coke bed; Drum B w/ hydraulic cutting derrick & water-jet lance",
+        "keywords": "CDE = (CCRf - CCRl)/CCRf, Sulfur raises coke yield & forms inseparable S-Coke bond"
+      },
+      {
+        "id": "U500_Merox_1_5_Minalk_DIP",
+        "name": "Merox Sweetening (1-5 & Minalk DIP)",
+        "pfd": "SR-PFD-08 / SB-PFD-05 / DWG-11",
+        "conditions": "Extractor + Oxidizer (OD 2.4 m) + V-201 DIP Settler",
+        "halfcut_inside": "1. Extractor trays, 2. Oxidizer tower, 4. Horizontal Settler dual phases + DIP",
+        "keywords": "4 NaSR + O2 + 2 H2O -> 2 RSSR + 4 NaOH; Minalk DIP stops peroxide attack"
+      },
+      {
+        "id": "U600_Cat_Desulf_R1_R2",
+        "name": "Cat Desulfurization Twin R1/R2 & V-202",
+        "pfd": "SR-PFD-09 / DWG-12",
+        "conditions": "350-400 C vapor over Clay/Bauxite | Steam + Air regen",
+        "halfcut_inside": "Swing R1 active bauxite bed (R-SH -> H2S) + R2 regen bed + V-202 H2/Fuel Gas sep",
+        "keywords": "Unlike Merox, cracks R-SH completely to H2S (stripped out) below 400 C"
+      }
+    ],
+    "flow_paths": [
+      {
+        "name": "FCC Riser -> Disengager -> Regen & Main Frac",
+        "color": "#f59e0b",
+        "pts": [
+          [
+            -40.5,
+            2.5,
+            -3.0
+          ],
+          [
+            -40.5,
+            38.6,
+            -3.0
+          ],
+          [
+            -29.0,
+            24.5,
+            -3.0
+          ],
+          [
+            -18.5,
+            24.0,
+            -3.0
+          ]
+        ]
+      },
+      {
+        "name": "Visbreaker -> Delayed Coker Twin Drums",
+        "color": "#38bdf8",
+        "pts": [
+          [
+            -9.5,
+            8.5,
+            -3.0
+          ],
+          [
+            -1.5,
+            16.5,
+            -3.0
+          ],
+          [
+            -1.5,
+            18.2,
+            8.5
+          ],
+          [
+            9.5,
+            11.2,
+            -3.0
+          ],
+          [
+            9.5,
+            40.2,
+            -3.0
+          ]
+        ]
+      },
+      {
+        "name": "Merox 1-5 -> DIP -> Cat Desulf R1/R2",
+        "color": "#10b981",
+        "pts": [
+          [
+            28.0,
+            15.0,
+            -3.0
+          ],
+          [
+            32.5,
+            17.0,
+            -3.0
+          ],
+          [
+            30.2,
+            5.7,
+            8.4
+          ],
+          [
+            38.5,
+            12.0,
+            -3.0
+          ],
+          [
+            43.3,
+            15.0,
+            -3.0
+          ],
+          [
+            41.0,
+            5.7,
+            7.4
+          ]
+        ]
+      }
+    ],
+    "labels_3d": [
+      {
+        "kind": "equipment",
+        "unit_id": "U100_Structural_PipeRack",
+        "tag": "1:1 REF",
+        "title": "Operator 1.75m + 10m Rod",
+        "dims": "True 1:1 Meter Scale",
+        "cond": "Reference",
+        "pos": [
+          -47.2,
+          10.5,
+          14.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_FCC_Riser_Regen",
+        "tag": "R-201",
+        "title": "FCC Riser + Disengager",
+        "dims": "Riser OD 1.4x34m",
+        "cond": "520 C | <0.1s Mix",
+        "pos": [
+          -40.5,
+          39.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_FCC_Riser_Regen",
+        "tag": "R-202",
+        "title": "FCC Regenerator",
+        "dims": "OD 10.5 x 24.0 m",
+        "cond": "650-730 C | Zeolite",
+        "pos": [
+          -29.0,
+          26.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_FCC_Riser_Regen",
+        "tag": "T-201",
+        "title": "FCC Main Fractionator",
+        "dims": "OD 4.2 x 36.0 m",
+        "cond": "9 Trays | Slurry Bot",
+        "pos": [
+          -18.5,
+          37.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U300_Visbreaker_Soaker_1_7",
+        "tag": "F-201 / D-201",
+        "title": "VB Coil Furnace + Soaker",
+        "dims": "Soaker OD 3.2 x 16 m",
+        "cond": "485 -> 435 C Less Coke",
+        "pos": [
+          -5.5,
+          18.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U300_Visbreaker_Soaker_1_7",
+        "tag": "T-202",
+        "title": "VB Fractionator",
+        "dims": "OD 3.6 x 28.0 m",
+        "cond": "Distillate -> VR",
+        "pos": [
+          -1.5,
+          29.0,
+          8.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U400_Delayed_Coker_Twin",
+        "tag": "D-202A / B",
+        "title": "Coker Twin Drums + 26m Derrick",
+        "dims": "OD 7.6 x 28 m | Top 64 m",
+        "cond": "500-650 C Cyclic",
+        "pos": [
+          14.5,
+          64.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_Merox_1_5_Minalk_DIP",
+        "tag": "T-203 / T-204",
+        "title": "Merox 1 Extractor & 2 Oxidizer",
+        "dims": "OD 2.4 x 14-16 m",
+        "cond": "Co-Pc + Air",
+        "pos": [
+          30.2,
+          18.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_Merox_1_5_Minalk_DIP",
+        "tag": "V-201",
+        "title": "Merox 4 Settler / DIP",
+        "dims": "OD 3.0 x 9.0 m",
+        "cond": "NaOH + DIP 90% S",
+        "pos": [
+          30.2,
+          6.2,
+          8.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U600_Cat_Desulf_R1_R2",
+        "tag": "R-203 / R-204",
+        "title": "Cat Desulf Bauxite R1/R2",
+        "dims": "OD 3.0 x 14 m",
+        "cond": "350-400 C | RSH->H2S",
+        "pos": [
+          40.9,
+          17.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U600_Cat_Desulf_R1_R2",
+        "tag": "V-202",
+        "title": "Desulf H2/Gas Separator",
+        "dims": "OD 2.2 x 7.0 m",
+        "cond": "Sweet Naphtha Out",
+        "pos": [
+          41.0,
+          6.2,
+          7.5
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U200_FCC_Riser_Regen",
+        "tag": "CYCLONES + BED",
+        "title": "2 Cyclones & Fluid Zeolite Bed",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          -29.0,
+          11.5,
+          -2.5
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U400_Delayed_Coker_Twin",
+        "tag": "PET COKE / JET",
+        "title": "Drum A Coke Fill | B Hydro Lance",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          14.2,
+          22.0,
+          -2.5
+        ]
+      },
+      {
+        "kind": "stream",
+        "unit_id": "U200_FCC_Riser_Regen",
+        "tag": "STREAM",
+        "title": "Spent & Regen Standpipes ->",
+        "dims": "",
+        "cond": "",
+        "pos": [
+          -34.5,
+          25.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "stream",
+        "unit_id": "U400_Delayed_Coker_Twin",
+        "tag": "STREAM",
+        "title": "Coker Vapor -> Merox ->",
+        "dims": "",
+        "cond": "",
+        "pos": [
+          24.0,
+          41.5,
+          -3.0
+        ]
+      }
+    ],
+    "connectivity_audit": {
+      "slug": "CT2_Plant02_HeavyOil_FCC_Coker_Sweetening",
+      "equipment_count": 14,
+      "pipe_count": 17,
+      "connected_equipment_count": 14,
+      "orphan_count": 0,
+      "orphans": [],
+      "errors": [],
+      "passed": true
+    },
+    "unit_records": {
+      "U100_Structural_PipeRack_Shared": {
+        "unit_id": "U100_Structural_PipeRack",
+        "stem": "U100_Structural_PipeRack_Shared",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U100_Structural_PipeRack_Shared.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U100_Structural_PipeRack_Shared.glb",
+        "bodies": 75,
+        "vertices": 7368,
+        "faces": 6244,
+        "nodes": 47,
+        "bbox": [
+          -53.0,
+          -0.5,
+          -22.5,
+          53.0,
+          24.0,
+          18.5
+        ]
+      },
+      "U700_Interconnecting_Piping_Shared": {
+        "unit_id": "U700_Interconnecting_Piping",
+        "stem": "U700_Interconnecting_Piping_Shared",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U700_Interconnecting_Piping_Shared.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U700_Interconnecting_Piping_Shared.glb",
+        "bodies": 167,
+        "vertices": 28416,
+        "faces": 27080,
+        "nodes": 60,
+        "bbox": [
+          -47.569000244140625,
+          1.9299999475479126,
+          -11.255999565124512,
+          38.880001068115234,
+          42.28160095214844,
+          9.031999588012695
+        ]
+      },
+      "U200_FCC_Riser_Regen_Complete": {
+        "unit_id": "U200_FCC_Riser_Regen",
+        "stem": "U200_FCC_Riser_Regen_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_Complete.glb",
+        "bodies": 140,
+        "vertices": 29862,
+        "faces": 28756,
+        "nodes": 105,
+        "bbox": [
+          -44.24259948730469,
+          0.0,
+          -8.880000114440918,
+          -16.148000717163086,
+          41.07600021362305,
+          3.0759999752044678
+        ]
+      },
+      "U200_FCC_Riser_Regen_HalfCut": {
+        "unit_id": "U200_FCC_Riser_Regen",
+        "stem": "U200_FCC_Riser_Regen_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_HalfCut.glb",
+        "bodies": 166,
+        "vertices": 25644,
+        "faces": 21964,
+        "nodes": 131,
+        "bbox": [
+          -44.25,
+          0.0,
+          -8.880000114440918,
+          -16.148000717163086,
+          41.07600021362305,
+          3.0759999752044678
+        ]
+      },
+      "U300_Visbreaker_Soaker_1_7_Complete": {
+        "unit_id": "U300_Visbreaker_Soaker_1_7",
+        "stem": "U300_Visbreaker_Soaker_1_7_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_Complete.glb",
+        "bodies": 123,
+        "vertices": 21805,
+        "faces": 20684,
+        "nodes": 103,
+        "bbox": [
+          -13.5,
+          0.0,
+          -5.75,
+          0.5091143250465393,
+          29.041200637817383,
+          10.515999794006348
+        ]
+      },
+      "U300_Visbreaker_Soaker_1_7_HalfCut": {
+        "unit_id": "U300_Visbreaker_Soaker_1_7",
+        "stem": "U300_Visbreaker_Soaker_1_7_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_HalfCut.glb",
+        "bodies": 136,
+        "vertices": 19352,
+        "faces": 16632,
+        "nodes": 116,
+        "bbox": [
+          -13.5,
+          0.0,
+          -5.75,
+          0.5091143250465393,
+          29.041200637817383,
+          10.515999794006348
+        ]
+      },
+      "U400_Delayed_Coker_Twin_Complete": {
+        "unit_id": "U400_Delayed_Coker_Twin",
+        "stem": "U400_Delayed_Coker_Twin_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_Complete.glb",
+        "bodies": 32,
+        "vertices": 9658,
+        "faces": 9412,
+        "nodes": 30,
+        "bbox": [
+          5.0,
+          0.0,
+          -7.5,
+          23.5,
+          64.0,
+          1.5
+        ]
+      },
+      "U400_Delayed_Coker_Twin_HalfCut": {
+        "unit_id": "U400_Delayed_Coker_Twin",
+        "stem": "U400_Delayed_Coker_Twin_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_HalfCut.glb",
+        "bodies": 56,
+        "vertices": 8598,
+        "faces": 6748,
+        "nodes": 56,
+        "bbox": [
+          5.0,
+          0.0,
+          -7.5,
+          23.5,
+          64.0,
+          1.5
+        ]
+      },
+      "U500_Merox_1_5_Minalk_DIP_Complete": {
+        "unit_id": "U500_Merox_1_5_Minalk_DIP",
+        "stem": "U500_Merox_1_5_Minalk_DIP_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_Complete.glb",
+        "bodies": 111,
+        "vertices": 23260,
+        "faces": 22228,
+        "nodes": 85,
+        "bbox": [
+          24.424999237060547,
+          0.0,
+          -4.343999862670898,
+          35.974998474121094,
+          17.780000686645508,
+          10.0
+        ]
+      },
+      "U500_Merox_1_5_Minalk_DIP_HalfCut": {
+        "unit_id": "U500_Merox_1_5_Minalk_DIP",
+        "stem": "U500_Merox_1_5_Minalk_DIP_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_HalfCut.glb",
+        "bodies": 135,
+        "vertices": 20750,
+        "faces": 17384,
+        "nodes": 109,
+        "bbox": [
+          24.424999237060547,
+          0.0,
+          -4.343999862670898,
+          35.974998474121094,
+          17.780000686645508,
+          9.25
+        ]
+      },
+      "U600_Cat_Desulf_R1_R2_Complete": {
+        "unit_id": "U600_Cat_Desulf_R1_R2",
+        "stem": "U600_Cat_Desulf_R1_R2_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_Complete.glb",
+        "bodies": 125,
+        "vertices": 26484,
+        "faces": 25384,
+        "nodes": 83,
+        "bbox": [
+          36.665000915527344,
+          0.0,
+          -4.679999828338623,
+          48.04600143432617,
+          16.23040008544922,
+          8.600000381469727
+        ]
+      },
+      "U600_Cat_Desulf_R1_R2_HalfCut": {
+        "unit_id": "U600_Cat_Desulf_R1_R2",
+        "stem": "U600_Cat_Desulf_R1_R2_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_HalfCut.glb",
+        "bodies": 149,
+        "vertices": 23980,
+        "faces": 20540,
+        "nodes": 107,
+        "bbox": [
+          36.665000915527344,
+          0.0,
+          -4.679999828338623,
+          48.04600143432617,
+          16.23040008544922,
+          8.050000190734863
+        ]
+      }
+    }
+  },
+  "CT2_Plant03_Reforming_HDS_COShift_ClausSRU": {
+    "slug": "CT2_Plant03_Reforming_HDS_COShift_ClausSRU",
+    "title": "Plant 03 (1:1 m): Hydrotreating, 4-Stage Reformer (F1-R4), Isomerization, CO Shift & Claus",
+    "exam_part": "Part I (SR-C05, SR-C07) & Part II (SB-C10..SB-C14)",
+    "elapsed_sec": 750.05,
+    "scale_meta": {
+      "scale": "1:1 meters",
+      "operator_height_m": 1.75,
+      "grid_step_m": 5.0
+    },
+    "modes": {
+      "Complete": {
+        "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.SLDASM",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.glb",
+        "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.obj",
+        "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.mtl",
+        "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.stl",
+        "sldasm_bytes": 2267053,
+        "step_bytes": 10927434,
+        "glb_bytes": 5107148,
+        "obj_bytes": 11684137,
+        "stl_bytes": 9567384,
+        "bodies": 1081,
+        "vertices": 201346,
+        "faces": 191346
+      },
+      "HalfCut": {
+        "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.SLDASM",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.glb",
+        "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.obj",
+        "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.mtl",
+        "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.stl",
+        "sldasm_bytes": 2782149,
+        "step_bytes": 25862375,
+        "glb_bytes": 4690612,
+        "obj_bytes": 10440101,
+        "stl_bytes": 8094284,
+        "bodies": 1213,
+        "vertices": 185224,
+        "faces": 161884
+      }
+    },
+    "units_meta": [
+      {
+        "id": "U200_HDT_HDS_Amine",
+        "name": "Naphtha HDS (R-301), V-301 & Amine Scrubber",
+        "pfd": "SR-PFD-10 / SB-PFD-04 / DWG-07",
+        "conditions": "OD 3.2 x 18 m | 250-450 C | Co-Mo (S) + Ni-Mo (N)",
+        "halfcut_inside": "Dual Co-Mo & Ni-Mo catalyst beds, HP H2 Separator & MEA Scrubber trays",
+        "keywords": "C-S hydrogenolysis -> H2S + amine loop to Claus; HDS targets S vs HDT targets S/N/O/olefins"
+      },
+      {
+        "id": "U300_CatReformer_F1_R4",
+        "name": "4-Stage Reformer (R1 2.4m -> R4 3.8m)",
+        "pfd": "SR-PFD-15 / DWG-07",
+        "conditions": "490-525 C | 0.5-0.8% Pt/Al2O3 | Interstage Reheaters F1..F4",
+        "halfcut_inside": "4 progressively wider radial-flow Pt beds alternating with 4 fired heaters",
+        "keywords": "Endothermic naphthene dehydrogenation demands 4 heaters; H2 recycle suppresses coking"
+      },
+      {
+        "id": "U400_Isomerization_AlCl3",
+        "name": "Naphtha Isomerization & AlCl3 Recovery",
+        "pfd": "SB-PFD-03 / 2026 CO2-II",
+        "conditions": "150-200 C | 15-20 bar | H2 + HCl promoter -> RON 88",
+        "halfcut_inside": "Isom bed + AlCl3/HCl overhead stripper & recycle loop",
+        "keywords": "H2 stops hydrocracking/coking; AlCl3 recovered overhead + HCl recycled"
+      },
+      {
+        "id": "U500_SteamRef_HTS_LTS",
+        "name": "Steam Reformer + 2-Stage CO Shift (HTS/LTS)",
+        "pfd": "SB-PFD-06 Panel A / DWG-13",
+        "conditions": "HTS FeO (350-550 C) -> LTS Cu/ZnO (150-250 C) <0.3% CO",
+        "halfcut_inside": "Exposed HTS fast-kinetics iron bed and LTS equilibrium-cooled copper/zinc bed",
+        "keywords": "CO+H2O <-> CO2+H2 (-41 kJ/mol): high T fast kinetics (HTS), low T high eq conv (LTS)"
+      },
+      {
+        "id": "U600_Claus_3Stage_SRU",
+        "name": "3-Stage Claus SRU & Liquid Sulfur Condensers",
+        "pfd": "SB-PFD-06 Panel B / DWG-13",
+        "conditions": "Thermal 1200 C + 3 Al2O3 Beds (89.5% -> 96.0% -> 97.9%)",
+        "halfcut_inside": "Thermal furnace, 3 Al2O3 catalytic beds & bright yellow liquid sulfur condensers",
+        "keywords": "Multi-stage cooling removes liquid S product driving exothermic equilibrium right via Le Chatelier"
+      }
+    ],
+    "flow_paths": [
+      {
+        "name": "Sour Naphtha -> HDS -> F1..R4 -> Isomerization",
+        "color": "#10b981",
+        "pts": [
+          [
+            -40.5,
+            19.0,
+            -3.0
+          ],
+          [
+            -33.5,
+            17.0,
+            -3.0
+          ],
+          [
+            -25.5,
+            7.5,
+            -3.0
+          ],
+          [
+            -18.5,
+            7.5,
+            8.0
+          ],
+          [
+            -4.5,
+            19.8,
+            8.0
+          ],
+          [
+            3.5,
+            16.5,
+            -3.0
+          ],
+          [
+            9.0,
+            12.0,
+            -3.0
+          ]
+        ]
+      },
+      {
+        "name": "Acid Gas (H2S) -> Claus 3-Stage Sulfur Recovery",
+        "color": "#eab308",
+        "pts": [
+          [
+            -33.5,
+            23.2,
+            -3.0
+          ],
+          [
+            -33.5,
+            24.0,
+            -11.0
+          ],
+          [
+            32.5,
+            24.0,
+            -11.0
+          ],
+          [
+            32.5,
+            10.0,
+            -3.0
+          ],
+          [
+            37.5,
+            13.5,
+            -3.0
+          ],
+          [
+            42.5,
+            13.5,
+            -3.0
+          ],
+          [
+            47.5,
+            13.5,
+            -3.0
+          ]
+        ]
+      }
+    ],
+    "labels_3d": [
+      {
+        "kind": "equipment",
+        "unit_id": "U100_Structural_PipeRack",
+        "tag": "1:1 REF",
+        "title": "Operator 1.75m + 10m Rod",
+        "dims": "True 1:1 Meter Scale",
+        "cond": "Reference",
+        "pos": [
+          -47.2,
+          10.5,
+          14.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_HDT_HDS_Amine",
+        "tag": "R-301 / V-301",
+        "title": "HDT Reactor & HP H2 Sep",
+        "dims": "OD 3.2 x 18 m",
+        "cond": "Co-Mo / Ni-Mo",
+        "pos": [
+          -40.5,
+          20.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_HDT_HDS_Amine",
+        "tag": "T-301",
+        "title": "MEA Amine Scrubber",
+        "dims": "OD 2.4 x 22 m",
+        "cond": "H2S -> Claus",
+        "pos": [
+          -33.5,
+          23.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U300_CatReformer_F1_R4",
+        "tag": "F-301..304",
+        "title": "4 Interstage Reheaters",
+        "dims": "4.6 x 4.4 x 9.5 m",
+        "cond": "Endothermic Reheat",
+        "pos": [
+          -15.0,
+          11.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U300_CatReformer_F1_R4",
+        "tag": "R-302..305",
+        "title": "4-Stage Reformer R1..R4",
+        "dims": "OD 2.4 < 2.8 < 3.2 < 3.8 m",
+        "cond": "490-525 C | Pt/Al2O3",
+        "pos": [
+          -11.5,
+          20.5,
+          8.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U400_Isomerization_AlCl3",
+        "tag": "R-305",
+        "title": "Isomerization Reactor",
+        "dims": "OD 2.8 x 15 m",
+        "cond": "150-200 C | H2",
+        "pos": [
+          3.5,
+          16.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U400_Isomerization_AlCl3",
+        "tag": "T-302",
+        "title": "AlCl3 Rec. & HCl Stripper",
+        "dims": "OD 2.2 x 20 m",
+        "cond": "RON 65 -> 88",
+        "pos": [
+          9.0,
+          21.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_SteamRef_HTS_LTS",
+        "tag": "F-305",
+        "title": "Steam Reformer Box",
+        "dims": "6.4 x 5.6 x 14 m",
+        "cond": "CH4 + H2O -> Syngas",
+        "pos": [
+          14.5,
+          16.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_SteamRef_HTS_LTS",
+        "tag": "R-306 / R-307",
+        "title": "HTS (FeO) & LTS (Cu/ZnO)",
+        "dims": "OD 3.2-3.4 x 12 m",
+        "cond": "450 -> 200 C Shift",
+        "pos": [
+          23.8,
+          15.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U600_Claus_3Stage_SRU",
+        "tag": "F-306",
+        "title": "Claus Thermal Furnace",
+        "dims": "4.4 x 4.4 x 9.5 m",
+        "cond": "1200 C | 65% S",
+        "pos": [
+          32.5,
+          11.8,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U600_Claus_3Stage_SRU",
+        "tag": "R-308..310 / E-301..3",
+        "title": "3-Stage Al2O3 Beds + Condensers",
+        "dims": "OD 2.2 x 11 m + Cond.",
+        "cond": "97.9% S Recovery",
+        "pos": [
+          42.5,
+          14.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U200_HDT_HDS_Amine",
+        "tag": "CoMo + NiMo",
+        "title": "Dual S/N Catalyst Beds",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          -40.5,
+          12.0,
+          -2.5
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U300_CatReformer_F1_R4",
+        "tag": "STEPPED R1..R4",
+        "title": "Diameter Steps Up R1->R4",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          -11.5,
+          11.0,
+          8.0
+        ]
+      },
+      {
+        "kind": "stream",
+        "unit_id": "U600_Claus_3Stage_SRU",
+        "tag": "STREAM",
+        "title": "H2S Acid Gas Overhead -> Claus",
+        "dims": "",
+        "cond": "",
+        "pos": [
+          0.0,
+          25.0,
+          -11.0
+        ]
+      }
+    ],
+    "connectivity_audit": {
+      "slug": "CT2_Plant03_Reforming_HDS_COShift_ClausSRU",
+      "equipment_count": 23,
+      "pipe_count": 27,
+      "connected_equipment_count": 23,
+      "orphan_count": 0,
+      "orphans": [],
+      "errors": [],
+      "passed": true
+    },
+    "unit_records": {
+      "U100_Structural_PipeRack_Shared": {
+        "unit_id": "U100_Structural_PipeRack",
+        "stem": "U100_Structural_PipeRack_Shared",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U100_Structural_PipeRack_Shared.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U100_Structural_PipeRack_Shared.glb",
+        "bodies": 75,
+        "vertices": 7368,
+        "faces": 6244,
+        "nodes": 47,
+        "bbox": [
+          -53.0,
+          -0.5,
+          -22.5,
+          53.0,
+          24.0,
+          18.5
+        ]
+      },
+      "U700_Interconnecting_Piping_Shared": {
+        "unit_id": "U700_Interconnecting_Piping",
+        "stem": "U700_Interconnecting_Piping_Shared",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U700_Interconnecting_Piping_Shared.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U700_Interconnecting_Piping_Shared.glb",
+        "bodies": 103,
+        "vertices": 17316,
+        "faces": 16492,
+        "nodes": 43,
+        "bbox": [
+          -47.056400299072266,
+          6.119999885559082,
+          -11.255999565124512,
+          32.880001068115234,
+          24.256000518798828,
+          8.04800033569336
+        ]
+      },
+      "U200_HDT_HDS_Amine_Complete": {
+        "unit_id": "U200_HDT_HDS_Amine",
+        "stem": "U200_HDT_HDS_Amine_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_Complete.glb",
+        "bodies": 120,
+        "vertices": 24618,
+        "faces": 23506,
+        "nodes": 88,
+        "bbox": [
+          -42.29199981689453,
+          0.0,
+          -4.791999816894531,
+          -32.15599822998047,
+          22.899999618530273,
+          9.699999809265137
+        ]
+      },
+      "U200_HDT_HDS_Amine_HalfCut": {
+        "unit_id": "U200_HDT_HDS_Amine",
+        "stem": "U200_HDT_HDS_Amine_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_HalfCut.glb",
+        "bodies": 144,
+        "vertices": 22106,
+        "faces": 18664,
+        "nodes": 112,
+        "bbox": [
+          -42.29199981689453,
+          0.0,
+          -4.791999816894531,
+          -32.15599822998047,
+          22.899999618530273,
+          9.100000381469727
+        ]
+      },
+      "U300_CatReformer_F1_R4_Complete": {
+        "unit_id": "U300_CatReformer_F1_R4",
+        "stem": "U300_CatReformer_F1_R4_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_Complete.glb",
+        "bodies": 287,
+        "vertices": 52353,
+        "faces": 49828,
+        "nodes": 189,
+        "bbox": [
+          -27.799999237060547,
+          0.0,
+          -5.199999809265137,
+          -2.200000047683716,
+          20.154600143432617,
+          10.128000259399414
+        ]
+      },
+      "U300_CatReformer_F1_R4_HalfCut": {
+        "unit_id": "U300_CatReformer_F1_R4",
+        "stem": "U300_CatReformer_F1_R4_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_HalfCut.glb",
+        "bodies": 315,
+        "vertices": 47492,
+        "faces": 41748,
+        "nodes": 217,
+        "bbox": [
+          -27.799999237060547,
+          0.0,
+          -5.199999809265137,
+          -2.200000047683716,
+          20.154600143432617,
+          10.128000259399414
+        ]
+      },
+      "U400_Isomerization_AlCl3_Complete": {
+        "unit_id": "U400_Isomerization_AlCl3",
+        "stem": "U400_Isomerization_AlCl3_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_Complete.glb",
+        "bodies": 119,
+        "vertices": 23424,
+        "faces": 22372,
+        "nodes": 87,
+        "bbox": [
+          1.9320000410079956,
+          0.0,
+          -4.567999839782715,
+          12.045999526977539,
+          21.17919921875,
+          -1.4320000410079956
+        ]
+      },
+      "U400_Isomerization_AlCl3_HalfCut": {
+        "unit_id": "U400_Isomerization_AlCl3",
+        "stem": "U400_Isomerization_AlCl3_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_HalfCut.glb",
+        "bodies": 131,
+        "vertices": 20932,
+        "faces": 18308,
+        "nodes": 99,
+        "bbox": [
+          1.9320000410079956,
+          0.0,
+          -4.567999839782715,
+          12.045999526977539,
+          21.17919921875,
+          -1.4320000410079956
+        ]
+      },
+      "U500_SteamRef_HTS_LTS_Complete": {
+        "unit_id": "U500_SteamRef_HTS_LTS",
+        "stem": "U500_SteamRef_HTS_LTS_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_Complete.glb",
+        "bodies": 107,
+        "vertices": 21074,
+        "faces": 20120,
+        "nodes": 84,
+        "bbox": [
+          11.300000190734863,
+          0.0,
+          -5.800000190734863,
+          28.40399932861328,
+          14.529999732971191,
+          6.880000114440918
+        ]
+      },
+      "U500_SteamRef_HTS_LTS_HalfCut": {
+        "unit_id": "U500_SteamRef_HTS_LTS",
+        "stem": "U500_SteamRef_HTS_LTS_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_HalfCut.glb",
+        "bodies": 120,
+        "vertices": 18612,
+        "faces": 16068,
+        "nodes": 97,
+        "bbox": [
+          11.300000190734863,
+          0.0,
+          -5.800000190734863,
+          28.40399932861328,
+          14.529999732971191,
+          6.880000114440918
+        ]
+      },
+      "U600_Claus_3Stage_SRU_Complete": {
+        "unit_id": "U600_Claus_3Stage_SRU",
+        "stem": "U600_Claus_3Stage_SRU_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_Complete.glb",
+        "bodies": 270,
+        "vertices": 55193,
+        "faces": 52784,
+        "nodes": 161,
+        "bbox": [
+          30.299999237060547,
+          0.0,
+          -5.199999809265137,
+          51.04600143432617,
+          13.730400085449219,
+          7.949999809265137
+        ]
+      },
+      "U600_Claus_3Stage_SRU_HalfCut": {
+        "unit_id": "U600_Claus_3Stage_SRU",
+        "stem": "U600_Claus_3Stage_SRU_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_HalfCut.glb",
+        "bodies": 325,
+        "vertices": 51398,
+        "faces": 44360,
+        "nodes": 216,
+        "bbox": [
+          30.299999237060547,
+          0.0,
+          -5.199999809265137,
+          51.04600143432617,
+          13.730400085449219,
+          7.474999904632568
+        ]
+      }
+    }
+  },
+  "CT2_Plant04_Petrochemicals_Cracker_FT_Polymers": {
+    "slug": "CT2_Plant04_Petrochemicals_Cracker_FT_Polymers",
+    "title": "Plant 04 (1:1 m): Steam Cracker, Sohio ACN, Phenol/Styrene, Fischer-Tropsch & Polyolefins",
+    "exam_part": "Part I (SR-C19, SR-C21, SR-C24..C25) & Part II (SB-C16..C20, SB-C22..C23)",
+    "elapsed_sec": 457.82,
+    "scale_meta": {
+      "scale": "1:1 meters",
+      "operator_height_m": 1.75,
+      "grid_step_m": 5.0
+    },
+    "modes": {
+      "Complete": {
+        "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.SLDASM",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.glb",
+        "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.obj",
+        "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.mtl",
+        "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.stl",
+        "sldasm_bytes": 1644151,
+        "step_bytes": 7941256,
+        "glb_bytes": 3893140,
+        "obj_bytes": 8477535,
+        "stl_bytes": 6971684,
+        "bodies": 790,
+        "vertices": 146666,
+        "faces": 139432
+      },
+      "HalfCut": {
+        "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.SLDASM",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.glb",
+        "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.obj",
+        "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.mtl",
+        "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.stl",
+        "sldasm_bytes": 2009843,
+        "step_bytes": 18001076,
+        "glb_bytes": 3580200,
+        "obj_bytes": 7584679,
+        "stl_bytes": 5926884,
+        "bodies": 878,
+        "vertices": 134862,
+        "faces": 118536
+      }
+    },
+    "units_meta": [
+      {
+        "id": "U200_Cracker_TLE",
+        "name": "F-401 Steam Cracker & E-401 TLE Quench Boiler",
+        "pfd": "SR-PFD-14 / DWG-08",
+        "conditions": "12 x 6.5 x 16 m firebox | 800-850 C | <0.5 s | Trace H2S",
+        "halfcut_inside": "4 serpentine coils + vertical shell-and-tube TLE boiler",
+        "keywords": "<0.5 s residence preserves olefins; TLE freezes secondary cracking; trace H2S stops coking"
+      },
+      {
+        "id": "U300_Sohio_Cumene_ColdShot",
+        "name": "R-401 Sohio ACN (OD 6.5 m) & R-402 Cumene",
+        "pfd": "SB-PFD-09 / DWG-14",
+        "conditions": "Mo-Bi-P 400-500 C | 3-Bed Cumene w/ C3H8 cold-shot",
+        "halfcut_inside": "Sohio fluid bed + copper coils, H2SO4/water scrubber & 3-bed H3PO4 reactor",
+        "keywords": "Water scrub neutralizes NH3 preventing base ACN polymerization; cold C3H8 stops hot spots"
+      },
+      {
+        "id": "U400_Phenol_EB_Styrene",
+        "name": "R-403/404 Phenol & T-402 EB/Styrene",
+        "pfd": "SB-PFD-07 / SB-PFD-08",
+        "conditions": "CuCl2 (240 C) -> SiO2 (350 C) | EB AlCl3 -> Styrene",
+        "halfcut_inside": "Twin Raschig hydrochlorination vessels + EB/Styrene tray tower",
+        "keywords": "Closed-loop HCl recycle; Chirodeep P48 C6H5Cl note; steam cuts p_EB & decokes Fe2O3/K2O"
+      },
+      {
+        "id": "U500_CokeOven_FischerTropsch",
+        "name": "F-402 Coke Oven & FT Arge / Synthol",
+        "pfd": "SR-PFD-17 / SB-PFD-10 / DWG-16",
+        "conditions": "Coke 1050 C | Arge LTFT 220-270 C | Synthol 330 C (26.5 m)",
+        "halfcut_inside": "Coke charge chamber + Arge multi-tubular steam-cooled bed vs Synthol riser",
+        "keywords": "Higher T raises CO conv but lowers alpha (more CH4); Higher P -> longer wax chains"
+      },
+      {
+        "id": "U600_HDPE_ZN_LDPE_Autoclave",
+        "name": "R-407 HDPE (10 atm) vs R-408 LDPE (2500 atm)",
+        "pfd": "SB-PFD-11 / DWG-10",
+        "conditions": "HDPE wall 0.10 m vs LDPE forged wall 0.36 m (2500 atm!)",
+        "halfcut_inside": "Thick 0.36 m LDPE wall contrasting HDPE thin wall + multi-Rushton turbines",
+        "keywords": "Norrish-Trommsdorff gel effect; linear HDPE (0.96) vs branched LDPE (0.92)"
+      }
+    ],
+    "flow_paths": [
+      {
+        "name": "Cracker -> TLE -> Ethylene to HDPE & 2500 atm LDPE",
+        "color": "#10b981",
+        "pts": [
+          [
+            -38.0,
+            12.0,
+            -3.0
+          ],
+          [
+            -27.5,
+            19.3,
+            -3.0
+          ],
+          [
+            -27.5,
+            25.0,
+            -11.0
+          ],
+          [
+            29.5,
+            25.0,
+            -11.0
+          ],
+          [
+            29.5,
+            10.5,
+            -3.0
+          ],
+          [
+            37.5,
+            10.5,
+            -3.0
+          ]
+        ]
+      },
+      {
+        "name": "TLE Propylene -> Sohio ACN + Cumene Cold-Shot",
+        "color": "#38bdf8",
+        "pts": [
+          [
+            -27.5,
+            19.3,
+            -3.0
+          ],
+          [
+            -19.5,
+            21.8,
+            -3.0
+          ],
+          [
+            -12.0,
+            23.5,
+            -3.0
+          ],
+          [
+            -15.5,
+            18.5,
+            8.5
+          ]
+        ]
+      },
+      {
+        "name": "Coke Oven Syngas -> Arge / Synthol FT",
+        "color": "#f59e0b",
+        "pts": [
+          [
+            11.0,
+            10.5,
+            -3.0
+          ],
+          [
+            20.5,
+            12.0,
+            -3.0
+          ],
+          [
+            16.0,
+            14.0,
+            8.5
+          ]
+        ]
+      }
+    ],
+    "labels_3d": [
+      {
+        "kind": "equipment",
+        "unit_id": "U100_Structural_PipeRack",
+        "tag": "1:1 REF",
+        "title": "Operator 1.75m + 10m Rod",
+        "dims": "True 1:1 Meter Scale",
+        "cond": "Reference",
+        "pos": [
+          -47.2,
+          10.5,
+          14.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_Cracker_TLE",
+        "tag": "F-401",
+        "title": "850 C Steam Cracker",
+        "dims": "12 x 6.5 x 16 m + 32m Stack",
+        "cond": "<0.5s | Trace H2S",
+        "pos": [
+          -38.0,
+          19.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_Cracker_TLE",
+        "tag": "E-401",
+        "title": "TLE Quench Boiler",
+        "dims": "OD 2.2 x 14 m",
+        "cond": "Freeze Cracking",
+        "pos": [
+          -27.5,
+          19.8,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U300_Sohio_Cumene_ColdShot",
+        "tag": "R-401",
+        "title": "Sohio ACN Fluid Bed",
+        "dims": "OD 6.5 x 20 m",
+        "cond": "Mo-Bi-P 450 C",
+        "pos": [
+          -19.5,
+          22.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U300_Sohio_Cumene_ColdShot",
+        "tag": "T-401",
+        "title": "Sohio Water/H2SO4 Scrub",
+        "dims": "OD 3.0 x 24 m",
+        "cond": "NH3 Neutralize",
+        "pos": [
+          -12.0,
+          25.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U300_Sohio_Cumene_ColdShot",
+        "tag": "R-402",
+        "title": "Cumene 3-Bed Cold-Shot",
+        "dims": "OD 3.2 x 18 m",
+        "cond": "C3H8 Quench",
+        "pos": [
+          -15.5,
+          20.5,
+          8.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U400_Phenol_EB_Styrene",
+        "tag": "R-403 / R-404",
+        "title": "Phenol HydroCl2 Reactors",
+        "dims": "OD 2.6 x 14 m",
+        "cond": "CuCl2 240C -> SiO2 350C",
+        "pos": [
+          -0.8,
+          16.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U400_Phenol_EB_Styrene",
+        "tag": "T-402",
+        "title": "EB AlCl3 & Styrene Tower",
+        "dims": "OD 3.0 x 22 m",
+        "cond": "Dilution Steam",
+        "pos": [
+          -0.8,
+          24.0,
+          8.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_CokeOven_FischerTropsch",
+        "tag": "F-402",
+        "title": "By-Product Coke Oven",
+        "dims": "10 x 6 x 9 m",
+        "cond": "1050 C | Foul Main",
+        "pos": [
+          11.0,
+          11.0,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_CokeOven_FischerTropsch",
+        "tag": "R-405 / R-406",
+        "title": "FT Arge & Synthol Riser",
+        "dims": "Arge 17.5m | Synthol 26.5m",
+        "cond": "Co/Fe 220-330 C",
+        "pos": [
+          18.2,
+          28.0,
+          2.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+        "tag": "R-407",
+        "title": "HDPE Ziegler-Natta CSTR",
+        "dims": "OD 4.0 x 14 m | Wall 0.10 m",
+        "cond": "10 atm | Linear 0.96",
+        "pos": [
+          29.5,
+          18.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+        "tag": "R-408",
+        "title": "LDPE High-P Autoclave",
+        "dims": "OD 2.2 m | Wall 0.36 m!",
+        "cond": "2500 atm Free-Rad",
+        "pos": [
+          37.5,
+          18.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U300_Sohio_Cumene_ColdShot",
+        "tag": "COILS + 3-BED",
+        "title": "Copper Coils + H3PO4 Cold-Shot",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          -19.5,
+          10.5,
+          -2.5
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+        "tag": "0.36m FORGED WALL",
+        "title": "2500 atm LDPE Thick Wall + 3 Impellers",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          37.5,
+          8.5,
+          -2.5
+        ]
+      },
+      {
+        "kind": "stream",
+        "unit_id": "U200_Cracker_TLE",
+        "tag": "STREAM",
+        "title": "Ethylene Rack -> HDPE & LDPE",
+        "dims": "",
+        "cond": "",
+        "pos": [
+          0.0,
+          26.8,
+          -11.0
+        ]
+      }
+    ],
+    "connectivity_audit": {
+      "slug": "CT2_Plant04_Petrochemicals_Cracker_FT_Polymers",
+      "equipment_count": 13,
+      "pipe_count": 20,
+      "connected_equipment_count": 13,
+      "orphan_count": 0,
+      "orphans": [],
+      "errors": [],
+      "passed": true
+    },
+    "unit_records": {
+      "U100_Structural_PipeRack_Shared": {
+        "unit_id": "U100_Structural_PipeRack",
+        "stem": "U100_Structural_PipeRack_Shared",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U100_Structural_PipeRack_Shared.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U100_Structural_PipeRack_Shared.glb",
+        "bodies": 75,
+        "vertices": 7368,
+        "faces": 6244,
+        "nodes": 47,
+        "bbox": [
+          -53.0,
+          -0.5,
+          -22.5,
+          53.0,
+          24.0,
+          18.5
+        ]
+      },
+      "U700_Interconnecting_Piping_Shared": {
+        "unit_id": "U700_Interconnecting_Piping",
+        "stem": "U700_Interconnecting_Piping_Shared",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U700_Interconnecting_Piping_Shared.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U700_Interconnecting_Piping_Shared.glb",
+        "bodies": 166,
+        "vertices": 28120,
+        "faces": 26792,
+        "nodes": 60,
+        "bbox": [
+          -47.56480026245117,
+          5.9679999351501465,
+          -11.30720043182373,
+          36.61800003051758,
+          26.481599807739258,
+          8.918000221252441
+        ]
+      },
+      "U200_Cracker_TLE_Complete": {
+        "unit_id": "U200_Cracker_TLE",
+        "stem": "U200_Cracker_TLE_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_Complete.glb",
+        "bodies": 54,
+        "vertices": 10244,
+        "faces": 9764,
+        "nodes": 46,
+        "bbox": [
+          -44.0,
+          0.0,
+          -6.25,
+          -26.26799964904785,
+          32.0,
+          0.25
+        ]
+      },
+      "U200_Cracker_TLE_HalfCut": {
+        "unit_id": "U200_Cracker_TLE",
+        "stem": "U200_Cracker_TLE_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_HalfCut.glb",
+        "bodies": 61,
+        "vertices": 9016,
+        "faces": 7744,
+        "nodes": 54,
+        "bbox": [
+          -44.0,
+          0.0,
+          -6.25,
+          -26.26799964904785,
+          32.0,
+          -1.7680000066757202
+        ]
+      },
+      "U300_Sohio_Cumene_ColdShot_Complete": {
+        "unit_id": "U300_Sohio_Cumene_ColdShot",
+        "stem": "U300_Sohio_Cumene_ColdShot_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_Complete.glb",
+        "bodies": 154,
+        "vertices": 31513,
+        "faces": 30160,
+        "nodes": 122,
+        "bbox": [
+          -23.1328182220459,
+          0.0,
+          -6.639999866485596,
+          -10.319999694824219,
+          26.507999420166016,
+          10.291999816894531
+        ]
+      },
+      "U300_Sohio_Cumene_ColdShot_HalfCut": {
+        "unit_id": "U300_Sohio_Cumene_ColdShot",
+        "stem": "U300_Sohio_Cumene_ColdShot_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_HalfCut.glb",
+        "bodies": 172,
+        "vertices": 27346,
+        "faces": 23568,
+        "nodes": 140,
+        "bbox": [
+          -23.1328182220459,
+          0.0,
+          -6.639999866485596,
+          -10.319999694824219,
+          26.507999420166016,
+          10.291999816894531
+        ]
+      },
+      "U400_Phenol_EB_Styrene_Complete": {
+        "unit_id": "U400_Phenol_EB_Styrene",
+        "stem": "U400_Phenol_EB_Styrene_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_Complete.glb",
+        "bodies": 164,
+        "vertices": 33419,
+        "faces": 32032,
+        "nodes": 122,
+        "bbox": [
+          -4.955999851226807,
+          0.0,
+          -4.455999851226807,
+          5.3420000076293945,
+          25.007999420166016,
+          10.180000305175781
+        ]
+      },
+      "U400_Phenol_EB_Styrene_HalfCut": {
+        "unit_id": "U400_Phenol_EB_Styrene",
+        "stem": "U400_Phenol_EB_Styrene_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_HalfCut.glb",
+        "bodies": 182,
+        "vertices": 29702,
+        "faces": 25936,
+        "nodes": 140,
+        "bbox": [
+          -4.955999851226807,
+          0.0,
+          -4.455999851226807,
+          5.3420000076293945,
+          25.007999420166016,
+          10.180000305175781
+        ]
+      },
+      "U500_CokeOven_FischerTropsch_Complete": {
+        "unit_id": "U500_CokeOven_FischerTropsch",
+        "stem": "U500_CokeOven_FischerTropsch_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_Complete.glb",
+        "bodies": 121,
+        "vertices": 23642,
+        "faces": 22616,
+        "nodes": 88,
+        "bbox": [
+          6.0,
+          0.0,
+          -6.0,
+          22.29199981689453,
+          28.087600708007812,
+          10.067999839782715
+        ]
+      },
+      "U500_CokeOven_FischerTropsch_HalfCut": {
+        "unit_id": "U500_CokeOven_FischerTropsch",
+        "stem": "U500_CokeOven_FischerTropsch_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_HalfCut.glb",
+        "bodies": 134,
+        "vertices": 21198,
+        "faces": 18564,
+        "nodes": 101,
+        "bbox": [
+          6.0,
+          0.0,
+          -6.0,
+          22.29199981689453,
+          28.087600708007812,
+          10.067999839782715
+        ]
+      },
+      "U600_HDPE_ZN_LDPE_Autoclave_Complete": {
+        "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+        "stem": "U600_HDPE_ZN_LDPE_Autoclave_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_Complete.glb",
+        "bodies": 56,
+        "vertices": 12360,
+        "faces": 11824,
+        "nodes": 42,
+        "bbox": [
+          27.299999237060547,
+          0.0,
+          -5.199999809265137,
+          41.54600143432617,
+          16.700000762939453,
+          -0.800000011920929
+        ]
+      },
+      "U600_HDPE_ZN_LDPE_Autoclave_HalfCut": {
+        "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+        "stem": "U600_HDPE_ZN_LDPE_Autoclave_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_HalfCut.glb",
+        "bodies": 88,
+        "vertices": 12112,
+        "faces": 9688,
+        "nodes": 74,
+        "bbox": [
+          27.299999237060547,
+          0.0,
+          -5.199999809265137,
+          41.54600143432617,
+          16.700000762939453,
+          -1.9359999895095825
+        ]
+      }
+    }
+  },
+  "CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather": {
+    "slug": "CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather",
+    "title": "Plant 05 (1:1 m): Sugar Mill, Fermenters, Ethanol Decanter, Soap/Glycerine & Leather",
+    "exam_part": "Part I (SR-C10..C12, SR-C22..C23) & Part II (SB-C21)",
+    "elapsed_sec": 518.26,
+    "scale_meta": {
+      "scale": "1:1 meters",
+      "operator_height_m": 1.75,
+      "grid_step_m": 5.0
+    },
+    "modes": {
+      "Complete": {
+        "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.SLDASM",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.glb",
+        "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.obj",
+        "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.mtl",
+        "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.stl",
+        "sldasm_bytes": 1503727,
+        "step_bytes": 7145563,
+        "glb_bytes": 3451236,
+        "obj_bytes": 7304418,
+        "stl_bytes": 6069484,
+        "bodies": 696,
+        "vertices": 127980,
+        "faces": 121388
+      },
+      "HalfCut": {
+        "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.SLDASM",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.glb",
+        "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.obj",
+        "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.mtl",
+        "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.stl",
+        "sldasm_bytes": 1850868,
+        "step_bytes": 16943135,
+        "glb_bytes": 3172616,
+        "obj_bytes": 6518167,
+        "stl_bytes": 5118284,
+        "bodies": 785,
+        "vertices": 117724,
+        "faces": 102364
+      }
+    },
+    "units_meta": [
+      {
+        "id": "U200_SugarMill_4Roll_Evap",
+        "name": "M-501 4-Roll Mill & E-501 Evaporator",
+        "pfd": "SB-PFD-12 Panel A / DWG-15",
+        "conditions": "Decreasing nip gap (4 stands) + imbibition | MEE 57 C",
+        "halfcut_inside": "Exposed 4 grooved crushing roll pairs + evaporator trays",
+        "keywords": "Decreasing nip gap maintains hydraulic juice velocity gradient maximizing sucrose extraction"
+      },
+      {
+        "id": "U300_Fermenter_Biomass",
+        "name": "R-501 Sterile SS316L Fermenter & R-502 Biomass",
+        "pfd": "SR-PFD-18 / SR-PFD-20 / DWG-09",
+        "conditions": "OD 4.8 x 16 m | 30-32 C, pH 4.5, 0.2 um HEPA | Steam Exp 160-260 C",
+        "halfcut_inside": "Jacketed SS316L fermenter w/ 2 Rushton turbines & biomass pretreatment digester",
+        "keywords": "SS316L beats Cu enzyme poisoning; physical/chemical/physicochemical/biological pretreatments"
+      },
+      {
+        "id": "U400_Ethanol_BeerStill_Decanter",
+        "name": "T-501 Beer Still, T-502 & V-501 Decanter",
+        "pfd": "SB-PFD-12 Panel B / SR-PFD-20 / DWG-15",
+        "conditions": "Breaks 95.6% EtOH-H2O azeotrope | 64.9 C ternary overhead",
+        "halfcut_inside": "Beer Still (Slops bottoms), Fusel Rectifier & Decanter phase separation weir",
+        "keywords": "Invertase/Zymase reactions; amino-acid fusel oil co-product; Decanter splits benzene layer"
+      },
+      {
+        "id": "U500_SoapFlash_GlycerineResins",
+        "name": "T-503 Colgate (OD 1.8x25m), FA Flash & Resins",
+        "pfd": "SR-PFD-19 / DWG-09",
+        "conditions": "250 C, 45 atm ZnO hydrolyzer -> FA Flash -> Cation/Anion Resins",
+        "halfcut_inside": "Fat splitter -> Overhead FA Flash Tank + sequential Cation (H+)/Anion (OH-) beds",
+        "keywords": "Overhead FA flash removes H2O/air preventing thermal darkening; resins stop MEE salt fouling"
+      },
+      {
+        "id": "U600_Leather_Tanning_Drum",
+        "name": "D-501 Rotating Chrome/Veg Tanning Drum",
+        "pfd": "SR-PFD-20 Panel B (Fig 25.6)",
+        "conditions": "OD 3.8 x 4.2 m | Ca(OH)2 -> NH4Cl bate -> Cr2(SO4)3 or Bark",
+        "halfcut_inside": "Exposed rotating tanning drum internals showing internal pegs & liquor bath",
+        "keywords": "Beamhouse -> Pickling -> Veg (sole) / Chrome Cr2(SO4)3 (soft upper) -> Finishing; Corfam"
+      }
+    ],
+    "flow_paths": [
+      {
+        "name": "Cane Mill -> Fermenter -> Beer Still -> Decanter",
+        "color": "#10b981",
+        "pts": [
+          [
+            -38.0,
+            3.5,
+            -3.0
+          ],
+          [
+            -38.0,
+            15.6,
+            8.5
+          ],
+          [
+            -23.5,
+            16.5,
+            -3.0
+          ],
+          [
+            -4.0,
+            14.0,
+            -3.0
+          ],
+          [
+            -4.0,
+            24.8,
+            -3.0
+          ],
+          [
+            3.5,
+            22.5,
+            -3.0
+          ],
+          [
+            -0.2,
+            5.7,
+            8.5
+          ]
+        ]
+      },
+      {
+        "name": "Colgate 45 atm -> FA Flash & Sweet-Water Resins",
+        "color": "#f43f5e",
+        "pts": [
+          [
+            14.5,
+            26.0,
+            -3.0
+          ],
+          [
+            21.0,
+            14.5,
+            -3.0
+          ],
+          [
+            14.5,
+            8.0,
+            8.5
+          ],
+          [
+            21.0,
+            8.0,
+            8.5
+          ]
+        ]
+      }
+    ],
+    "labels_3d": [
+      {
+        "kind": "equipment",
+        "unit_id": "U100_Structural_PipeRack",
+        "tag": "1:1 REF",
+        "title": "Operator 1.75m + 10m Rod",
+        "dims": "True 1:1 Meter Scale",
+        "cond": "Reference",
+        "pos": [
+          -47.2,
+          10.5,
+          14.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_SugarMill_4Roll_Evap",
+        "tag": "M-501",
+        "title": "4-Roll Sugarcane Mill",
+        "dims": "12 x 5 x 6.5 m",
+        "cond": "Decreasing Nip Gap",
+        "pos": [
+          -38.0,
+          8.2,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U200_SugarMill_4Roll_Evap",
+        "tag": "E-501",
+        "title": "Multi-Effect Evaporator",
+        "dims": "OD 3.2 x 14 m",
+        "cond": "57 C Vacuum MEE",
+        "pos": [
+          -38.0,
+          16.0,
+          8.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U300_Fermenter_Biomass",
+        "tag": "R-501",
+        "title": "Sterile SS316L Fermenter",
+        "dims": "OD 4.8 x 16 m + HEPA",
+        "cond": "30-32 C | pH 4.5",
+        "pos": [
+          -23.5,
+          20.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U300_Fermenter_Biomass",
+        "tag": "R-502",
+        "title": "Biomass Pretreatment",
+        "dims": "OD 2.8 x 13 m",
+        "cond": "Steam Exp 160-260 C",
+        "pos": [
+          -15.5,
+          14.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U400_Ethanol_BeerStill_Decanter",
+        "tag": "T-501 / T-502",
+        "title": "Beer Still & Fusel Rectifier",
+        "dims": "OD 3.0x24m & OD 2.6x22m",
+        "cond": "95.6% Azeotrope",
+        "pos": [
+          -0.2,
+          25.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U400_Ethanol_BeerStill_Decanter",
+        "tag": "V-501",
+        "title": "Ternary Benzene Decanter",
+        "dims": "OD 2.8 x 8.0 m",
+        "cond": "64.9 C Benzene Split",
+        "pos": [
+          -0.2,
+          7.2,
+          8.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_SoapFlash_GlycerineResins",
+        "tag": "T-503",
+        "title": "Colgate Fat Hydrolyzer",
+        "dims": "OD 1.8 x 25 m (Slender)",
+        "cond": "250 C | 45 atm ZnO",
+        "pos": [
+          14.5,
+          26.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_SoapFlash_GlycerineResins",
+        "tag": "V-502",
+        "title": "Overhead FA Flash Tank",
+        "dims": "OD 2.4 x 10 m",
+        "cond": "Removes H2O/Air",
+        "pos": [
+          21.0,
+          16.5,
+          -3.0
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U500_SoapFlash_GlycerineResins",
+        "tag": "C-501 / C-502",
+        "title": "Cation & Anion Resins",
+        "dims": "OD 1.8 x 7.5 m",
+        "cond": "Stops MEE Fouling",
+        "pos": [
+          17.8,
+          9.5,
+          8.5
+        ]
+      },
+      {
+        "kind": "equipment",
+        "unit_id": "U600_Leather_Tanning_Drum",
+        "tag": "D-501",
+        "title": "Rotating Tanning Drum",
+        "dims": "OD 3.8 x 4.2 m",
+        "cond": "Ca(OH)2 -> Cr2(SO4)3",
+        "pos": [
+          32.5,
+          8.2,
+          -3.0
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U200_SugarMill_4Roll_Evap",
+        "tag": "4 GROOVED ROLLS",
+        "title": "Narrowing Nip Gap Across 4 Stands",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          -38.0,
+          3.8,
+          -2.5
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U400_Ethanol_BeerStill_Decanter",
+        "tag": "WEIR SPLIT",
+        "title": "Benzene / H2O-EtOH Interface",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          -0.2,
+          4.5,
+          8.5
+        ]
+      },
+      {
+        "kind": "internal",
+        "unit_id": "U600_Leather_Tanning_Drum",
+        "tag": "PEGS + LIQUOR",
+        "title": "Rotating Drum Internal Agitation Pegs",
+        "dims": "",
+        "cond": "Exposed in Half-Cut",
+        "pos": [
+          32.5,
+          4.2,
+          -2.5
+        ]
+      }
+    ],
+    "connectivity_audit": {
+      "slug": "CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather",
+      "equipment_count": 12,
+      "pipe_count": 16,
+      "connected_equipment_count": 12,
+      "orphan_count": 0,
+      "orphans": [],
+      "errors": [],
+      "passed": true
+    },
+    "unit_records": {
+      "U100_Structural_PipeRack_Shared": {
+        "unit_id": "U100_Structural_PipeRack",
+        "stem": "U100_Structural_PipeRack_Shared",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U100_Structural_PipeRack_Shared.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U100_Structural_PipeRack_Shared.glb",
+        "bodies": 75,
+        "vertices": 7368,
+        "faces": 6244,
+        "nodes": 47,
+        "bbox": [
+          -53.0,
+          -0.5,
+          -22.5,
+          53.0,
+          24.0,
+          18.5
+        ]
+      },
+      "U700_Interconnecting_Piping_Shared": {
+        "unit_id": "U700_Interconnecting_Piping",
+        "stem": "U700_Interconnecting_Piping_Shared",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U700_Interconnecting_Piping_Shared.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U700_Interconnecting_Piping_Shared.glb",
+        "bodies": 82,
+        "vertices": 13912,
+        "faces": 13256,
+        "nodes": 34,
+        "bbox": [
+          -47.056400299072266,
+          3.0439999103546143,
+          -3.4560000896453857,
+          13.645999908447266,
+          19.281600952148438,
+          8.918000221252441
+        ]
+      },
+      "U200_SugarMill_4Roll_Evap_Complete": {
+        "unit_id": "U200_SugarMill_4Roll_Evap",
+        "stem": "U200_SugarMill_4Roll_Evap_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_Complete.glb",
+        "bodies": 68,
+        "vertices": 11862,
+        "faces": 11248,
+        "nodes": 56,
+        "bbox": [
+          -44.0,
+          0.0,
+          -5.5,
+          -32.0,
+          15.814399719238281,
+          10.291999816894531
+        ]
+      },
+      "U200_SugarMill_4Roll_Evap_HalfCut": {
+        "unit_id": "U200_SugarMill_4Roll_Evap",
+        "stem": "U200_SugarMill_4Roll_Evap_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_HalfCut.glb",
+        "bodies": 75,
+        "vertices": 10646,
+        "faces": 9228,
+        "nodes": 63,
+        "bbox": [
+          -44.0,
+          0.0,
+          -5.5,
+          -32.0,
+          15.814399719238281,
+          10.291999816894531
+        ]
+      },
+      "U300_Fermenter_Biomass_Complete": {
+        "unit_id": "U300_Fermenter_Biomass",
+        "stem": "U300_Fermenter_Biomass_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_Complete.glb",
+        "bodies": 57,
+        "vertices": 13380,
+        "faces": 12864,
+        "nodes": 48,
+        "bbox": [
+          -26.132617950439453,
+          0.0,
+          -5.639999866485596,
+          -13.932000160217285,
+          18.84000015258789,
+          -0.36000001430511475
+        ]
+      },
+      "U300_Fermenter_Biomass_HalfCut": {
+        "unit_id": "U300_Fermenter_Biomass",
+        "stem": "U300_Fermenter_Biomass_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_HalfCut.glb",
+        "bodies": 79,
+        "vertices": 11858,
+        "faces": 9612,
+        "nodes": 70,
+        "bbox": [
+          -26.139999389648438,
+          0.0,
+          -5.639999866485596,
+          -13.932000160217285,
+          18.84000015258789,
+          -1.4320000410079956
+        ]
+      },
+      "U400_Ethanol_BeerStill_Decanter_Complete": {
+        "unit_id": "U400_Ethanol_BeerStill_Decanter",
+        "stem": "U400_Ethanol_BeerStill_Decanter_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_Complete.glb",
+        "bodies": 163,
+        "vertices": 30459,
+        "faces": 28968,
+        "nodes": 115,
+        "bbox": [
+          -5.693999767303467,
+          0.0,
+          -4.679999828338623,
+          4.989999771118164,
+          25.081600189208984,
+          9.899999618530273
+        ]
+      },
+      "U400_Ethanol_BeerStill_Decanter_HalfCut": {
+        "unit_id": "U400_Ethanol_BeerStill_Decanter",
+        "stem": "U400_Ethanol_BeerStill_Decanter_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_HalfCut.glb",
+        "bodies": 187,
+        "vertices": 27946,
+        "faces": 24124,
+        "nodes": 139,
+        "bbox": [
+          -5.693999767303467,
+          0.0,
+          -4.679999828338623,
+          4.989999771118164,
+          25.081600189208984,
+          9.199999809265137
+        ]
+      },
+      "U500_SoapFlash_GlycerineResins_Complete": {
+        "unit_id": "U500_SoapFlash_GlycerineResins",
+        "stem": "U500_SoapFlash_GlycerineResins_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_Complete.glb",
+        "bodies": 204,
+        "vertices": 41809,
+        "faces": 40048,
+        "nodes": 155,
+        "bbox": [
+          13.491999626159668,
+          0.0,
+          -4.343999862670898,
+          26.04599952697754,
+          26.23040008544922,
+          9.508000373840332
+        ]
+      },
+      "U500_SoapFlash_GlycerineResins_HalfCut": {
+        "unit_id": "U500_SoapFlash_GlycerineResins",
+        "stem": "U500_SoapFlash_GlycerineResins_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_HalfCut.glb",
+        "bodies": 228,
+        "vertices": 36828,
+        "faces": 31920,
+        "nodes": 179,
+        "bbox": [
+          13.491999626159668,
+          0.0,
+          -4.343999862670898,
+          26.04599952697754,
+          26.23040008544922,
+          9.508000373840332
+        ]
+      },
+      "U600_Leather_Tanning_Drum_Complete": {
+        "unit_id": "U600_Leather_Tanning_Drum",
+        "stem": "U600_Leather_Tanning_Drum_Complete",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_Complete.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_Complete.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_Complete.glb",
+        "bodies": 47,
+        "vertices": 9190,
+        "faces": 8760,
+        "nodes": 27,
+        "bbox": [
+          27.95400047302246,
+          0.0,
+          -4.900000095367432,
+          40.54600143432617,
+          7.104000091552734,
+          -1.100000023841858
+        ]
+      },
+      "U600_Leather_Tanning_Drum_HalfCut": {
+        "unit_id": "U600_Leather_Tanning_Drum",
+        "stem": "U600_Leather_Tanning_Drum_HalfCut",
+        "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_HalfCut.SLDPRT",
+        "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_HalfCut.STEP",
+        "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_HalfCut.glb",
+        "bodies": 59,
+        "vertices": 9166,
+        "faces": 7980,
+        "nodes": 39,
+        "bbox": [
+          27.95400047302246,
+          0.0,
+          -4.900000095367432,
+          40.54600143432617,
+          7.104000091552734,
+          -2.049999952316284
+        ]
+      }
+    }
+  }
+}

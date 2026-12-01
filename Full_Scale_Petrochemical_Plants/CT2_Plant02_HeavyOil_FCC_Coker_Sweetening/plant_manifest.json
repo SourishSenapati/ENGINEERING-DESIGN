@@ -1,0 +1,619 @@
+{
+  "slug": "CT2_Plant02_HeavyOil_FCC_Coker_Sweetening",
+  "title": "Plant 02 (1:1 m): Heavy Oil Conversion (FCC, Visbreaker, Coker) & Sweetening",
+  "exam_part": "Part I (SR-C06, SR-C08, SR-C09, SR-C18) & Part II (SB-C08, SB-C09, SB-C15)",
+  "elapsed_sec": 533.02,
+  "scale_meta": {
+    "scale": "1:1 meters",
+    "operator_height_m": 1.75,
+    "grid_step_m": 5.0
+  },
+  "modes": {
+    "Complete": {
+      "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.SLDASM",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.glb",
+      "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.obj",
+      "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.mtl",
+      "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_Complete.stl",
+      "sldasm_bytes": 1666059,
+      "step_bytes": 7991846,
+      "glb_bytes": 3921640,
+      "obj_bytes": 8470914,
+      "stl_bytes": 6989484,
+      "bodies": 773,
+      "vertices": 146853,
+      "faces": 139788
+    },
+    "HalfCut": {
+      "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.SLDASM",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.glb",
+      "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.obj",
+      "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.mtl",
+      "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening_HalfCut.stl",
+      "sldasm_bytes": 2075330,
+      "step_bytes": 19393513,
+      "glb_bytes": 3542252,
+      "obj_bytes": 7494992,
+      "stl_bytes": 5829684,
+      "bodies": 884,
+      "vertices": 134108,
+      "faces": 116592
+    }
+  },
+  "units_meta": [
+    {
+      "id": "U200_FCC_Riser_Regen",
+      "name": "FCC Riser, Regenerator & T-201 Main Frac",
+      "pfd": "SR-PFD-12 / SR-PFD-13 / DWG-05",
+      "conditions": "Riser 500-540 C, 34 m | Regen OD 10.5 m, 650-730 C | Frac 36 m",
+      "halfcut_inside": "2 disengager cyclones, spent/regen standpipes & dense fluidized tan zeolite bed",
+      "keywords": "50 um feed drops <0.1s, carbonium ion cracking, attrition+shrinkage, Main Fractionator"
+    },
+    {
+      "id": "U300_Visbreaker_Soaker_1_7",
+      "name": "Visbreaker (Coil + 435 C Soaker + Frac)",
+      "pfd": "SR-PFD-11 / DWG-06",
+      "conditions": "Furnace 485 C | Soaker 435 C (OD 3.2 x 16 m) -> T-202 (28 m)",
+      "halfcut_inside": "Exposed heating coils + sieve-baffled Soaker Drum & Fractionator trays",
+      "keywords": "Lower Soaker T (435 C) + adiabatic soak yields LESS COKE than high-T coil VB"
+    },
+    {
+      "id": "U400_Delayed_Coker_Twin",
+      "name": "Delayed Coker Twin Drums & 64 m Derrick",
+      "pfd": "SR-PFD-16 / DWG-06",
+      "conditions": "OD 7.6 x 28 m drums on 10 m deck + 26 m derrick (top 64 m)",
+      "halfcut_inside": "Drum A filled w/ pet-coke bed; Drum B w/ hydraulic cutting derrick & water-jet lance",
+      "keywords": "CDE = (CCRf - CCRl)/CCRf, Sulfur raises coke yield & forms inseparable S-Coke bond"
+    },
+    {
+      "id": "U500_Merox_1_5_Minalk_DIP",
+      "name": "Merox Sweetening (1-5 & Minalk DIP)",
+      "pfd": "SR-PFD-08 / SB-PFD-05 / DWG-11",
+      "conditions": "Extractor + Oxidizer (OD 2.4 m) + V-201 DIP Settler",
+      "halfcut_inside": "1. Extractor trays, 2. Oxidizer tower, 4. Horizontal Settler dual phases + DIP",
+      "keywords": "4 NaSR + O2 + 2 H2O -> 2 RSSR + 4 NaOH; Minalk DIP stops peroxide attack"
+    },
+    {
+      "id": "U600_Cat_Desulf_R1_R2",
+      "name": "Cat Desulfurization Twin R1/R2 & V-202",
+      "pfd": "SR-PFD-09 / DWG-12",
+      "conditions": "350-400 C vapor over Clay/Bauxite | Steam + Air regen",
+      "halfcut_inside": "Swing R1 active bauxite bed (R-SH -> H2S) + R2 regen bed + V-202 H2/Fuel Gas sep",
+      "keywords": "Unlike Merox, cracks R-SH completely to H2S (stripped out) below 400 C"
+    }
+  ],
+  "flow_paths": [
+    {
+      "name": "FCC Riser -> Disengager -> Regen & Main Frac",
+      "color": "#f59e0b",
+      "pts": [
+        [
+          -40.5,
+          2.5,
+          -3.0
+        ],
+        [
+          -40.5,
+          38.6,
+          -3.0
+        ],
+        [
+          -29.0,
+          24.5,
+          -3.0
+        ],
+        [
+          -18.5,
+          24.0,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "name": "Visbreaker -> Delayed Coker Twin Drums",
+      "color": "#38bdf8",
+      "pts": [
+        [
+          -9.5,
+          8.5,
+          -3.0
+        ],
+        [
+          -1.5,
+          16.5,
+          -3.0
+        ],
+        [
+          -1.5,
+          18.2,
+          8.5
+        ],
+        [
+          9.5,
+          11.2,
+          -3.0
+        ],
+        [
+          9.5,
+          40.2,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "name": "Merox 1-5 -> DIP -> Cat Desulf R1/R2",
+      "color": "#10b981",
+      "pts": [
+        [
+          28.0,
+          15.0,
+          -3.0
+        ],
+        [
+          32.5,
+          17.0,
+          -3.0
+        ],
+        [
+          30.2,
+          5.7,
+          8.4
+        ],
+        [
+          38.5,
+          12.0,
+          -3.0
+        ],
+        [
+          43.3,
+          15.0,
+          -3.0
+        ],
+        [
+          41.0,
+          5.7,
+          7.4
+        ]
+      ]
+    }
+  ],
+  "labels_3d": [
+    {
+      "kind": "equipment",
+      "unit_id": "U100_Structural_PipeRack",
+      "tag": "1:1 REF",
+      "title": "Operator 1.75m + 10m Rod",
+      "dims": "True 1:1 Meter Scale",
+      "cond": "Reference",
+      "pos": [
+        -47.2,
+        10.5,
+        14.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_FCC_Riser_Regen",
+      "tag": "R-201",
+      "title": "FCC Riser + Disengager",
+      "dims": "Riser OD 1.4x34m",
+      "cond": "520 C | <0.1s Mix",
+      "pos": [
+        -40.5,
+        39.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_FCC_Riser_Regen",
+      "tag": "R-202",
+      "title": "FCC Regenerator",
+      "dims": "OD 10.5 x 24.0 m",
+      "cond": "650-730 C | Zeolite",
+      "pos": [
+        -29.0,
+        26.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_FCC_Riser_Regen",
+      "tag": "T-201",
+      "title": "FCC Main Fractionator",
+      "dims": "OD 4.2 x 36.0 m",
+      "cond": "9 Trays | Slurry Bot",
+      "pos": [
+        -18.5,
+        37.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U300_Visbreaker_Soaker_1_7",
+      "tag": "F-201 / D-201",
+      "title": "VB Coil Furnace + Soaker",
+      "dims": "Soaker OD 3.2 x 16 m",
+      "cond": "485 -> 435 C Less Coke",
+      "pos": [
+        -5.5,
+        18.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U300_Visbreaker_Soaker_1_7",
+      "tag": "T-202",
+      "title": "VB Fractionator",
+      "dims": "OD 3.6 x 28.0 m",
+      "cond": "Distillate -> VR",
+      "pos": [
+        -1.5,
+        29.0,
+        8.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U400_Delayed_Coker_Twin",
+      "tag": "D-202A / B",
+      "title": "Coker Twin Drums + 26m Derrick",
+      "dims": "OD 7.6 x 28 m | Top 64 m",
+      "cond": "500-650 C Cyclic",
+      "pos": [
+        14.5,
+        64.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_Merox_1_5_Minalk_DIP",
+      "tag": "T-203 / T-204",
+      "title": "Merox 1 Extractor & 2 Oxidizer",
+      "dims": "OD 2.4 x 14-16 m",
+      "cond": "Co-Pc + Air",
+      "pos": [
+        30.2,
+        18.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_Merox_1_5_Minalk_DIP",
+      "tag": "V-201",
+      "title": "Merox 4 Settler / DIP",
+      "dims": "OD 3.0 x 9.0 m",
+      "cond": "NaOH + DIP 90% S",
+      "pos": [
+        30.2,
+        6.2,
+        8.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U600_Cat_Desulf_R1_R2",
+      "tag": "R-203 / R-204",
+      "title": "Cat Desulf Bauxite R1/R2",
+      "dims": "OD 3.0 x 14 m",
+      "cond": "350-400 C | RSH->H2S",
+      "pos": [
+        40.9,
+        17.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U600_Cat_Desulf_R1_R2",
+      "tag": "V-202",
+      "title": "Desulf H2/Gas Separator",
+      "dims": "OD 2.2 x 7.0 m",
+      "cond": "Sweet Naphtha Out",
+      "pos": [
+        41.0,
+        6.2,
+        7.5
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U200_FCC_Riser_Regen",
+      "tag": "CYCLONES + BED",
+      "title": "2 Cyclones & Fluid Zeolite Bed",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        -29.0,
+        11.5,
+        -2.5
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U400_Delayed_Coker_Twin",
+      "tag": "PET COKE / JET",
+      "title": "Drum A Coke Fill | B Hydro Lance",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        14.2,
+        22.0,
+        -2.5
+      ]
+    },
+    {
+      "kind": "stream",
+      "unit_id": "U200_FCC_Riser_Regen",
+      "tag": "STREAM",
+      "title": "Spent & Regen Standpipes ->",
+      "dims": "",
+      "cond": "",
+      "pos": [
+        -34.5,
+        25.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "stream",
+      "unit_id": "U400_Delayed_Coker_Twin",
+      "tag": "STREAM",
+      "title": "Coker Vapor -> Merox ->",
+      "dims": "",
+      "cond": "",
+      "pos": [
+        24.0,
+        41.5,
+        -3.0
+      ]
+    }
+  ],
+  "connectivity_audit": {
+    "slug": "CT2_Plant02_HeavyOil_FCC_Coker_Sweetening",
+    "equipment_count": 14,
+    "pipe_count": 17,
+    "connected_equipment_count": 14,
+    "orphan_count": 0,
+    "orphans": [],
+    "errors": [],
+    "passed": true
+  },
+  "unit_records": {
+    "U100_Structural_PipeRack_Shared": {
+      "unit_id": "U100_Structural_PipeRack",
+      "stem": "U100_Structural_PipeRack_Shared",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U100_Structural_PipeRack_Shared.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U100_Structural_PipeRack_Shared.glb",
+      "bodies": 75,
+      "vertices": 7368,
+      "faces": 6244,
+      "nodes": 47,
+      "bbox": [
+        -53.0,
+        -0.5,
+        -22.5,
+        53.0,
+        24.0,
+        18.5
+      ]
+    },
+    "U700_Interconnecting_Piping_Shared": {
+      "unit_id": "U700_Interconnecting_Piping",
+      "stem": "U700_Interconnecting_Piping_Shared",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U700_Interconnecting_Piping_Shared.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U700_Interconnecting_Piping_Shared.glb",
+      "bodies": 167,
+      "vertices": 28416,
+      "faces": 27080,
+      "nodes": 60,
+      "bbox": [
+        -47.569000244140625,
+        1.9299999475479126,
+        -11.255999565124512,
+        38.880001068115234,
+        42.28160095214844,
+        9.031999588012695
+      ]
+    },
+    "U200_FCC_Riser_Regen_Complete": {
+      "unit_id": "U200_FCC_Riser_Regen",
+      "stem": "U200_FCC_Riser_Regen_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_Complete.glb",
+      "bodies": 140,
+      "vertices": 29862,
+      "faces": 28756,
+      "nodes": 105,
+      "bbox": [
+        -44.24259948730469,
+        0.0,
+        -8.880000114440918,
+        -16.148000717163086,
+        41.07600021362305,
+        3.0759999752044678
+      ]
+    },
+    "U200_FCC_Riser_Regen_HalfCut": {
+      "unit_id": "U200_FCC_Riser_Regen",
+      "stem": "U200_FCC_Riser_Regen_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_HalfCut.glb",
+      "bodies": 166,
+      "vertices": 25644,
+      "faces": 21964,
+      "nodes": 131,
+      "bbox": [
+        -44.25,
+        0.0,
+        -8.880000114440918,
+        -16.148000717163086,
+        41.07600021362305,
+        3.0759999752044678
+      ]
+    },
+    "U300_Visbreaker_Soaker_1_7_Complete": {
+      "unit_id": "U300_Visbreaker_Soaker_1_7",
+      "stem": "U300_Visbreaker_Soaker_1_7_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_Complete.glb",
+      "bodies": 123,
+      "vertices": 21805,
+      "faces": 20684,
+      "nodes": 103,
+      "bbox": [
+        -13.5,
+        0.0,
+        -5.75,
+        0.5091143250465393,
+        29.041200637817383,
+        10.515999794006348
+      ]
+    },
+    "U300_Visbreaker_Soaker_1_7_HalfCut": {
+      "unit_id": "U300_Visbreaker_Soaker_1_7",
+      "stem": "U300_Visbreaker_Soaker_1_7_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_HalfCut.glb",
+      "bodies": 136,
+      "vertices": 19352,
+      "faces": 16632,
+      "nodes": 116,
+      "bbox": [
+        -13.5,
+        0.0,
+        -5.75,
+        0.5091143250465393,
+        29.041200637817383,
+        10.515999794006348
+      ]
+    },
+    "U400_Delayed_Coker_Twin_Complete": {
+      "unit_id": "U400_Delayed_Coker_Twin",
+      "stem": "U400_Delayed_Coker_Twin_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_Complete.glb",
+      "bodies": 32,
+      "vertices": 9658,
+      "faces": 9412,
+      "nodes": 30,
+      "bbox": [
+        5.0,
+        0.0,
+        -7.5,
+        23.5,
+        64.0,
+        1.5
+      ]
+    },
+    "U400_Delayed_Coker_Twin_HalfCut": {
+      "unit_id": "U400_Delayed_Coker_Twin",
+      "stem": "U400_Delayed_Coker_Twin_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_HalfCut.glb",
+      "bodies": 56,
+      "vertices": 8598,
+      "faces": 6748,
+      "nodes": 56,
+      "bbox": [
+        5.0,
+        0.0,
+        -7.5,
+        23.5,
+        64.0,
+        1.5
+      ]
+    },
+    "U500_Merox_1_5_Minalk_DIP_Complete": {
+      "unit_id": "U500_Merox_1_5_Minalk_DIP",
+      "stem": "U500_Merox_1_5_Minalk_DIP_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_Complete.glb",
+      "bodies": 111,
+      "vertices": 23260,
+      "faces": 22228,
+      "nodes": 85,
+      "bbox": [
+        24.424999237060547,
+        0.0,
+        -4.343999862670898,
+        35.974998474121094,
+        17.780000686645508,
+        10.0
+      ]
+    },
+    "U500_Merox_1_5_Minalk_DIP_HalfCut": {
+      "unit_id": "U500_Merox_1_5_Minalk_DIP",
+      "stem": "U500_Merox_1_5_Minalk_DIP_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_HalfCut.glb",
+      "bodies": 135,
+      "vertices": 20750,
+      "faces": 17384,
+      "nodes": 109,
+      "bbox": [
+        24.424999237060547,
+        0.0,
+        -4.343999862670898,
+        35.974998474121094,
+        17.780000686645508,
+        9.25
+      ]
+    },
+    "U600_Cat_Desulf_R1_R2_Complete": {
+      "unit_id": "U600_Cat_Desulf_R1_R2",
+      "stem": "U600_Cat_Desulf_R1_R2_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_Complete.glb",
+      "bodies": 125,
+      "vertices": 26484,
+      "faces": 25384,
+      "nodes": 83,
+      "bbox": [
+        36.665000915527344,
+        0.0,
+        -4.679999828338623,
+        48.04600143432617,
+        16.23040008544922,
+        8.600000381469727
+      ]
+    },
+    "U600_Cat_Desulf_R1_R2_HalfCut": {
+      "unit_id": "U600_Cat_Desulf_R1_R2",
+      "stem": "U600_Cat_Desulf_R1_R2_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_HalfCut.glb",
+      "bodies": 149,
+      "vertices": 23980,
+      "faces": 20540,
+      "nodes": 107,
+      "bbox": [
+        36.665000915527344,
+        0.0,
+        -4.679999828338623,
+        48.04600143432617,
+        16.23040008544922,
+        8.050000190734863
+      ]
+    }
+  }
+}

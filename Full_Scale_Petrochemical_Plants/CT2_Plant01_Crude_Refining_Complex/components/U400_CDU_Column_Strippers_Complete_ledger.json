@@ -1,0 +1,2946 @@
+{
+  "unit_id": "U400_CDU_Column_Strippers",
+  "stem": "U400_CDU_Column_Strippers_Complete",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_Complete.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_Complete.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_Complete.glb",
+  "bodies": 225,
+  "vertices": 42574,
+  "faces": 40616,
+  "nodes": 153,
+  "bbox": [
+    -6.184999942779541,
+    0.0,
+    -5.239999771118164,
+    5.599999904632568,
+    44.107200622558594,
+    13.850000381469727
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U400_CDU_Col_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-101_CDU_Skirt",
+      "bbox": [
+        -3.96,
+        0.0,
+        -4.96,
+        -0.040000000000000036,
+        4.0,
+        -1.04
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_002",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_BaseRing",
+      "bbox": [
+        -4.24,
+        0.05,
+        -5.24,
+        0.2400000000000002,
+        0.21000000000000002,
+        -0.7599999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_003",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_BaseRing_Neck",
+      "bbox": [
+        -4.1240000000000006,
+        0.21000000000000002,
+        -5.1240000000000006,
+        0.12400000000000011,
+        0.338,
+        -0.8759999999999999
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_004",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_BaseRing_Bolts_01",
+      "bbox": [
+        0.0720000000000003,
+        0.042,
+        -3.014,
+        0.1000000000000003,
+        0.21800000000000003,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_005",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_BaseRing_Bolts_02",
+      "bbox": [
+        -0.5389752544448616,
+        0.042,
+        -1.5389752544448616,
+        -0.5109752544448616,
+        0.21800000000000003,
+        -1.5109752544448616
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_006",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_BaseRing_Bolts_03",
+      "bbox": [
+        -2.014,
+        0.042,
+        -0.9279999999999997,
+        -1.9859999999999998,
+        0.21800000000000003,
+        -0.8999999999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_007",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_BaseRing_Bolts_04",
+      "bbox": [
+        -3.4890247455551378,
+        0.042,
+        -1.5389752544448616,
+        -3.461024745555138,
+        0.21800000000000003,
+        -1.5109752544448616
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_008",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_BaseRing_Bolts_05",
+      "bbox": [
+        -4.1000000000000005,
+        0.042,
+        -3.0139999999999993,
+        -4.072,
+        0.21800000000000003,
+        -2.9859999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_009",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_BaseRing_Bolts_06",
+      "bbox": [
+        -3.4890247455551386,
+        0.042,
+        -4.489024745555138,
+        -3.461024745555139,
+        0.21800000000000003,
+        -4.461024745555138
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_010",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_BaseRing_Bolts_07",
+      "bbox": [
+        -2.0140000000000002,
+        0.042,
+        -5.1000000000000005,
+        -1.9860000000000004,
+        0.21800000000000003,
+        -5.072
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_011",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_BaseRing_Bolts_08",
+      "bbox": [
+        -0.538975254444862,
+        0.042,
+        -4.489024745555139,
+        -0.510975254444862,
+        0.21800000000000003,
+        -4.461024745555139
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_012",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-101_CDU_Shell",
+      "bbox": [
+        -4.0,
+        4.0,
+        -5.0,
+        0.0,
+        40.0,
+        -1.0
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_013",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-101_CDU_TopHead",
+      "bbox": [
+        -4.0,
+        40.0,
+        -5.0,
+        0.0,
+        41.0,
+        -1.0
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_014",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-101_CDU_BotHead",
+      "bbox": [
+        -4.0,
+        3.0,
+        -5.0,
+        0.0,
+        4.0,
+        -1.0
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_015",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101_CDU_Tray_1",
+      "bbox": [
+        -3.7954999999999997,
+        8.32,
+        -4.7955,
+        -0.20450000000000013,
+        8.608,
+        -1.2045000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_016",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_Downcomer_1",
+      "bbox": [
+        -1.0928,
+        7.024,
+        -3.9072,
+        -0.7904,
+        8.32,
+        -2.8487999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_017",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101_CDU_Tray_2",
+      "bbox": [
+        -3.7954999999999997,
+        11.52,
+        -4.7955,
+        -0.20450000000000013,
+        11.808,
+        -1.2045000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_018",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_Downcomer_2",
+      "bbox": [
+        -3.2096,
+        10.224,
+        -3.9072,
+        -2.9071999999999996,
+        11.52,
+        -2.8487999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_019",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101_CDU_Tray_3",
+      "bbox": [
+        -3.7954999999999997,
+        14.719999999999999,
+        -4.7955,
+        -0.20450000000000013,
+        15.008,
+        -1.2045000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_020",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_Downcomer_3",
+      "bbox": [
+        -1.0928,
+        13.424,
+        -3.9072,
+        -0.7904,
+        14.719999999999999,
+        -2.8487999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_021",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101_CDU_Tray_4",
+      "bbox": [
+        -3.7954999999999997,
+        17.92,
+        -4.7955,
+        -0.20450000000000013,
+        18.208000000000002,
+        -1.2045000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_Downcomer_4",
+      "bbox": [
+        -3.2096,
+        16.624000000000002,
+        -3.9072,
+        -2.9071999999999996,
+        17.92,
+        -2.8487999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_023",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101_CDU_Tray_5",
+      "bbox": [
+        -3.7954999999999997,
+        21.119999999999997,
+        -4.7955,
+        -0.20450000000000013,
+        21.407999999999998,
+        -1.2045000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_024",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_Downcomer_5",
+      "bbox": [
+        -1.0928,
+        19.823999999999998,
+        -3.9072,
+        -0.7904,
+        21.119999999999997,
+        -2.8487999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_025",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101_CDU_Tray_6",
+      "bbox": [
+        -3.7954999999999997,
+        24.32,
+        -4.7955,
+        -0.20450000000000013,
+        24.608,
+        -1.2045000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_026",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_Downcomer_6",
+      "bbox": [
+        -3.2096,
+        23.024,
+        -3.9072,
+        -2.9071999999999996,
+        24.32,
+        -2.8487999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_027",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101_CDU_Tray_7",
+      "bbox": [
+        -3.7954999999999997,
+        27.52,
+        -4.7955,
+        -0.20450000000000013,
+        27.808,
+        -1.2045000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_Downcomer_7",
+      "bbox": [
+        -1.0928,
+        26.224,
+        -3.9072,
+        -0.7904,
+        27.52,
+        -2.8487999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_029",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101_CDU_Tray_8",
+      "bbox": [
+        -3.7954999999999997,
+        30.720000000000002,
+        -4.7955,
+        -0.20450000000000013,
+        31.008000000000003,
+        -1.2045000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_Downcomer_8",
+      "bbox": [
+        -3.2096,
+        29.424000000000003,
+        -3.9072,
+        -2.9071999999999996,
+        30.720000000000002,
+        -2.8487999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_031",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101_CDU_Tray_9",
+      "bbox": [
+        -3.7954999999999997,
+        33.92,
+        -4.7955,
+        -0.20450000000000013,
+        34.208,
+        -1.2045000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_Downcomer_9",
+      "bbox": [
+        -1.0928,
+        32.624,
+        -3.9072,
+        -0.7904,
+        33.92,
+        -2.8487999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_033",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101_CDU_Tray_10",
+      "bbox": [
+        -3.7954999999999997,
+        37.120000000000005,
+        -4.7955,
+        -0.20450000000000013,
+        37.408,
+        -1.2045000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_Downcomer_10",
+      "bbox": [
+        -3.2096,
+        35.824000000000005,
+        -3.9072,
+        -2.9071999999999996,
+        37.120000000000005,
+        -2.8487999999999998
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_035",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "T-101_CDU_BottomPool",
+      "bbox": [
+        -3.7765999999999997,
+        4.12,
+        -4.7766,
+        -0.22340000000000027,
+        6.88,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_OvhdNozzle",
+      "bbox": [
+        -2.45,
+        40.85,
+        -3.45,
+        -1.55,
+        41.9,
+        -2.55
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_037",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_PSV_Inlet",
+      "bbox": [
+        -3.026,
+        40.7,
+        -3.4259999999999997,
+        -2.774,
+        41.148,
+        -3.174
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_038",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_PSV_InletFlange",
+      "bbox": [
+        -3.152,
+        40.7,
+        -3.5519999999999996,
+        -2.6479999999999997,
+        40.812000000000005,
+        -3.048
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_039",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_PSV_InletFlange_Neck",
+      "bbox": [
+        -3.04868,
+        40.812000000000005,
+        -3.44868,
+        -2.7513199999999998,
+        40.9016,
+        -3.1513199999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_040",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -2.7060999999999997,
+        40.692,
+        -3.3139999999999996,
+        -2.6781,
+        40.82000000000001,
+        -3.286
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_041",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -2.9139999999999997,
+        40.692,
+        -3.1060999999999996,
+        -2.886,
+        40.82000000000001,
+        -3.0781
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_042",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -3.1218999999999997,
+        40.692,
+        -3.3139999999999996,
+        -3.0939,
+        40.82000000000001,
+        -3.286
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_043",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -2.9139999999999997,
+        40.692,
+        -3.5218999999999996,
+        -2.886,
+        40.82000000000001,
+        -3.4939
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_044",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-101_CDU_PSV_Body",
+      "bbox": [
+        -3.1268,
+        41.148,
+        -3.5267999999999997,
+        -2.6732,
+        41.652,
+        -3.0732
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_045",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-101_CDU_PSV_Bonnet",
+      "bbox": [
+        -3.0764,
+        41.652,
+        -3.4764,
+        -2.7236,
+        42.268,
+        -3.1235999999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_046",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101_CDU_PSV_Outlet",
+      "bbox": [
+        -2.9,
+        41.1732,
+        -3.4539999999999997,
+        -2.284,
+        41.48120000000001,
+        -3.146
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_047",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "CDU_Steam_Sparger",
+      "bbox": [
+        -3.4,
+        4.8,
+        -4.4,
+        -0.6000000000000001,
+        5.1,
+        -1.6
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_048",
+      "material": "SS304_SATIN",
+      "subtag": "T-101A_KeroStrip_Shell",
+      "bbox": [
+        4.0,
+        19.0,
+        -3.8,
+        5.6,
+        28.5,
+        -2.2
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_049",
+      "material": "SS304_SATIN",
+      "subtag": "T-101A_KeroStrip_TopHead",
+      "bbox": [
+        4.0,
+        28.5,
+        -3.8,
+        5.6,
+        28.9,
+        -2.2
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_050",
+      "material": "SS304_SATIN",
+      "subtag": "T-101A_KeroStrip_BotHead",
+      "bbox": [
+        4.0,
+        18.6,
+        -3.8,
+        5.6,
+        19.0,
+        -2.2
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_051",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101A_KeroStrip_Tray_1",
+      "bbox": [
+        4.116,
+        20.14,
+        -3.684,
+        5.484,
+        20.26,
+        -2.316
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_052",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_Downcomer_1",
+      "bbox": [
+        5.1032,
+        19.0,
+        -3.3456,
+        5.3031999999999995,
+        20.14,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_053",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101A_KeroStrip_Tray_2",
+      "bbox": [
+        4.116,
+        23.94,
+        -3.684,
+        5.484,
+        24.060000000000002,
+        -2.316
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_054",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_Downcomer_2",
+      "bbox": [
+        4.2968,
+        22.8,
+        -3.3456,
+        4.4967999999999995,
+        23.94,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_055",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101A_KeroStrip_Tray_3",
+      "bbox": [
+        4.116,
+        27.740000000000002,
+        -3.684,
+        5.484,
+        27.860000000000003,
+        -2.316
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_056",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_Downcomer_3",
+      "bbox": [
+        5.1032,
+        26.6,
+        -3.3456,
+        5.3031999999999995,
+        27.740000000000002,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_OvhdNozzle",
+      "bbox": [
+        4.608,
+        28.75,
+        -3.192,
+        4.992,
+        29.7,
+        -2.808
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_058",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_PSV_Inlet",
+      "bbox": [
+        4.367999999999999,
+        28.78,
+        -3.192,
+        4.512,
+        29.036,
+        -3.048
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_059",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_PSV_InletFlange",
+      "bbox": [
+        4.295999999999999,
+        28.78,
+        -3.2640000000000002,
+        4.584,
+        28.844,
+        -2.976
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_060",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_PSV_InletFlange_Neck",
+      "bbox": [
+        4.35504,
+        28.844,
+        -3.2049600000000003,
+        4.524959999999999,
+        28.895200000000003,
+        -3.03504
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_061",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        4.54728,
+        28.772000000000002,
+        -3.13152,
+        4.57032,
+        28.852,
+        -3.10848
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_062",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        4.4284799999999995,
+        28.772000000000002,
+        -3.0127200000000003,
+        4.4515199999999995,
+        28.852,
+        -2.9896800000000003
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_063",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        4.309679999999999,
+        28.772000000000002,
+        -3.13152,
+        4.332719999999999,
+        28.852,
+        -3.10848
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_064",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        4.4284799999999995,
+        28.772000000000002,
+        -3.25032,
+        4.4515199999999995,
+        28.852,
+        -3.22728
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_065",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-101A_KeroStrip_PSV_Body",
+      "bbox": [
+        4.3104,
+        29.036,
+        -3.2496,
+        4.569599999999999,
+        29.324,
+        -2.9904
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_066",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-101A_KeroStrip_PSV_Bonnet",
+      "bbox": [
+        4.3392,
+        29.324,
+        -3.2208,
+        4.540799999999999,
+        29.676000000000002,
+        -3.0192
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_067",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101A_KeroStrip_PSV_Outlet",
+      "bbox": [
+        4.4399999999999995,
+        29.0504,
+        -3.208,
+        4.792,
+        29.2264,
+        -3.032
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_068",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        0.0,
+        25.84,
+        -3.16,
+        4.0,
+        26.16,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_069",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -0.04,
+        25.696,
+        -3.304,
+        0.04,
+        26.304,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_070",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -0.046,
+        25.988,
+        -2.7584,
+        0.046,
+        26.012,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_071",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -0.046,
+        26.207624042399733,
+        -2.8851999999999998,
+        0.046,
+        26.231624042399734,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_072",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -0.046,
+        26.207624042399733,
+        -3.1388,
+        0.046,
+        26.231624042399734,
+        -3.1148
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_073",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -0.046,
+        25.988,
+        -3.2656,
+        0.046,
+        26.012,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_074",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -0.046,
+        25.768375957600266,
+        -3.1388000000000003,
+        0.046,
+        25.792375957600267,
+        -3.1148000000000002
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_075",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -0.046,
+        25.768375957600266,
+        -2.8851999999999998,
+        0.046,
+        25.792375957600267,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_076",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        3.96,
+        25.696,
+        -3.304,
+        4.04,
+        26.304,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_077",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        3.954,
+        25.988,
+        -2.7584,
+        4.046,
+        26.012,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_078",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        3.954,
+        26.207624042399733,
+        -2.8851999999999998,
+        4.046,
+        26.231624042399734,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_079",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        3.954,
+        26.207624042399733,
+        -3.1388,
+        4.046,
+        26.231624042399734,
+        -3.1148
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_080",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        3.954,
+        25.988,
+        -3.2656,
+        4.046,
+        26.012,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_081",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        3.954,
+        25.768375957600266,
+        -3.1388000000000003,
+        4.046,
+        25.792375957600267,
+        -3.1148000000000002
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_082",
+      "material": "Draw_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        3.954,
+        25.768375957600266,
+        -2.8851999999999998,
+        4.046,
+        25.792375957600267,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_083",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        0.0,
+        27.56,
+        -3.14,
+        4.0,
+        27.84,
+        -2.86
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_084",
+      "material": "StripVap_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        3.96,
+        27.433999999999997,
+        -3.266,
+        4.04,
+        27.966,
+        -2.734
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_085",
+      "material": "StripVap_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        3.954,
+        27.688,
+        -2.7901,
+        4.046,
+        27.712,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_086",
+      "material": "StripVap_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        3.954,
+        27.9099,
+        -3.012,
+        4.046,
+        27.9339,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_087",
+      "material": "StripVap_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        3.954,
+        27.688,
+        -3.2339,
+        4.046,
+        27.712,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_088",
+      "material": "StripVap_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        3.954,
+        27.466099999999997,
+        -3.012,
+        4.046,
+        27.490099999999998,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_089",
+      "material": "StripVap_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -0.04,
+        27.433999999999997,
+        -3.266,
+        0.04,
+        27.966,
+        -2.734
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_090",
+      "material": "StripVap_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -0.046,
+        27.688,
+        -2.7901,
+        0.046,
+        27.712,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_091",
+      "material": "StripVap_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -0.046,
+        27.9099,
+        -3.012,
+        0.046,
+        27.9339,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_092",
+      "material": "StripVap_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -0.046,
+        27.688,
+        -3.2339,
+        0.046,
+        27.712,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_093",
+      "material": "StripVap_T-101A_KeroStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -0.046,
+        27.466099999999997,
+        -3.012,
+        0.046,
+        27.490099999999998,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_094",
+      "material": "SS304_SATIN",
+      "subtag": "T-101B_DieselStrip_Shell",
+      "bbox": [
+        4.0,
+        7.5,
+        -3.8,
+        5.6,
+        17.0,
+        -2.2
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_095",
+      "material": "SS304_SATIN",
+      "subtag": "T-101B_DieselStrip_TopHead",
+      "bbox": [
+        4.0,
+        17.0,
+        -3.8,
+        5.6,
+        17.4,
+        -2.2
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_096",
+      "material": "SS304_SATIN",
+      "subtag": "T-101B_DieselStrip_BotHead",
+      "bbox": [
+        4.0,
+        7.1,
+        -3.8,
+        5.6,
+        7.5,
+        -2.2
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_097",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101B_DieselStrip_Tray_1",
+      "bbox": [
+        4.116,
+        8.64,
+        -3.684,
+        5.484,
+        8.76,
+        -2.316
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_098",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_Downcomer_1",
+      "bbox": [
+        5.1032,
+        7.5,
+        -3.3456,
+        5.3031999999999995,
+        8.64,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_099",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101B_DieselStrip_Tray_2",
+      "bbox": [
+        4.116,
+        12.440000000000001,
+        -3.684,
+        5.484,
+        12.56,
+        -2.316
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_100",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_Downcomer_2",
+      "bbox": [
+        4.2968,
+        11.3,
+        -3.3456,
+        4.4967999999999995,
+        12.440000000000001,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_101",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-101B_DieselStrip_Tray_3",
+      "bbox": [
+        4.116,
+        16.240000000000002,
+        -3.684,
+        5.484,
+        16.360000000000003,
+        -2.316
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_102",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_Downcomer_3",
+      "bbox": [
+        5.1032,
+        15.100000000000001,
+        -3.3456,
+        5.3031999999999995,
+        16.240000000000002,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_103",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_OvhdNozzle",
+      "bbox": [
+        4.608,
+        17.25,
+        -3.192,
+        4.992,
+        18.2,
+        -2.808
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_104",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_PSV_Inlet",
+      "bbox": [
+        4.367999999999999,
+        17.28,
+        -3.192,
+        4.512,
+        17.536,
+        -3.048
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_105",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_PSV_InletFlange",
+      "bbox": [
+        4.295999999999999,
+        17.28,
+        -3.2640000000000002,
+        4.584,
+        17.344,
+        -2.976
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_106",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_PSV_InletFlange_Neck",
+      "bbox": [
+        4.35504,
+        17.344,
+        -3.2049600000000003,
+        4.524959999999999,
+        17.395200000000003,
+        -3.03504
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_107",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        4.54728,
+        17.272000000000002,
+        -3.13152,
+        4.57032,
+        17.352,
+        -3.10848
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_108",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        4.4284799999999995,
+        17.272000000000002,
+        -3.0127200000000003,
+        4.4515199999999995,
+        17.352,
+        -2.9896800000000003
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_109",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        4.309679999999999,
+        17.272000000000002,
+        -3.13152,
+        4.332719999999999,
+        17.352,
+        -3.10848
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_110",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        4.4284799999999995,
+        17.272000000000002,
+        -3.25032,
+        4.4515199999999995,
+        17.352,
+        -3.22728
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_111",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-101B_DieselStrip_PSV_Body",
+      "bbox": [
+        4.3104,
+        17.536,
+        -3.2496,
+        4.569599999999999,
+        17.824,
+        -2.9904
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_112",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-101B_DieselStrip_PSV_Bonnet",
+      "bbox": [
+        4.3392,
+        17.824,
+        -3.2208,
+        4.540799999999999,
+        18.176000000000002,
+        -3.0192
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_113",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-101B_DieselStrip_PSV_Outlet",
+      "bbox": [
+        4.4399999999999995,
+        17.5504,
+        -3.208,
+        4.792,
+        17.7264,
+        -3.032
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_114",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        0.0,
+        14.34,
+        -3.16,
+        4.0,
+        14.66,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_115",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -0.04,
+        14.196,
+        -3.304,
+        0.04,
+        14.804,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_116",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -0.046,
+        14.488,
+        -2.7584,
+        0.046,
+        14.512,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_117",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -0.046,
+        14.707624042399733,
+        -2.8851999999999998,
+        0.046,
+        14.731624042399734,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_118",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -0.046,
+        14.707624042399733,
+        -3.1388,
+        0.046,
+        14.731624042399734,
+        -3.1148
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_119",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -0.046,
+        14.488,
+        -3.2656,
+        0.046,
+        14.512,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_120",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -0.046,
+        14.268375957600266,
+        -3.1388000000000003,
+        0.046,
+        14.292375957600267,
+        -3.1148000000000002
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_121",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -0.046,
+        14.268375957600266,
+        -2.8851999999999998,
+        0.046,
+        14.292375957600267,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_122",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        3.96,
+        14.196,
+        -3.304,
+        4.04,
+        14.804,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_123",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        3.954,
+        14.488,
+        -2.7584,
+        4.046,
+        14.512,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_124",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        3.954,
+        14.707624042399733,
+        -2.8851999999999998,
+        4.046,
+        14.731624042399734,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_125",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        3.954,
+        14.707624042399733,
+        -3.1388,
+        4.046,
+        14.731624042399734,
+        -3.1148
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_126",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        3.954,
+        14.488,
+        -3.2656,
+        4.046,
+        14.512,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_127",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        3.954,
+        14.268375957600266,
+        -3.1388000000000003,
+        4.046,
+        14.292375957600267,
+        -3.1148000000000002
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_128",
+      "material": "Draw_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        3.954,
+        14.268375957600266,
+        -2.8851999999999998,
+        4.046,
+        14.292375957600267,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_129",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        0.0,
+        16.06,
+        -3.14,
+        4.0,
+        16.34,
+        -2.86
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_130",
+      "material": "StripVap_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        3.96,
+        15.934,
+        -3.266,
+        4.04,
+        16.466,
+        -2.734
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_131",
+      "material": "StripVap_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        3.954,
+        16.188,
+        -2.7901,
+        4.046,
+        16.212,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_132",
+      "material": "StripVap_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        3.954,
+        16.4099,
+        -3.012,
+        4.046,
+        16.4339,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_133",
+      "material": "StripVap_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        3.954,
+        16.188,
+        -3.2339,
+        4.046,
+        16.212,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_134",
+      "material": "StripVap_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        3.954,
+        15.966099999999999,
+        -3.012,
+        4.046,
+        15.9901,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_135",
+      "material": "StripVap_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -0.04,
+        15.934,
+        -3.266,
+        0.04,
+        16.466,
+        -2.734
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_136",
+      "material": "StripVap_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -0.046,
+        16.188,
+        -2.7901,
+        0.046,
+        16.212,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_137",
+      "material": "StripVap_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -0.046,
+        16.4099,
+        -3.012,
+        0.046,
+        16.4339,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_138",
+      "material": "StripVap_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -0.046,
+        16.188,
+        -3.2339,
+        0.046,
+        16.212,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_139",
+      "material": "StripVap_T-101B_DieselStrip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -0.046,
+        15.966099999999999,
+        -3.012,
+        0.046,
+        15.9901,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_140",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-102_RefluxDrum_Saddle",
+      "bbox": [
+        -4.34,
+        0.0,
+        6.598,
+        -3.56,
+        13.285,
+        8.05
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_141",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-102_RefluxDrum_Saddle",
+      "bbox": [
+        -0.44000000000000006,
+        0.0,
+        6.598,
+        0.33999999999999997,
+        13.285,
+        8.05
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_142",
+      "material": "SS304_SATIN",
+      "subtag": "V-102_RefluxDrum_Shell",
+      "bbox": [
+        -5.25,
+        12.9,
+        6.4,
+        1.25,
+        15.1,
+        8.6
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_143",
+      "material": "SS304_SATIN",
+      "subtag": "V-102_RefluxDrum_LeftHead",
+      "bbox": [
+        -6.1850000000000005,
+        12.9,
+        6.4,
+        -5.25,
+        15.1,
+        8.6
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_144",
+      "material": "SS304_SATIN",
+      "subtag": "V-102_RefluxDrum_RightHead",
+      "bbox": [
+        1.25,
+        12.9,
+        6.4,
+        2.185,
+        15.1,
+        8.6
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_145",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-102_RefluxDrum_TopNozzle",
+      "bbox": [
+        -2.242,
+        14.935,
+        7.126,
+        -1.758,
+        15.799999999999999,
+        7.61
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_146",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "P-102_RefluxPump_Baseplate",
+      "bbox": [
+        -2.85,
+        0.0,
+        10.85,
+        -1.15,
+        0.22,
+        13.85
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_147",
+      "material": "SS316L_POLISHED",
+      "subtag": "P-102_RefluxPump_Volute",
+      "bbox": [
+        -2.52,
+        0.32999999999999996,
+        11.55,
+        -1.48,
+        1.37,
+        12.35
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_148",
+      "material": "SS316L_POLISHED",
+      "subtag": "P-102_RefluxPump_SuctionNozzle",
+      "bbox": [
+        -2.18,
+        0.6699999999999999,
+        10.95,
+        -1.82,
+        1.03,
+        11.55
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_149",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_SuctionFlange",
+      "bbox": [
+        -2.34,
+        0.51,
+        10.899999999999999,
+        -1.66,
+        1.19,
+        11.0
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_150",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_SuctionFlange_Bolts_01",
+      "bbox": [
+        -1.728,
+        0.838,
+        10.893999999999998,
+        -1.704,
+        0.862,
+        11.006
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_151",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_SuctionFlange_Bolts_02",
+      "bbox": [
+        -2.012,
+        1.1219999999999999,
+        10.893999999999998,
+        -1.988,
+        1.146,
+        11.006
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_152",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_SuctionFlange_Bolts_03",
+      "bbox": [
+        -2.296,
+        0.838,
+        10.893999999999998,
+        -2.272,
+        0.862,
+        11.006
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_153",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_SuctionFlange_Bolts_04",
+      "bbox": [
+        -2.012,
+        0.5539999999999999,
+        10.893999999999998,
+        -1.988,
+        0.578,
+        11.006
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_154",
+      "material": "SS316L_POLISHED",
+      "subtag": "P-102_RefluxPump_DischargeNozzle",
+      "bbox": [
+        -2.16,
+        1.25,
+        11.84,
+        -1.84,
+        2.0,
+        12.16
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_155",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_DischargeFlange",
+      "bbox": [
+        -2.32,
+        2.0,
+        11.68,
+        -1.68,
+        2.1,
+        12.32
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_156",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_DischargeFlange_Neck",
+      "bbox": [
+        -2.1888,
+        2.1,
+        11.8112,
+        -1.8112,
+        2.18,
+        12.1888
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_157",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_DischargeFlange_Bolts_01",
+      "bbox": [
+        -1.75,
+        1.992,
+        11.986,
+        -1.722,
+        2.108,
+        12.014
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_158",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_DischargeFlange_Bolts_02",
+      "bbox": [
+        -2.014,
+        1.992,
+        12.25,
+        -1.986,
+        2.108,
+        12.277999999999999
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_159",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_DischargeFlange_Bolts_03",
+      "bbox": [
+        -2.278,
+        1.992,
+        11.986,
+        -2.2500000000000004,
+        2.108,
+        12.014
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_160",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-102_RefluxPump_DischargeFlange_Bolts_04",
+      "bbox": [
+        -2.014,
+        1.992,
+        11.722000000000001,
+        -1.986,
+        2.108,
+        11.75
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_161",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "P-102_RefluxPump_CouplingGuard",
+      "bbox": [
+        -2.26,
+        0.59,
+        12.35,
+        -1.74,
+        1.1099999999999999,
+        12.7
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_162",
+      "material": "MOTOR_IEC_BLUE",
+      "subtag": "P-102_RefluxPump_DriveMotor",
+      "bbox": [
+        -2.44,
+        0.41,
+        12.7,
+        -1.56,
+        1.29,
+        13.8
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_163",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.24,
+        41.9,
+        -3.24,
+        -1.76,
+        43.8,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_164",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.24,
+        43.559999999999995,
+        -3.0,
+        -1.76,
+        44.04,
+        7.4
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_165",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.24,
+        43.559999999999995,
+        7.368,
+        -1.76,
+        44.04,
+        7.4
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_166",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.24,
+        15.799999999999999,
+        7.128,
+        -1.76,
+        43.8,
+        7.6080000000000005
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_167",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.3072,
+        43.492799999999995,
+        -3.3072,
+        -1.6928,
+        44.1072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_168",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.3072,
+        43.492799999999995,
+        -3.3072,
+        -1.6928,
+        44.1072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_169",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.3072,
+        43.492799999999995,
+        7.0928,
+        -1.6928,
+        44.1072,
+        7.7072
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_170",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.3072,
+        43.492799999999995,
+        7.0928,
+        -1.6928,
+        44.1072,
+        7.7072
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_171",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.3072,
+        43.492799999999995,
+        7.0608,
+        -1.6928,
+        44.1072,
+        7.6752
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_172",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.3072,
+        43.492799999999995,
+        7.0608,
+        -1.6928,
+        44.1072,
+        7.6752
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_173",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -2.456,
+        41.9,
+        -3.456,
+        -1.544,
+        42.0008,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_174",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -2.2832,
+        42.0008,
+        -3.2832,
+        -1.7168,
+        42.08144,
+        -2.7168
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_175",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -1.6336000000000002,
+        41.891999999999996,
+        -3.014,
+        -1.6056000000000001,
+        42.0088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_176",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -1.8238,
+        41.891999999999996,
+        -2.6845639364003993,
+        -1.7958,
+        42.0088,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_177",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -2.2041999999999997,
+        41.891999999999996,
+        -2.6845639364003993,
+        -2.1762,
+        42.0088,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_178",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -2.3943999999999996,
+        41.891999999999996,
+        -3.014,
+        -2.3664,
+        42.0088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_179",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -2.2041999999999997,
+        41.891999999999996,
+        -3.3434360635996003,
+        -2.1762,
+        42.0088,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_180",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -1.8238,
+        41.891999999999996,
+        -3.3434360635996003,
+        -1.7958,
+        42.0088,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_181",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -2.456,
+        15.799999999999999,
+        6.912000000000001,
+        -1.544,
+        15.900799999999998,
+        7.824
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_182",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -2.2832,
+        15.900799999999998,
+        7.0848,
+        -1.7168,
+        15.98144,
+        7.6512
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_183",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -1.6336000000000002,
+        15.792,
+        7.354,
+        -1.6056000000000001,
+        15.908799999999998,
+        7.382000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_184",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -1.8238,
+        15.792,
+        7.683436063599601,
+        -1.7958,
+        15.908799999999998,
+        7.711436063599601
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_185",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -2.2041999999999997,
+        15.792,
+        7.683436063599601,
+        -2.1762,
+        15.908799999999998,
+        7.711436063599601
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_186",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -2.3943999999999996,
+        15.792,
+        7.354,
+        -2.3664,
+        15.908799999999998,
+        7.382000000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_187",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -2.2041999999999997,
+        15.792,
+        7.0245639364003996,
+        -2.1762,
+        15.908799999999998,
+        7.0525639364004
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_188",
+      "material": "CDU_Overhead_To_V102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -1.8238,
+        15.792,
+        7.0245639364003996,
+        -1.7958,
+        15.908799999999998,
+        7.0525639364004
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_189",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.16,
+        12.74,
+        7.5,
+        -1.84,
+        13.06,
+        10.9
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_190",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.16,
+        12.74,
+        10.9,
+        -1.84,
+        13.06,
+        10.95
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_191",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.16,
+        0.85,
+        10.79,
+        -1.84,
+        12.9,
+        11.11
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_192",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.2048,
+        12.6952,
+        10.6952,
+        -1.7952,
+        13.104800000000001,
+        11.104800000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_193",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.2048,
+        12.6952,
+        10.6952,
+        -1.7952,
+        13.104800000000001,
+        11.104800000000001
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_194",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.2048,
+        12.6952,
+        10.745199999999999,
+        -1.7952,
+        13.104800000000001,
+        11.1548
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_195",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.2048,
+        12.6952,
+        10.745199999999999,
+        -1.7952,
+        13.104800000000001,
+        11.1548
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_196",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -2.304,
+        12.596,
+        7.46,
+        -1.696,
+        13.204,
+        7.54
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_197",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -1.7584,
+        12.888,
+        7.454,
+        -1.7344,
+        12.912,
+        7.546
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_198",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -1.8852,
+        13.107624042399733,
+        7.454,
+        -1.8612,
+        13.131624042399734,
+        7.546
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_199",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -2.1388,
+        13.107624042399733,
+        7.454,
+        -2.1148,
+        13.131624042399734,
+        7.546
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_200",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -2.2656,
+        12.888,
+        7.454,
+        -2.2416,
+        12.912,
+        7.546
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_201",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -2.1388000000000003,
+        12.668375957600267,
+        7.454,
+        -2.1148000000000002,
+        12.692375957600268,
+        7.546
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_202",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -1.8852,
+        12.668375957600267,
+        7.454,
+        -1.8612,
+        12.692375957600268,
+        7.546
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_203",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -2.304,
+        0.85,
+        10.645999999999999,
+        -1.696,
+        0.9299999999999999,
+        11.254
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_204",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -2.1888,
+        0.9299999999999999,
+        10.761199999999999,
+        -1.8112,
+        0.994,
+        11.1388
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_205",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -1.7604,
+        0.842,
+        10.936,
+        -1.7324,
+        0.938,
+        10.963999999999999
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_206",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -1.8872,
+        0.842,
+        11.155624042399733,
+        -1.8592,
+        0.938,
+        11.183624042399732
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_207",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -2.1407999999999996,
+        0.842,
+        11.155624042399733,
+        -2.1128,
+        0.938,
+        11.183624042399732
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_208",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -2.2676,
+        0.842,
+        10.936,
+        -2.2396000000000003,
+        0.938,
+        10.963999999999999
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_209",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -2.1408,
+        0.842,
+        10.716375957600267,
+        -2.1128000000000005,
+        0.938,
+        10.744375957600266
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_210",
+      "material": "V102_To_P102",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -1.8872,
+        0.842,
+        10.716375957600267,
+        -1.8592,
+        0.938,
+        10.744375957600266
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_211",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.15,
+        2.0,
+        11.85,
+        -1.85,
+        37.0,
+        12.15
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_212",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.15,
+        36.85,
+        -1.0,
+        -1.85,
+        37.15,
+        12.0
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_213",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.192,
+        36.808,
+        11.808,
+        -1.808,
+        37.192,
+        12.192
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_214",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.192,
+        36.808,
+        11.808,
+        -1.808,
+        37.192,
+        12.192
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_215",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -2.285,
+        2.0,
+        11.715,
+        -1.715,
+        2.08,
+        12.285
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_216",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -2.177,
+        2.08,
+        11.823,
+        -1.823,
+        2.144,
+        12.177
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_217",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -1.77625,
+        1.992,
+        11.986,
+        -1.74825,
+        2.088,
+        12.014
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_218",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -2.014,
+        1.992,
+        12.22375,
+        -1.986,
+        2.088,
+        12.25175
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_219",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -2.25175,
+        1.992,
+        11.986,
+        -2.2237500000000003,
+        2.088,
+        12.014
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_220",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -2.014,
+        1.992,
+        11.74825,
+        -1.986,
+        2.088,
+        11.77625
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_221",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -2.285,
+        36.715,
+        -1.04,
+        -1.715,
+        37.285,
+        -0.96
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_222",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -1.77425,
+        36.988,
+        -1.046,
+        -1.75025,
+        37.012,
+        -0.954
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_223",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -2.012,
+        37.22575,
+        -1.046,
+        -1.988,
+        37.24975,
+        -0.954
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_224",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -2.24975,
+        36.988,
+        -1.046,
+        -2.22575,
+        37.012,
+        -0.954
+      ]
+    },
+    {
+      "body_name": "U400_CDU_Col_Body_225",
+      "material": "Reflux_Return_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -2.012,
+        36.75025,
+        -1.046,
+        -1.988,
+        36.77425,
+        -0.954
+      ]
+    }
+  ]
+}

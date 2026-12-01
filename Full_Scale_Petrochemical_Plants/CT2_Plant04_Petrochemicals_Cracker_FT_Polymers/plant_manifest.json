@@ -1,0 +1,609 @@
+{
+  "slug": "CT2_Plant04_Petrochemicals_Cracker_FT_Polymers",
+  "title": "Plant 04 (1:1 m): Steam Cracker, Sohio ACN, Phenol/Styrene, Fischer-Tropsch & Polyolefins",
+  "exam_part": "Part I (SR-C19, SR-C21, SR-C24..C25) & Part II (SB-C16..C20, SB-C22..C23)",
+  "elapsed_sec": 457.82,
+  "scale_meta": {
+    "scale": "1:1 meters",
+    "operator_height_m": 1.75,
+    "grid_step_m": 5.0
+  },
+  "modes": {
+    "Complete": {
+      "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.SLDASM",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.glb",
+      "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.obj",
+      "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.mtl",
+      "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_Complete.stl",
+      "sldasm_bytes": 1644151,
+      "step_bytes": 7941256,
+      "glb_bytes": 3893140,
+      "obj_bytes": 8477535,
+      "stl_bytes": 6971684,
+      "bodies": 790,
+      "vertices": 146666,
+      "faces": 139432
+    },
+    "HalfCut": {
+      "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.SLDASM",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.glb",
+      "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.obj",
+      "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.mtl",
+      "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers_HalfCut.stl",
+      "sldasm_bytes": 2009843,
+      "step_bytes": 18001076,
+      "glb_bytes": 3580200,
+      "obj_bytes": 7584679,
+      "stl_bytes": 5926884,
+      "bodies": 878,
+      "vertices": 134862,
+      "faces": 118536
+    }
+  },
+  "units_meta": [
+    {
+      "id": "U200_Cracker_TLE",
+      "name": "F-401 Steam Cracker & E-401 TLE Quench Boiler",
+      "pfd": "SR-PFD-14 / DWG-08",
+      "conditions": "12 x 6.5 x 16 m firebox | 800-850 C | <0.5 s | Trace H2S",
+      "halfcut_inside": "4 serpentine coils + vertical shell-and-tube TLE boiler",
+      "keywords": "<0.5 s residence preserves olefins; TLE freezes secondary cracking; trace H2S stops coking"
+    },
+    {
+      "id": "U300_Sohio_Cumene_ColdShot",
+      "name": "R-401 Sohio ACN (OD 6.5 m) & R-402 Cumene",
+      "pfd": "SB-PFD-09 / DWG-14",
+      "conditions": "Mo-Bi-P 400-500 C | 3-Bed Cumene w/ C3H8 cold-shot",
+      "halfcut_inside": "Sohio fluid bed + copper coils, H2SO4/water scrubber & 3-bed H3PO4 reactor",
+      "keywords": "Water scrub neutralizes NH3 preventing base ACN polymerization; cold C3H8 stops hot spots"
+    },
+    {
+      "id": "U400_Phenol_EB_Styrene",
+      "name": "R-403/404 Phenol & T-402 EB/Styrene",
+      "pfd": "SB-PFD-07 / SB-PFD-08",
+      "conditions": "CuCl2 (240 C) -> SiO2 (350 C) | EB AlCl3 -> Styrene",
+      "halfcut_inside": "Twin Raschig hydrochlorination vessels + EB/Styrene tray tower",
+      "keywords": "Closed-loop HCl recycle; Chirodeep P48 C6H5Cl note; steam cuts p_EB & decokes Fe2O3/K2O"
+    },
+    {
+      "id": "U500_CokeOven_FischerTropsch",
+      "name": "F-402 Coke Oven & FT Arge / Synthol",
+      "pfd": "SR-PFD-17 / SB-PFD-10 / DWG-16",
+      "conditions": "Coke 1050 C | Arge LTFT 220-270 C | Synthol 330 C (26.5 m)",
+      "halfcut_inside": "Coke charge chamber + Arge multi-tubular steam-cooled bed vs Synthol riser",
+      "keywords": "Higher T raises CO conv but lowers alpha (more CH4); Higher P -> longer wax chains"
+    },
+    {
+      "id": "U600_HDPE_ZN_LDPE_Autoclave",
+      "name": "R-407 HDPE (10 atm) vs R-408 LDPE (2500 atm)",
+      "pfd": "SB-PFD-11 / DWG-10",
+      "conditions": "HDPE wall 0.10 m vs LDPE forged wall 0.36 m (2500 atm!)",
+      "halfcut_inside": "Thick 0.36 m LDPE wall contrasting HDPE thin wall + multi-Rushton turbines",
+      "keywords": "Norrish-Trommsdorff gel effect; linear HDPE (0.96) vs branched LDPE (0.92)"
+    }
+  ],
+  "flow_paths": [
+    {
+      "name": "Cracker -> TLE -> Ethylene to HDPE & 2500 atm LDPE",
+      "color": "#10b981",
+      "pts": [
+        [
+          -38.0,
+          12.0,
+          -3.0
+        ],
+        [
+          -27.5,
+          19.3,
+          -3.0
+        ],
+        [
+          -27.5,
+          25.0,
+          -11.0
+        ],
+        [
+          29.5,
+          25.0,
+          -11.0
+        ],
+        [
+          29.5,
+          10.5,
+          -3.0
+        ],
+        [
+          37.5,
+          10.5,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "name": "TLE Propylene -> Sohio ACN + Cumene Cold-Shot",
+      "color": "#38bdf8",
+      "pts": [
+        [
+          -27.5,
+          19.3,
+          -3.0
+        ],
+        [
+          -19.5,
+          21.8,
+          -3.0
+        ],
+        [
+          -12.0,
+          23.5,
+          -3.0
+        ],
+        [
+          -15.5,
+          18.5,
+          8.5
+        ]
+      ]
+    },
+    {
+      "name": "Coke Oven Syngas -> Arge / Synthol FT",
+      "color": "#f59e0b",
+      "pts": [
+        [
+          11.0,
+          10.5,
+          -3.0
+        ],
+        [
+          20.5,
+          12.0,
+          -3.0
+        ],
+        [
+          16.0,
+          14.0,
+          8.5
+        ]
+      ]
+    }
+  ],
+  "labels_3d": [
+    {
+      "kind": "equipment",
+      "unit_id": "U100_Structural_PipeRack",
+      "tag": "1:1 REF",
+      "title": "Operator 1.75m + 10m Rod",
+      "dims": "True 1:1 Meter Scale",
+      "cond": "Reference",
+      "pos": [
+        -47.2,
+        10.5,
+        14.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_Cracker_TLE",
+      "tag": "F-401",
+      "title": "850 C Steam Cracker",
+      "dims": "12 x 6.5 x 16 m + 32m Stack",
+      "cond": "<0.5s | Trace H2S",
+      "pos": [
+        -38.0,
+        19.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_Cracker_TLE",
+      "tag": "E-401",
+      "title": "TLE Quench Boiler",
+      "dims": "OD 2.2 x 14 m",
+      "cond": "Freeze Cracking",
+      "pos": [
+        -27.5,
+        19.8,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U300_Sohio_Cumene_ColdShot",
+      "tag": "R-401",
+      "title": "Sohio ACN Fluid Bed",
+      "dims": "OD 6.5 x 20 m",
+      "cond": "Mo-Bi-P 450 C",
+      "pos": [
+        -19.5,
+        22.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U300_Sohio_Cumene_ColdShot",
+      "tag": "T-401",
+      "title": "Sohio Water/H2SO4 Scrub",
+      "dims": "OD 3.0 x 24 m",
+      "cond": "NH3 Neutralize",
+      "pos": [
+        -12.0,
+        25.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U300_Sohio_Cumene_ColdShot",
+      "tag": "R-402",
+      "title": "Cumene 3-Bed Cold-Shot",
+      "dims": "OD 3.2 x 18 m",
+      "cond": "C3H8 Quench",
+      "pos": [
+        -15.5,
+        20.5,
+        8.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U400_Phenol_EB_Styrene",
+      "tag": "R-403 / R-404",
+      "title": "Phenol HydroCl2 Reactors",
+      "dims": "OD 2.6 x 14 m",
+      "cond": "CuCl2 240C -> SiO2 350C",
+      "pos": [
+        -0.8,
+        16.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U400_Phenol_EB_Styrene",
+      "tag": "T-402",
+      "title": "EB AlCl3 & Styrene Tower",
+      "dims": "OD 3.0 x 22 m",
+      "cond": "Dilution Steam",
+      "pos": [
+        -0.8,
+        24.0,
+        8.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_CokeOven_FischerTropsch",
+      "tag": "F-402",
+      "title": "By-Product Coke Oven",
+      "dims": "10 x 6 x 9 m",
+      "cond": "1050 C | Foul Main",
+      "pos": [
+        11.0,
+        11.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_CokeOven_FischerTropsch",
+      "tag": "R-405 / R-406",
+      "title": "FT Arge & Synthol Riser",
+      "dims": "Arge 17.5m | Synthol 26.5m",
+      "cond": "Co/Fe 220-330 C",
+      "pos": [
+        18.2,
+        28.0,
+        2.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+      "tag": "R-407",
+      "title": "HDPE Ziegler-Natta CSTR",
+      "dims": "OD 4.0 x 14 m | Wall 0.10 m",
+      "cond": "10 atm | Linear 0.96",
+      "pos": [
+        29.5,
+        18.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+      "tag": "R-408",
+      "title": "LDPE High-P Autoclave",
+      "dims": "OD 2.2 m | Wall 0.36 m!",
+      "cond": "2500 atm Free-Rad",
+      "pos": [
+        37.5,
+        18.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U300_Sohio_Cumene_ColdShot",
+      "tag": "COILS + 3-BED",
+      "title": "Copper Coils + H3PO4 Cold-Shot",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        -19.5,
+        10.5,
+        -2.5
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+      "tag": "0.36m FORGED WALL",
+      "title": "2500 atm LDPE Thick Wall + 3 Impellers",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        37.5,
+        8.5,
+        -2.5
+      ]
+    },
+    {
+      "kind": "stream",
+      "unit_id": "U200_Cracker_TLE",
+      "tag": "STREAM",
+      "title": "Ethylene Rack -> HDPE & LDPE",
+      "dims": "",
+      "cond": "",
+      "pos": [
+        0.0,
+        26.8,
+        -11.0
+      ]
+    }
+  ],
+  "connectivity_audit": {
+    "slug": "CT2_Plant04_Petrochemicals_Cracker_FT_Polymers",
+    "equipment_count": 13,
+    "pipe_count": 20,
+    "connected_equipment_count": 13,
+    "orphan_count": 0,
+    "orphans": [],
+    "errors": [],
+    "passed": true
+  },
+  "unit_records": {
+    "U100_Structural_PipeRack_Shared": {
+      "unit_id": "U100_Structural_PipeRack",
+      "stem": "U100_Structural_PipeRack_Shared",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U100_Structural_PipeRack_Shared.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U100_Structural_PipeRack_Shared.glb",
+      "bodies": 75,
+      "vertices": 7368,
+      "faces": 6244,
+      "nodes": 47,
+      "bbox": [
+        -53.0,
+        -0.5,
+        -22.5,
+        53.0,
+        24.0,
+        18.5
+      ]
+    },
+    "U700_Interconnecting_Piping_Shared": {
+      "unit_id": "U700_Interconnecting_Piping",
+      "stem": "U700_Interconnecting_Piping_Shared",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U700_Interconnecting_Piping_Shared.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U700_Interconnecting_Piping_Shared.glb",
+      "bodies": 166,
+      "vertices": 28120,
+      "faces": 26792,
+      "nodes": 60,
+      "bbox": [
+        -47.56480026245117,
+        5.9679999351501465,
+        -11.30720043182373,
+        36.61800003051758,
+        26.481599807739258,
+        8.918000221252441
+      ]
+    },
+    "U200_Cracker_TLE_Complete": {
+      "unit_id": "U200_Cracker_TLE",
+      "stem": "U200_Cracker_TLE_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_Complete.glb",
+      "bodies": 54,
+      "vertices": 10244,
+      "faces": 9764,
+      "nodes": 46,
+      "bbox": [
+        -44.0,
+        0.0,
+        -6.25,
+        -26.26799964904785,
+        32.0,
+        0.25
+      ]
+    },
+    "U200_Cracker_TLE_HalfCut": {
+      "unit_id": "U200_Cracker_TLE",
+      "stem": "U200_Cracker_TLE_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_HalfCut.glb",
+      "bodies": 61,
+      "vertices": 9016,
+      "faces": 7744,
+      "nodes": 54,
+      "bbox": [
+        -44.0,
+        0.0,
+        -6.25,
+        -26.26799964904785,
+        32.0,
+        -1.7680000066757202
+      ]
+    },
+    "U300_Sohio_Cumene_ColdShot_Complete": {
+      "unit_id": "U300_Sohio_Cumene_ColdShot",
+      "stem": "U300_Sohio_Cumene_ColdShot_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_Complete.glb",
+      "bodies": 154,
+      "vertices": 31513,
+      "faces": 30160,
+      "nodes": 122,
+      "bbox": [
+        -23.1328182220459,
+        0.0,
+        -6.639999866485596,
+        -10.319999694824219,
+        26.507999420166016,
+        10.291999816894531
+      ]
+    },
+    "U300_Sohio_Cumene_ColdShot_HalfCut": {
+      "unit_id": "U300_Sohio_Cumene_ColdShot",
+      "stem": "U300_Sohio_Cumene_ColdShot_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_HalfCut.glb",
+      "bodies": 172,
+      "vertices": 27346,
+      "faces": 23568,
+      "nodes": 140,
+      "bbox": [
+        -23.1328182220459,
+        0.0,
+        -6.639999866485596,
+        -10.319999694824219,
+        26.507999420166016,
+        10.291999816894531
+      ]
+    },
+    "U400_Phenol_EB_Styrene_Complete": {
+      "unit_id": "U400_Phenol_EB_Styrene",
+      "stem": "U400_Phenol_EB_Styrene_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_Complete.glb",
+      "bodies": 164,
+      "vertices": 33419,
+      "faces": 32032,
+      "nodes": 122,
+      "bbox": [
+        -4.955999851226807,
+        0.0,
+        -4.455999851226807,
+        5.3420000076293945,
+        25.007999420166016,
+        10.180000305175781
+      ]
+    },
+    "U400_Phenol_EB_Styrene_HalfCut": {
+      "unit_id": "U400_Phenol_EB_Styrene",
+      "stem": "U400_Phenol_EB_Styrene_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U400_Phenol_EB_Styrene_HalfCut.glb",
+      "bodies": 182,
+      "vertices": 29702,
+      "faces": 25936,
+      "nodes": 140,
+      "bbox": [
+        -4.955999851226807,
+        0.0,
+        -4.455999851226807,
+        5.3420000076293945,
+        25.007999420166016,
+        10.180000305175781
+      ]
+    },
+    "U500_CokeOven_FischerTropsch_Complete": {
+      "unit_id": "U500_CokeOven_FischerTropsch",
+      "stem": "U500_CokeOven_FischerTropsch_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_Complete.glb",
+      "bodies": 121,
+      "vertices": 23642,
+      "faces": 22616,
+      "nodes": 88,
+      "bbox": [
+        6.0,
+        0.0,
+        -6.0,
+        22.29199981689453,
+        28.087600708007812,
+        10.067999839782715
+      ]
+    },
+    "U500_CokeOven_FischerTropsch_HalfCut": {
+      "unit_id": "U500_CokeOven_FischerTropsch",
+      "stem": "U500_CokeOven_FischerTropsch_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_HalfCut.glb",
+      "bodies": 134,
+      "vertices": 21198,
+      "faces": 18564,
+      "nodes": 101,
+      "bbox": [
+        6.0,
+        0.0,
+        -6.0,
+        22.29199981689453,
+        28.087600708007812,
+        10.067999839782715
+      ]
+    },
+    "U600_HDPE_ZN_LDPE_Autoclave_Complete": {
+      "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+      "stem": "U600_HDPE_ZN_LDPE_Autoclave_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_Complete.glb",
+      "bodies": 56,
+      "vertices": 12360,
+      "faces": 11824,
+      "nodes": 42,
+      "bbox": [
+        27.299999237060547,
+        0.0,
+        -5.199999809265137,
+        41.54600143432617,
+        16.700000762939453,
+        -0.800000011920929
+      ]
+    },
+    "U600_HDPE_ZN_LDPE_Autoclave_HalfCut": {
+      "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+      "stem": "U600_HDPE_ZN_LDPE_Autoclave_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_HalfCut.glb",
+      "bodies": 88,
+      "vertices": 12112,
+      "faces": 9688,
+      "nodes": 74,
+      "bbox": [
+        27.299999237060547,
+        0.0,
+        -5.199999809265137,
+        41.54600143432617,
+        16.700000762939453,
+        -1.9359999895095825
+      ]
+    }
+  }
+}

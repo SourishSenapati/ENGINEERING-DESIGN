@@ -1,0 +1,4116 @@
+{
+  "unit_id": "U300_CatReformer_F1_R4",
+  "stem": "U300_CatReformer_F1_R4_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_HalfCut.glb",
+  "bodies": 315,
+  "vertices": 47492,
+  "faces": 41748,
+  "nodes": 217,
+  "bbox": [
+    -27.799999237060547,
+    0.0,
+    -5.199999809265137,
+    -2.200000047683716,
+    20.154600143432617,
+    10.128000259399414
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U300_CatRefo_Body_001",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-301_Heater_Floor",
+      "bbox": [
+        -27.8,
+        0.5,
+        -5.2,
+        -23.2,
+        0.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_002",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-301_Heater_Roof",
+      "bbox": [
+        -27.8,
+        9.7,
+        -5.2,
+        -23.2,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_003",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-301_Heater_BackWall",
+      "bbox": [
+        -27.8,
+        0.5,
+        -5.2,
+        -23.2,
+        10.0,
+        -4.9
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_004",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-301_Heater_LeftWall",
+      "bbox": [
+        -27.8,
+        0.5,
+        -5.2,
+        -27.5,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_005",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-301_Heater_RightWall",
+      "bbox": [
+        -23.5,
+        0.5,
+        -5.2,
+        -23.2,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_006",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-301_Heater_CutL",
+      "bbox": [
+        -27.8,
+        0.5,
+        -3.135,
+        -27.5,
+        10.0,
+        -2.865
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-301_Heater_CutR",
+      "bbox": [
+        -23.5,
+        0.5,
+        -3.135,
+        -23.2,
+        10.0,
+        -2.865
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_008",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-302_RefR1_Skirt",
+      "bbox": [
+        -26.676,
+        0.0,
+        6.824,
+        -24.324,
+        2.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_009",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-302_RefR1_Skirt_CutEdgeR",
+      "bbox": [
+        -24.444,
+        0.0,
+        7.946,
+        -24.324,
+        2.0,
+        8.054
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_010",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-302_RefR1_Skirt_CutEdgeL",
+      "bbox": [
+        -26.676,
+        0.0,
+        7.946,
+        -26.556,
+        2.0,
+        8.054
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_011",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_BaseRing",
+      "bbox": [
+        -26.844,
+        0.05,
+        6.656,
+        -24.156,
+        0.16999999999999998,
+        9.344
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_012",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_BaseRing_Neck",
+      "bbox": [
+        -26.7744,
+        0.16999999999999998,
+        6.7256,
+        -24.2256,
+        0.266,
+        9.2744
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_013",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_Shell",
+      "bbox": [
+        -26.7,
+        2.0,
+        6.8,
+        -24.3,
+        12.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_014",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-302_RefR1_Shell_CutEdgeR",
+      "bbox": [
+        -24.38,
+        2.0,
+        7.964,
+        -24.3,
+        12.0,
+        8.036
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_015",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-302_RefR1_Shell_CutEdgeL",
+      "bbox": [
+        -26.7,
+        2.0,
+        7.964,
+        -26.62,
+        12.0,
+        8.036
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_016",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_TopHead_T1",
+      "bbox": [
+        -26.7,
+        12.0,
+        6.8,
+        -24.3,
+        12.1,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_017",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_TopHead_T2",
+      "bbox": [
+        -26.659110991546882,
+        12.1,
+        6.840889008453118,
+        -24.340889008453118,
+        12.2,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_018",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_TopHead_T3",
+      "bbox": [
+        -26.539230484541328,
+        12.2,
+        6.960769515458674,
+        -24.460769515458672,
+        12.3,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_019",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_TopHead_T4",
+      "bbox": [
+        -26.348528137423855,
+        12.3,
+        7.151471862576143,
+        -24.651471862576145,
+        12.4,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_020",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_TopHead_T5",
+      "bbox": [
+        -26.1,
+        12.4,
+        7.4,
+        -24.9,
+        12.5,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_021",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_TopHead_T6",
+      "bbox": [
+        -25.810582854123027,
+        12.5,
+        7.689417145876975,
+        -25.189417145876973,
+        12.6,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_022",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_BotHead_T1",
+      "bbox": [
+        -26.7,
+        1.9,
+        6.8,
+        -24.3,
+        2.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_023",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_BotHead_T2",
+      "bbox": [
+        -26.659110991546882,
+        1.8,
+        6.840889008453118,
+        -24.340889008453118,
+        1.9,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_024",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_BotHead_T3",
+      "bbox": [
+        -26.539230484541328,
+        1.7,
+        6.960769515458674,
+        -24.460769515458672,
+        1.8,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_025",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_BotHead_T4",
+      "bbox": [
+        -26.348528137423855,
+        1.6,
+        7.151471862576143,
+        -24.651471862576145,
+        1.7,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_026",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_BotHead_T5",
+      "bbox": [
+        -26.1,
+        1.5,
+        7.4,
+        -24.9,
+        1.6,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_027",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-302_RefR1_BotHead_T6",
+      "bbox": [
+        -25.810582854123027,
+        1.4,
+        7.689417145876975,
+        -25.189417145876973,
+        1.5,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_OvhdNozzle",
+      "bbox": [
+        -25.788,
+        12.45,
+        7.712,
+        -25.212,
+        13.4,
+        8.288
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_029",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_PSV_Inlet",
+      "bbox": [
+        -26.1156,
+        12.42,
+        7.744400000000001,
+        -25.964399999999998,
+        12.6888,
+        7.8956
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_PSV_InletFlange",
+      "bbox": [
+        -26.1912,
+        12.42,
+        7.6688,
+        -25.8888,
+        12.4872,
+        7.9712000000000005
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_031",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_PSV_InletFlange_Neck",
+      "bbox": [
+        -26.129208,
+        12.4872,
+        7.730792,
+        -25.950792,
+        12.54096,
+        7.9092080000000005
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -25.927356,
+        12.412,
+        7.807904000000001,
+        -25.903164,
+        12.495199999999999,
+        7.832096
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -26.052096,
+        12.412,
+        7.932644000000001,
+        -26.027904,
+        12.495199999999999,
+        7.956836
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -26.176835999999998,
+        12.412,
+        7.807904000000001,
+        -26.152644,
+        12.495199999999999,
+        7.832096
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -26.052096,
+        12.412,
+        7.6831640000000005,
+        -26.027904,
+        12.495199999999999,
+        7.707356
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_036",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-302_RefR1_PSV_Body",
+      "bbox": [
+        -26.17608,
+        12.6888,
+        7.6839200000000005,
+        -25.90392,
+        12.9912,
+        7.95608
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_037",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-302_RefR1_PSV_Bonnet",
+      "bbox": [
+        -26.14584,
+        12.9912,
+        7.714160000000001,
+        -25.93416,
+        13.3608,
+        7.92584
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_038",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-302_RefR1_PSV_Outlet",
+      "bbox": [
+        -26.04,
+        12.70392,
+        7.727600000000001,
+        -25.6704,
+        12.88872,
+        7.9124
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_039",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "Pt_Al2O3_Bed_1",
+      "bbox": [
+        -26.52,
+        4.0,
+        6.98,
+        -24.48,
+        10.5,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_040",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -25.7,
+        7.3,
+        -0.8,
+        -25.3,
+        7.7,
+        2.5
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_041",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -25.7,
+        7.3,
+        2.5,
+        -25.3,
+        7.7,
+        6.8
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_042",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -25.756,
+        7.244,
+        2.2439999999999998,
+        -25.244,
+        7.756,
+        2.7560000000000002
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_043",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -25.756,
+        7.244,
+        2.2439999999999998,
+        -25.244,
+        7.756,
+        2.7560000000000002
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_044",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -25.88,
+        7.12,
+        -0.8420000000000001,
+        -25.12,
+        7.88,
+        -0.758
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_045",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -25.195,
+        7.488,
+        -0.8480000000000001,
+        -25.171,
+        7.512,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_046",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -25.3535,
+        7.762530052999668,
+        -0.8480000000000001,
+        -25.3295,
+        7.786530052999667,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_047",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -25.6705,
+        7.762530052999668,
+        -0.8480000000000001,
+        -25.6465,
+        7.786530052999667,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_048",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -25.829,
+        7.488,
+        -0.8480000000000001,
+        -25.805,
+        7.512,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_049",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -25.6705,
+        7.213469947000333,
+        -0.8480000000000001,
+        -25.6465,
+        7.237469947000332,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_050",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -25.3535,
+        7.213469947000333,
+        -0.8480000000000001,
+        -25.3295,
+        7.237469947000332,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_051",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -25.88,
+        7.12,
+        6.758,
+        -25.12,
+        7.88,
+        6.842
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_052",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -25.195,
+        7.488,
+        6.752,
+        -25.171,
+        7.512,
+        6.848
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_053",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -25.3535,
+        7.762530052999668,
+        6.752,
+        -25.3295,
+        7.786530052999667,
+        6.848
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_054",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -25.6705,
+        7.762530052999668,
+        6.752,
+        -25.6465,
+        7.786530052999667,
+        6.848
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_055",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -25.829,
+        7.488,
+        6.752,
+        -25.805,
+        7.512,
+        6.848
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_056",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -25.6705,
+        7.213469947000333,
+        6.752,
+        -25.6465,
+        7.237469947000332,
+        6.848
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_057",
+      "material": "F301_To_R1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -25.3535,
+        7.213469947000333,
+        6.752,
+        -25.3295,
+        7.237469947000332,
+        6.848
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_058",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-302_Heater_Floor",
+      "bbox": [
+        -20.8,
+        0.5,
+        -5.2,
+        -16.2,
+        0.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_059",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-302_Heater_Roof",
+      "bbox": [
+        -20.8,
+        9.7,
+        -5.2,
+        -16.2,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_060",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-302_Heater_BackWall",
+      "bbox": [
+        -20.8,
+        0.5,
+        -5.2,
+        -16.2,
+        10.0,
+        -4.9
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_061",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-302_Heater_LeftWall",
+      "bbox": [
+        -20.8,
+        0.5,
+        -5.2,
+        -20.5,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_062",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-302_Heater_RightWall",
+      "bbox": [
+        -16.5,
+        0.5,
+        -5.2,
+        -16.2,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_063",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-302_Heater_CutL",
+      "bbox": [
+        -20.8,
+        0.5,
+        -3.135,
+        -20.5,
+        10.0,
+        -2.865
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_064",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-302_Heater_CutR",
+      "bbox": [
+        -16.5,
+        0.5,
+        -3.135,
+        -16.2,
+        10.0,
+        -2.865
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_065",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-303_RefR2_Skirt",
+      "bbox": [
+        -19.872,
+        0.0,
+        6.628,
+        -17.128,
+        2.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_066",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-303_RefR2_Skirt_CutEdgeR",
+      "bbox": [
+        -17.268,
+        0.0,
+        7.937,
+        -17.128,
+        2.0,
+        8.063
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_067",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-303_RefR2_Skirt_CutEdgeL",
+      "bbox": [
+        -19.872,
+        0.0,
+        7.937,
+        -19.732,
+        2.0,
+        8.063
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_068",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_BaseRing",
+      "bbox": [
+        -20.068,
+        0.05,
+        6.432,
+        -16.932,
+        0.16999999999999998,
+        9.568
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_069",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_BaseRing_Neck",
+      "bbox": [
+        -19.9868,
+        0.16999999999999998,
+        6.5132,
+        -17.0132,
+        0.266,
+        9.4868
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_070",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_Shell",
+      "bbox": [
+        -19.9,
+        2.0,
+        6.6,
+        -17.1,
+        14.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_071",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-303_RefR2_Shell_CutEdgeR",
+      "bbox": [
+        -17.18,
+        2.0,
+        7.964,
+        -17.1,
+        14.0,
+        8.036
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_072",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-303_RefR2_Shell_CutEdgeL",
+      "bbox": [
+        -19.9,
+        2.0,
+        7.964,
+        -19.82,
+        14.0,
+        8.036
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_073",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_TopHead_T1",
+      "bbox": [
+        -19.9,
+        14.0,
+        6.6,
+        -17.1,
+        14.116666666666667,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_074",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_TopHead_T2",
+      "bbox": [
+        -19.852296156804695,
+        14.116666666666667,
+        6.647703843195305,
+        -17.147703843195305,
+        14.233333333333333,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_075",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_TopHead_T3",
+      "bbox": [
+        -19.712435565298215,
+        14.233333333333333,
+        6.787564434701785,
+        -17.287564434701785,
+        14.35,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_076",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_TopHead_T4",
+      "bbox": [
+        -19.489949493661168,
+        14.35,
+        7.010050506338834,
+        -17.510050506338832,
+        14.466666666666667,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_077",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_TopHead_T5",
+      "bbox": [
+        -19.2,
+        14.466666666666667,
+        7.3,
+        -17.8,
+        14.583333333333334,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_078",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_TopHead_T6",
+      "bbox": [
+        -18.86234666314353,
+        14.583333333333334,
+        7.637653336856471,
+        -18.13765333685647,
+        14.7,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_079",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_BotHead_T1",
+      "bbox": [
+        -19.9,
+        1.8833333333333333,
+        6.6,
+        -17.1,
+        2.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_080",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_BotHead_T2",
+      "bbox": [
+        -19.852296156804695,
+        1.7666666666666666,
+        6.647703843195305,
+        -17.147703843195305,
+        1.8833333333333333,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_081",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_BotHead_T3",
+      "bbox": [
+        -19.712435565298215,
+        1.65,
+        6.787564434701785,
+        -17.287564434701785,
+        1.7666666666666666,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_082",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_BotHead_T4",
+      "bbox": [
+        -19.489949493661168,
+        1.5333333333333334,
+        7.010050506338834,
+        -17.510050506338832,
+        1.65,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_083",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_BotHead_T5",
+      "bbox": [
+        -19.2,
+        1.4166666666666665,
+        7.3,
+        -17.8,
+        1.5333333333333334,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_084",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-303_RefR2_BotHead_T6",
+      "bbox": [
+        -18.86234666314353,
+        1.3,
+        7.637653336856471,
+        -18.13765333685647,
+        1.4166666666666665,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_085",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_OvhdNozzle",
+      "bbox": [
+        -18.836,
+        14.549999999999999,
+        7.664,
+        -18.164,
+        15.5,
+        8.336
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_086",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_PSV_Inlet",
+      "bbox": [
+        -19.2182,
+        14.49,
+        7.7018,
+        -19.0418,
+        14.8036,
+        7.8782
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_087",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_PSV_InletFlange",
+      "bbox": [
+        -19.3064,
+        14.49,
+        7.6136,
+        -18.953599999999998,
+        14.5684,
+        7.9664
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_088",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_PSV_InletFlange_Neck",
+      "bbox": [
+        -19.234075999999998,
+        14.5684,
+        7.685924,
+        -19.025924,
+        14.631120000000001,
+        7.894076
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_089",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -18.998469999999998,
+        14.482000000000001,
+        7.776,
+        -18.97047,
+        14.5764,
+        7.804
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_090",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -19.144,
+        14.482000000000001,
+        7.92153,
+        -19.116,
+        14.5764,
+        7.94953
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_091",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -19.28953,
+        14.482000000000001,
+        7.776,
+        -19.26153,
+        14.5764,
+        7.804
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_092",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -19.144,
+        14.482000000000001,
+        7.63047,
+        -19.116,
+        14.5764,
+        7.65847
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_093",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-303_RefR2_PSV_Body",
+      "bbox": [
+        -19.28876,
+        14.8036,
+        7.63124,
+        -18.971239999999998,
+        15.1564,
+        7.94876
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_094",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-303_RefR2_PSV_Bonnet",
+      "bbox": [
+        -19.25348,
+        15.1564,
+        7.66652,
+        -19.00652,
+        15.5876,
+        7.91348
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_095",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-303_RefR2_PSV_Outlet",
+      "bbox": [
+        -19.13,
+        14.821240000000001,
+        7.6822,
+        -18.6988,
+        15.03684,
+        7.8978
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_096",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "Pt_Al2O3_Bed_2",
+      "bbox": [
+        -19.69,
+        4.0,
+        6.8100000000000005,
+        -17.31,
+        12.5,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_097",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -18.7,
+        7.3,
+        -0.8,
+        -18.3,
+        7.7,
+        2.5
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_098",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -18.7,
+        7.3,
+        2.5,
+        -18.3,
+        7.7,
+        6.6
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_099",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -18.756,
+        7.244,
+        2.2439999999999998,
+        -18.244,
+        7.756,
+        2.7560000000000002
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_100",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -18.756,
+        7.244,
+        2.2439999999999998,
+        -18.244,
+        7.756,
+        2.7560000000000002
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_101",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -18.88,
+        7.12,
+        -0.8420000000000001,
+        -18.12,
+        7.88,
+        -0.758
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_102",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -18.195,
+        7.488,
+        -0.8480000000000001,
+        -18.171,
+        7.512,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_103",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -18.3535,
+        7.762530052999668,
+        -0.8480000000000001,
+        -18.3295,
+        7.786530052999667,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_104",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -18.6705,
+        7.762530052999668,
+        -0.8480000000000001,
+        -18.6465,
+        7.786530052999667,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_105",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -18.829,
+        7.488,
+        -0.8480000000000001,
+        -18.805,
+        7.512,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_106",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -18.6705,
+        7.213469947000333,
+        -0.8480000000000001,
+        -18.6465,
+        7.237469947000332,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_107",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -18.3535,
+        7.213469947000333,
+        -0.8480000000000001,
+        -18.3295,
+        7.237469947000332,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_108",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -18.88,
+        7.12,
+        6.558,
+        -18.12,
+        7.88,
+        6.6419999999999995
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_109",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -18.195,
+        7.488,
+        6.552,
+        -18.171,
+        7.512,
+        6.648
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_110",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -18.3535,
+        7.762530052999668,
+        6.552,
+        -18.3295,
+        7.786530052999667,
+        6.648
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_111",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -18.6705,
+        7.762530052999668,
+        6.552,
+        -18.6465,
+        7.786530052999667,
+        6.648
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_112",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -18.829,
+        7.488,
+        6.552,
+        -18.805,
+        7.512,
+        6.648
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_113",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -18.6705,
+        7.213469947000333,
+        6.552,
+        -18.6465,
+        7.237469947000332,
+        6.648
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_114",
+      "material": "F302_To_R2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -18.3535,
+        7.213469947000333,
+        6.552,
+        -18.3295,
+        7.237469947000332,
+        6.648
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_115",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-303_Heater_Floor",
+      "bbox": [
+        -13.8,
+        0.5,
+        -5.2,
+        -9.2,
+        0.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_116",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-303_Heater_Roof",
+      "bbox": [
+        -13.8,
+        9.7,
+        -5.2,
+        -9.2,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_117",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-303_Heater_BackWall",
+      "bbox": [
+        -13.8,
+        0.5,
+        -5.2,
+        -9.2,
+        10.0,
+        -4.9
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_118",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-303_Heater_LeftWall",
+      "bbox": [
+        -13.8,
+        0.5,
+        -5.2,
+        -13.5,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_119",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-303_Heater_RightWall",
+      "bbox": [
+        -9.5,
+        0.5,
+        -5.2,
+        -9.2,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_120",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-303_Heater_CutL",
+      "bbox": [
+        -13.8,
+        0.5,
+        -3.135,
+        -13.5,
+        10.0,
+        -2.865
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_121",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-303_Heater_CutR",
+      "bbox": [
+        -9.5,
+        0.5,
+        -3.135,
+        -9.2,
+        10.0,
+        -2.865
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_122",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-304_RefR3_Skirt",
+      "bbox": [
+        -13.068,
+        0.0,
+        6.432,
+        -9.932,
+        2.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_123",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-304_RefR3_Skirt_CutEdgeR",
+      "bbox": [
+        -10.092,
+        0.0,
+        7.928,
+        -9.932,
+        2.0,
+        8.072
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_124",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-304_RefR3_Skirt_CutEdgeL",
+      "bbox": [
+        -13.068,
+        0.0,
+        7.928,
+        -12.908,
+        2.0,
+        8.072
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_125",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_BaseRing",
+      "bbox": [
+        -13.292,
+        0.05,
+        6.208,
+        -9.708,
+        0.178,
+        9.792
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_126",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_BaseRing_Neck",
+      "bbox": [
+        -13.1992,
+        0.178,
+        6.3008,
+        -9.8008,
+        0.2804,
+        9.6992
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_127",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_Shell",
+      "bbox": [
+        -13.1,
+        2.0,
+        6.4,
+        -9.9,
+        16.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_128",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-304_RefR3_Shell_CutEdgeR",
+      "bbox": [
+        -9.988,
+        2.0,
+        7.9604,
+        -9.9,
+        16.0,
+        8.0396
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_129",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-304_RefR3_Shell_CutEdgeL",
+      "bbox": [
+        -13.1,
+        2.0,
+        7.9604,
+        -13.012,
+        16.0,
+        8.0396
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_130",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_TopHead_T1",
+      "bbox": [
+        -13.1,
+        16.0,
+        6.4,
+        -9.9,
+        16.133333333333333,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_131",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_TopHead_T2",
+      "bbox": [
+        -13.045481322062509,
+        16.133333333333333,
+        6.45451867793749,
+        -9.954518677937491,
+        16.266666666666666,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_132",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_TopHead_T3",
+      "bbox": [
+        -12.885640646055101,
+        16.266666666666666,
+        6.614359353944898,
+        -10.114359353944899,
+        16.4,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_133",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_TopHead_T4",
+      "bbox": [
+        -12.631370849898476,
+        16.4,
+        6.8686291501015235,
+        -10.368629150101524,
+        16.533333333333335,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_134",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_TopHead_T5",
+      "bbox": [
+        -12.3,
+        16.533333333333335,
+        7.199999999999999,
+        -10.7,
+        16.666666666666668,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_135",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_TopHead_T6",
+      "bbox": [
+        -11.914110472164033,
+        16.666666666666668,
+        7.585889527835967,
+        -11.085889527835967,
+        16.8,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_136",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_BotHead_T1",
+      "bbox": [
+        -13.1,
+        1.8666666666666667,
+        6.4,
+        -9.9,
+        2.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_137",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_BotHead_T2",
+      "bbox": [
+        -13.045481322062509,
+        1.7333333333333334,
+        6.45451867793749,
+        -9.954518677937491,
+        1.8666666666666667,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_138",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_BotHead_T3",
+      "bbox": [
+        -12.885640646055101,
+        1.6,
+        6.614359353944898,
+        -10.114359353944899,
+        1.7333333333333334,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_139",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_BotHead_T4",
+      "bbox": [
+        -12.631370849898476,
+        1.4666666666666668,
+        6.8686291501015235,
+        -10.368629150101524,
+        1.6,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_140",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_BotHead_T5",
+      "bbox": [
+        -12.3,
+        1.3333333333333333,
+        7.199999999999999,
+        -10.7,
+        1.4666666666666668,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_141",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-304_RefR3_BotHead_T6",
+      "bbox": [
+        -11.914110472164033,
+        1.2,
+        7.585889527835967,
+        -11.085889527835967,
+        1.3333333333333333,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_142",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_OvhdNozzle",
+      "bbox": [
+        -11.884,
+        16.650000000000002,
+        7.616,
+        -11.116,
+        17.6,
+        8.384
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_143",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_PSV_Inlet",
+      "bbox": [
+        -12.3208,
+        16.56,
+        7.6592,
+        -12.119200000000001,
+        16.9184,
+        7.860799999999999
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_144",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_PSV_InletFlange",
+      "bbox": [
+        -12.4216,
+        16.56,
+        7.5584,
+        -12.018400000000002,
+        16.6496,
+        7.9616
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_145",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_PSV_InletFlange_Neck",
+      "bbox": [
+        -12.338944000000001,
+        16.6496,
+        7.641056,
+        -12.101056,
+        16.72128,
+        7.878944
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_146",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -12.06768,
+        16.552,
+        7.7459999999999996,
+        -12.03968,
+        16.6576,
+        7.774
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_147",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -12.234,
+        16.552,
+        7.912319999999999,
+        -12.206000000000001,
+        16.6576,
+        7.94032
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_148",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -12.40032,
+        16.552,
+        7.7459999999999996,
+        -12.372320000000002,
+        16.6576,
+        7.774
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_149",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -12.234,
+        16.552,
+        7.57968,
+        -12.206000000000001,
+        16.6576,
+        7.60768
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_150",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-304_RefR3_PSV_Body",
+      "bbox": [
+        -12.401440000000001,
+        16.9184,
+        7.5785599999999995,
+        -12.03856,
+        17.3216,
+        7.94144
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_151",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-304_RefR3_PSV_Bonnet",
+      "bbox": [
+        -12.361120000000001,
+        17.3216,
+        7.61888,
+        -12.07888,
+        17.8144,
+        7.90112
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_152",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-304_RefR3_PSV_Outlet",
+      "bbox": [
+        -12.22,
+        16.93856,
+        7.6368,
+        -11.7272,
+        17.18496,
+        7.8831999999999995
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_153",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "Pt_Al2O3_Bed_3",
+      "bbox": [
+        -12.86,
+        4.0,
+        6.64,
+        -10.14,
+        14.5,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_154",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -11.7,
+        7.3,
+        -0.8,
+        -11.3,
+        7.7,
+        2.5
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_155",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -11.7,
+        7.3,
+        2.5,
+        -11.3,
+        7.7,
+        6.4
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_156",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.756,
+        7.244,
+        2.2439999999999998,
+        -11.244,
+        7.756,
+        2.7560000000000002
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_157",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.756,
+        7.244,
+        2.2439999999999998,
+        -11.244,
+        7.756,
+        2.7560000000000002
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_158",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -11.88,
+        7.12,
+        -0.8420000000000001,
+        -11.12,
+        7.88,
+        -0.758
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_159",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -11.195,
+        7.488,
+        -0.8480000000000001,
+        -11.171,
+        7.512,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_160",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -11.3535,
+        7.762530052999668,
+        -0.8480000000000001,
+        -11.3295,
+        7.786530052999667,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_161",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -11.6705,
+        7.762530052999668,
+        -0.8480000000000001,
+        -11.6465,
+        7.786530052999667,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_162",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -11.829,
+        7.488,
+        -0.8480000000000001,
+        -11.805,
+        7.512,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_163",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -11.6705,
+        7.213469947000333,
+        -0.8480000000000001,
+        -11.6465,
+        7.237469947000332,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_164",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -11.3535,
+        7.213469947000333,
+        -0.8480000000000001,
+        -11.3295,
+        7.237469947000332,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_165",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -11.88,
+        7.12,
+        6.3580000000000005,
+        -11.12,
+        7.88,
+        6.442
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_166",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -11.195,
+        7.488,
+        6.352,
+        -11.171,
+        7.512,
+        6.448
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_167",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -11.3535,
+        7.762530052999668,
+        6.352,
+        -11.3295,
+        7.786530052999667,
+        6.448
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_168",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -11.6705,
+        7.762530052999668,
+        6.352,
+        -11.6465,
+        7.786530052999667,
+        6.448
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_169",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -11.829,
+        7.488,
+        6.352,
+        -11.805,
+        7.512,
+        6.448
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_170",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -11.6705,
+        7.213469947000333,
+        6.352,
+        -11.6465,
+        7.237469947000332,
+        6.448
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_171",
+      "material": "F303_To_R3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -11.3535,
+        7.213469947000333,
+        6.352,
+        -11.3295,
+        7.237469947000332,
+        6.448
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_172",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-304_Heater_Floor",
+      "bbox": [
+        -6.8,
+        0.5,
+        -5.2,
+        -2.2,
+        0.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_173",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-304_Heater_Roof",
+      "bbox": [
+        -6.8,
+        9.7,
+        -5.2,
+        -2.2,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_174",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-304_Heater_BackWall",
+      "bbox": [
+        -6.8,
+        0.5,
+        -5.2,
+        -2.2,
+        10.0,
+        -4.9
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_175",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-304_Heater_LeftWall",
+      "bbox": [
+        -6.8,
+        0.5,
+        -5.2,
+        -6.5,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_176",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-304_Heater_RightWall",
+      "bbox": [
+        -2.5,
+        0.5,
+        -5.2,
+        -2.2,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_177",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-304_Heater_CutL",
+      "bbox": [
+        -6.8,
+        0.5,
+        -3.135,
+        -6.5,
+        10.0,
+        -2.865
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_178",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-304_Heater_CutR",
+      "bbox": [
+        -2.5,
+        0.5,
+        -3.135,
+        -2.2,
+        10.0,
+        -2.865
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_179",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-305_RefR4_Skirt",
+      "bbox": [
+        -6.362,
+        0.0,
+        6.138,
+        -2.638,
+        2.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_180",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-305_RefR4_Skirt_CutEdgeR",
+      "bbox": [
+        -2.8280000000000003,
+        0.0,
+        7.9145,
+        -2.638,
+        2.0,
+        8.0855
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_181",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-305_RefR4_Skirt_CutEdgeL",
+      "bbox": [
+        -6.362,
+        0.0,
+        7.9145,
+        -6.172,
+        2.0,
+        8.0855
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_182",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_BaseRing",
+      "bbox": [
+        -6.628,
+        0.05,
+        5.872,
+        -2.372,
+        0.202,
+        10.128
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_183",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_BaseRing_Neck",
+      "bbox": [
+        -6.517799999999999,
+        0.202,
+        5.982200000000001,
+        -2.4822,
+        0.3236,
+        10.0178
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_184",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_Shell",
+      "bbox": [
+        -6.4,
+        2.0,
+        6.1,
+        -2.6,
+        18.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_185",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-305_RefR4_Shell_CutEdgeR",
+      "bbox": [
+        -2.7045000000000003,
+        2.0,
+        7.952975,
+        -2.6,
+        18.0,
+        8.047025
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_186",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-305_RefR4_Shell_CutEdgeL",
+      "bbox": [
+        -6.4,
+        2.0,
+        7.952975,
+        -6.2955,
+        18.0,
+        8.047025
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_187",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_TopHead_T1",
+      "bbox": [
+        -6.4,
+        18.0,
+        6.1,
+        -2.6,
+        18.158333333333335,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_188",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_TopHead_T2",
+      "bbox": [
+        -6.335259069949229,
+        18.158333333333335,
+        6.164740930050771,
+        -2.6647409300507703,
+        18.316666666666666,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_189",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_TopHead_T3",
+      "bbox": [
+        -6.145448267190433,
+        18.316666666666666,
+        6.354551732809567,
+        -2.8545517328095666,
+        18.475,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_190",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_TopHead_T4",
+      "bbox": [
+        -5.84350288425444,
+        18.475,
+        6.65649711574556,
+        -3.1564971157455597,
+        18.633333333333333,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_191",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_TopHead_T5",
+      "bbox": [
+        -5.45,
+        18.633333333333333,
+        7.05,
+        -3.55,
+        18.791666666666668,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_192",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_TopHead_T6",
+      "bbox": [
+        -4.99175618569479,
+        18.791666666666668,
+        7.50824381430521,
+        -4.00824381430521,
+        18.95,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_193",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_BotHead_T1",
+      "bbox": [
+        -6.4,
+        1.8416666666666668,
+        6.1,
+        -2.6,
+        2.0,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_194",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_BotHead_T2",
+      "bbox": [
+        -6.335259069949229,
+        1.6833333333333333,
+        6.164740930050771,
+        -2.6647409300507703,
+        1.8416666666666668,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_195",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_BotHead_T3",
+      "bbox": [
+        -6.145448267190433,
+        1.525,
+        6.354551732809567,
+        -2.8545517328095666,
+        1.6833333333333333,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_196",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_BotHead_T4",
+      "bbox": [
+        -5.84350288425444,
+        1.3666666666666667,
+        6.65649711574556,
+        -3.1564971157455597,
+        1.525,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_197",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_BotHead_T5",
+      "bbox": [
+        -5.45,
+        1.2083333333333335,
+        7.05,
+        -3.55,
+        1.3666666666666667,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_198",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-305_RefR4_BotHead_T6",
+      "bbox": [
+        -4.99175618569479,
+        1.05,
+        7.50824381430521,
+        -4.00824381430521,
+        1.2083333333333335,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_199",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_OvhdNozzle",
+      "bbox": [
+        -4.95,
+        18.8,
+        7.55,
+        -4.05,
+        19.805,
+        8.45
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_200",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_PSV_Inlet",
+      "bbox": [
+        -5.4747,
+        18.665,
+        7.5953,
+        -5.2353000000000005,
+        19.0906,
+        7.8347
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_201",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_PSV_InletFlange",
+      "bbox": [
+        -5.5944,
+        18.665,
+        7.4756,
+        -5.115600000000001,
+        18.7714,
+        7.9544
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_202",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_PSV_InletFlange_Neck",
+      "bbox": [
+        -5.496246,
+        18.7714,
+        7.573754,
+        -5.213754000000001,
+        18.85652,
+        7.856246
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_203",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -5.171495000000001,
+        18.657,
+        7.701,
+        -5.143495000000001,
+        18.7794,
+        7.729
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_204",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -5.369000000000001,
+        18.657,
+        7.898504999999999,
+        -5.341,
+        18.7794,
+        7.926505
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_205",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -5.566505,
+        18.657,
+        7.701,
+        -5.538505,
+        18.7794,
+        7.729
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_206",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -5.369000000000001,
+        18.657,
+        7.503495,
+        -5.341,
+        18.7794,
+        7.5314950000000005
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_207",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-305_RefR4_PSV_Body",
+      "bbox": [
+        -5.570460000000001,
+        19.0906,
+        7.49954,
+        -5.13954,
+        19.569399999999998,
+        7.93046
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_208",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-305_RefR4_PSV_Bonnet",
+      "bbox": [
+        -5.5225800000000005,
+        19.569399999999998,
+        7.54742,
+        -5.18742,
+        20.1546,
+        7.88258
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_209",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_RefR4_PSV_Outlet",
+      "bbox": [
+        -5.355,
+        19.114539999999998,
+        7.5687,
+        -4.7698,
+        19.40714,
+        7.8613
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_210",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "Pt_Al2O3_Bed_4",
+      "bbox": [
+        -6.115,
+        4.0,
+        6.385,
+        -2.885,
+        16.5,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_211",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -4.7,
+        7.3,
+        -0.8,
+        -4.3,
+        7.7,
+        2.5
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_212",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -4.7,
+        7.3,
+        2.5,
+        -4.3,
+        7.7,
+        6.1
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_213",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -4.756,
+        7.244,
+        2.2439999999999998,
+        -4.244,
+        7.756,
+        2.7560000000000002
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_214",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -4.756,
+        7.244,
+        2.2439999999999998,
+        -4.244,
+        7.756,
+        2.7560000000000002
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_215",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -4.88,
+        7.12,
+        -0.8420000000000001,
+        -4.12,
+        7.88,
+        -0.758
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_216",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -4.194999999999999,
+        7.488,
+        -0.8480000000000001,
+        -4.171,
+        7.512,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_217",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -4.3534999999999995,
+        7.762530052999668,
+        -0.8480000000000001,
+        -4.3295,
+        7.786530052999667,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_218",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -4.6705,
+        7.762530052999668,
+        -0.8480000000000001,
+        -4.6465000000000005,
+        7.786530052999667,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_219",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -4.829,
+        7.488,
+        -0.8480000000000001,
+        -4.805000000000001,
+        7.512,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_220",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -4.6705,
+        7.213469947000333,
+        -0.8480000000000001,
+        -4.6465000000000005,
+        7.237469947000332,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_221",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -4.3534999999999995,
+        7.213469947000333,
+        -0.8480000000000001,
+        -4.3295,
+        7.237469947000332,
+        -0.752
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_222",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -4.88,
+        7.12,
+        6.058,
+        -4.12,
+        7.88,
+        6.1419999999999995
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_223",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -4.194999999999999,
+        7.488,
+        6.052,
+        -4.171,
+        7.512,
+        6.148
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_224",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -4.3534999999999995,
+        7.762530052999668,
+        6.052,
+        -4.3295,
+        7.786530052999667,
+        6.148
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_225",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -4.6705,
+        7.762530052999668,
+        6.052,
+        -4.6465000000000005,
+        7.786530052999667,
+        6.148
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_226",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -4.829,
+        7.488,
+        6.052,
+        -4.805000000000001,
+        7.512,
+        6.148
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_227",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -4.6705,
+        7.213469947000333,
+        6.052,
+        -4.6465000000000005,
+        7.237469947000332,
+        6.148
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_228",
+      "material": "F304_To_R4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -4.3534999999999995,
+        7.213469947000333,
+        6.052,
+        -4.3295,
+        7.237469947000332,
+        6.148
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_229",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -25.7,
+        13.4,
+        7.8,
+        -25.3,
+        14.2,
+        8.2
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_230",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -25.7,
+        14.0,
+        0.5,
+        -25.3,
+        14.399999999999999,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_231",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -25.5,
+        14.0,
+        0.3,
+        -18.5,
+        14.399999999999999,
+        0.7
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_232",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -18.7,
+        14.0,
+        -0.8,
+        -18.3,
+        14.399999999999999,
+        0.5
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_233",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -18.7,
+        7.5,
+        -1.0,
+        -18.3,
+        14.2,
+        -0.6000000000000001
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_234",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -25.756,
+        13.943999999999999,
+        7.744,
+        -25.244,
+        14.456,
+        8.256
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_235",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -25.756,
+        13.943999999999999,
+        7.744,
+        -25.244,
+        14.456,
+        8.256
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_236",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -25.756,
+        13.943999999999999,
+        0.244,
+        -25.244,
+        14.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_237",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -25.756,
+        13.943999999999999,
+        0.244,
+        -25.244,
+        14.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_238",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -18.756,
+        13.943999999999999,
+        0.244,
+        -18.244,
+        14.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_239",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -18.756,
+        13.943999999999999,
+        0.244,
+        -18.244,
+        14.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_240",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -18.756,
+        13.943999999999999,
+        -1.056,
+        -18.244,
+        14.456,
+        -0.544
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_241",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -18.756,
+        13.943999999999999,
+        -1.056,
+        -18.244,
+        14.456,
+        -0.544
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_242",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -25.88,
+        13.4,
+        7.62,
+        -25.12,
+        13.484,
+        8.38
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_243",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -25.736,
+        13.484,
+        7.764,
+        -25.264,
+        13.5512,
+        8.236
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_244",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -25.197,
+        13.392000000000001,
+        7.986,
+        -25.169,
+        13.491999999999999,
+        8.014
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_245",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -25.3555,
+        13.392000000000001,
+        8.260530052999668,
+        -25.3275,
+        13.491999999999999,
+        8.288530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_246",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -25.6725,
+        13.392000000000001,
+        8.260530052999668,
+        -25.6445,
+        13.491999999999999,
+        8.288530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_247",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -25.831,
+        13.392000000000001,
+        7.986,
+        -25.803,
+        13.491999999999999,
+        8.014
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_248",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -25.6725,
+        13.392000000000001,
+        7.7114699470003325,
+        -25.6445,
+        13.491999999999999,
+        7.739469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_249",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -25.3555,
+        13.392000000000001,
+        7.7114699470003325,
+        -25.3275,
+        13.491999999999999,
+        7.739469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_250",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -18.88,
+        7.5,
+        -1.1800000000000002,
+        -18.12,
+        7.584,
+        -0.42000000000000004
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_251",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -18.736,
+        7.584,
+        -1.036,
+        -18.264,
+        7.651199999999999,
+        -0.5640000000000001
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_252",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -18.197,
+        7.492,
+        -0.8140000000000001,
+        -18.169,
+        7.592,
+        -0.786
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_253",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -18.3555,
+        7.492,
+        -0.539469947000333,
+        -18.3275,
+        7.592,
+        -0.511469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_254",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -18.6725,
+        7.492,
+        -0.539469947000333,
+        -18.6445,
+        7.592,
+        -0.511469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_255",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -18.831,
+        7.492,
+        -0.8140000000000001,
+        -18.803,
+        7.592,
+        -0.786
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_256",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -18.6725,
+        7.492,
+        -1.088530052999667,
+        -18.6445,
+        7.592,
+        -1.060530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_257",
+      "material": "R1_To_F2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -18.3555,
+        7.492,
+        -1.088530052999667,
+        -18.3275,
+        7.592,
+        -1.060530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_258",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -18.7,
+        15.5,
+        7.8,
+        -18.3,
+        16.2,
+        8.2
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_259",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -18.7,
+        16.0,
+        0.5,
+        -18.3,
+        16.4,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_260",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -18.5,
+        16.0,
+        0.3,
+        -11.5,
+        16.4,
+        0.7
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_261",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -11.7,
+        16.0,
+        -0.8,
+        -11.3,
+        16.4,
+        0.5
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_262",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -11.7,
+        7.5,
+        -1.0,
+        -11.3,
+        16.2,
+        -0.6000000000000001
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_263",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -18.756,
+        15.943999999999999,
+        7.744,
+        -18.244,
+        16.456,
+        8.256
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_264",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -18.756,
+        15.943999999999999,
+        7.744,
+        -18.244,
+        16.456,
+        8.256
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_265",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -18.756,
+        15.943999999999999,
+        0.244,
+        -18.244,
+        16.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_266",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -18.756,
+        15.943999999999999,
+        0.244,
+        -18.244,
+        16.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_267",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.756,
+        15.943999999999999,
+        0.244,
+        -11.244,
+        16.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_268",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.756,
+        15.943999999999999,
+        0.244,
+        -11.244,
+        16.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_269",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.756,
+        15.943999999999999,
+        -1.056,
+        -11.244,
+        16.456,
+        -0.544
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_270",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.756,
+        15.943999999999999,
+        -1.056,
+        -11.244,
+        16.456,
+        -0.544
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_271",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -18.88,
+        15.5,
+        7.62,
+        -18.12,
+        15.584,
+        8.38
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_272",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -18.736,
+        15.584,
+        7.764,
+        -18.264,
+        15.6512,
+        8.236
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_273",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -18.197,
+        15.492,
+        7.986,
+        -18.169,
+        15.591999999999999,
+        8.014
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_274",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -18.3555,
+        15.492,
+        8.260530052999668,
+        -18.3275,
+        15.591999999999999,
+        8.288530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_275",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -18.6725,
+        15.492,
+        8.260530052999668,
+        -18.6445,
+        15.591999999999999,
+        8.288530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_276",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -18.831,
+        15.492,
+        7.986,
+        -18.803,
+        15.591999999999999,
+        8.014
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_277",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -18.6725,
+        15.492,
+        7.7114699470003325,
+        -18.6445,
+        15.591999999999999,
+        7.739469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_278",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -18.3555,
+        15.492,
+        7.7114699470003325,
+        -18.3275,
+        15.591999999999999,
+        7.739469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_279",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -11.88,
+        7.5,
+        -1.1800000000000002,
+        -11.12,
+        7.584,
+        -0.42000000000000004
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_280",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -11.736,
+        7.584,
+        -1.036,
+        -11.264,
+        7.651199999999999,
+        -0.5640000000000001
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_281",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -11.197,
+        7.492,
+        -0.8140000000000001,
+        -11.169,
+        7.592,
+        -0.786
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_282",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -11.3555,
+        7.492,
+        -0.539469947000333,
+        -11.3275,
+        7.592,
+        -0.511469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_283",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -11.6725,
+        7.492,
+        -0.539469947000333,
+        -11.6445,
+        7.592,
+        -0.511469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_284",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -11.831,
+        7.492,
+        -0.8140000000000001,
+        -11.803,
+        7.592,
+        -0.786
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_285",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -11.6725,
+        7.492,
+        -1.088530052999667,
+        -11.6445,
+        7.592,
+        -1.060530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_286",
+      "material": "R2_To_F3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -11.3555,
+        7.492,
+        -1.088530052999667,
+        -11.3275,
+        7.592,
+        -1.060530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_287",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -11.7,
+        17.6,
+        7.8,
+        -11.3,
+        18.2,
+        8.2
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_288",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -11.7,
+        18.0,
+        0.5,
+        -11.3,
+        18.4,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_289",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -11.5,
+        18.0,
+        0.3,
+        -4.5,
+        18.4,
+        0.7
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_290",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -4.7,
+        18.0,
+        -0.8,
+        -4.3,
+        18.4,
+        0.5
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_291",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -4.7,
+        7.5,
+        -1.0,
+        -4.3,
+        18.2,
+        -0.6000000000000001
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_292",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.756,
+        17.944,
+        7.744,
+        -11.244,
+        18.456,
+        8.256
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_293",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.756,
+        17.944,
+        7.744,
+        -11.244,
+        18.456,
+        8.256
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_294",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.756,
+        17.944,
+        0.244,
+        -11.244,
+        18.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_295",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.756,
+        17.944,
+        0.244,
+        -11.244,
+        18.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_296",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -4.756,
+        17.944,
+        0.244,
+        -4.244,
+        18.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_297",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -4.756,
+        17.944,
+        0.244,
+        -4.244,
+        18.456,
+        0.756
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_298",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -4.756,
+        17.944,
+        -1.056,
+        -4.244,
+        18.456,
+        -0.544
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_299",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -4.756,
+        17.944,
+        -1.056,
+        -4.244,
+        18.456,
+        -0.544
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_300",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -11.88,
+        17.6,
+        7.62,
+        -11.12,
+        17.684,
+        8.38
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_301",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -11.736,
+        17.684,
+        7.764,
+        -11.264,
+        17.7512,
+        8.236
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_302",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -11.197,
+        17.592000000000002,
+        7.986,
+        -11.169,
+        17.692,
+        8.014
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_303",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -11.3555,
+        17.592000000000002,
+        8.260530052999668,
+        -11.3275,
+        17.692,
+        8.288530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_304",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -11.6725,
+        17.592000000000002,
+        8.260530052999668,
+        -11.6445,
+        17.692,
+        8.288530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_305",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -11.831,
+        17.592000000000002,
+        7.986,
+        -11.803,
+        17.692,
+        8.014
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_306",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -11.6725,
+        17.592000000000002,
+        7.7114699470003325,
+        -11.6445,
+        17.692,
+        7.739469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_307",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -11.3555,
+        17.592000000000002,
+        7.7114699470003325,
+        -11.3275,
+        17.692,
+        7.739469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_308",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -4.88,
+        7.5,
+        -1.1800000000000002,
+        -4.12,
+        7.584,
+        -0.42000000000000004
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_309",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -4.736,
+        7.584,
+        -1.036,
+        -4.264,
+        7.651199999999999,
+        -0.5640000000000001
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_310",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -4.197,
+        7.492,
+        -0.8140000000000001,
+        -4.169,
+        7.592,
+        -0.786
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_311",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -4.3555,
+        7.492,
+        -0.539469947000333,
+        -4.3275,
+        7.592,
+        -0.511469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_312",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -4.6725,
+        7.492,
+        -0.539469947000333,
+        -4.6445,
+        7.592,
+        -0.511469947000333
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_313",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -4.831,
+        7.492,
+        -0.8140000000000001,
+        -4.803,
+        7.592,
+        -0.786
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_314",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -4.6725,
+        7.492,
+        -1.088530052999667,
+        -4.6445,
+        7.592,
+        -1.060530052999667
+      ]
+    },
+    {
+      "body_name": "U300_CatRefo_Body_315",
+      "material": "R3_To_F4",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -4.3555,
+        7.492,
+        -1.088530052999667,
+        -4.3275,
+        7.592,
+        -1.060530052999667
+      ]
+    }
+  ]
+}

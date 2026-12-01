@@ -1,0 +1,1568 @@
+{
+  "unit_id": "U400_Isomerization_AlCl3",
+  "stem": "U400_Isomerization_AlCl3_Complete",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_Complete.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_Complete.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_Complete.glb",
+  "bodies": 119,
+  "vertices": 23424,
+  "faces": 22372,
+  "nodes": 87,
+  "bbox": [
+    1.9320000410079956,
+    0.0,
+    -4.567999839782715,
+    12.045999526977539,
+    21.17919921875,
+    -1.4320000410079956
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U400_Isomeri_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-305_Isom_Skirt",
+      "bbox": [
+        2.128,
+        0.0,
+        -4.372,
+        4.872,
+        2.0,
+        -1.6280000000000001
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_002",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_BaseRing",
+      "bbox": [
+        1.932,
+        0.05,
+        -4.568,
+        5.068,
+        0.16999999999999998,
+        -1.432
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_003",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_BaseRing_Neck",
+      "bbox": [
+        2.0132000000000003,
+        0.16999999999999998,
+        -4.4868,
+        4.9868,
+        0.266,
+        -1.5132
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_004",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_BaseRing_Bolts_01",
+      "bbox": [
+        4.9462,
+        0.042,
+        -3.014,
+        4.974200000000001,
+        0.178,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_005",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_BaseRing_Bolts_02",
+      "bbox": [
+        4.518517321888597,
+        0.042,
+        -1.9814826781114032,
+        4.546517321888597,
+        0.178,
+        -1.9534826781114032
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_006",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_BaseRing_Bolts_03",
+      "bbox": [
+        3.486,
+        0.042,
+        -1.5538,
+        3.514,
+        0.178,
+        -1.5258
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_007",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_BaseRing_Bolts_04",
+      "bbox": [
+        2.4534826781114036,
+        0.042,
+        -1.9814826781114032,
+        2.481482678111403,
+        0.178,
+        -1.9534826781114032
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_008",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_BaseRing_Bolts_05",
+      "bbox": [
+        2.0258000000000003,
+        0.042,
+        -3.014,
+        2.0538,
+        0.178,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_009",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_BaseRing_Bolts_06",
+      "bbox": [
+        2.453482678111403,
+        0.042,
+        -4.046517321888596,
+        2.4814826781114028,
+        0.178,
+        -4.018517321888596
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_010",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_BaseRing_Bolts_07",
+      "bbox": [
+        3.4859999999999998,
+        0.042,
+        -4.474200000000001,
+        3.5139999999999993,
+        0.178,
+        -4.4462
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_011",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_BaseRing_Bolts_08",
+      "bbox": [
+        4.518517321888596,
+        0.042,
+        -4.046517321888597,
+        4.546517321888596,
+        0.178,
+        -4.018517321888597
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_012",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-305_Isom_Shell",
+      "bbox": [
+        2.1,
+        2.0,
+        -4.4,
+        4.9,
+        14.5,
+        -1.6
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_013",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-305_Isom_TopHead",
+      "bbox": [
+        2.1,
+        14.5,
+        -4.4,
+        4.9,
+        15.2,
+        -1.6
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_014",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-305_Isom_BotHead",
+      "bbox": [
+        2.1,
+        1.3,
+        -4.4,
+        4.9,
+        2.0,
+        -1.6
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_015",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_OvhdNozzle",
+      "bbox": [
+        3.164,
+        15.049999999999999,
+        -3.336,
+        3.836,
+        16.0,
+        -2.664
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_016",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_PSV_Inlet",
+      "bbox": [
+        2.7818,
+        14.99,
+        -3.2982,
+        2.9582,
+        15.3036,
+        -3.1218
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_017",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_PSV_InletFlange",
+      "bbox": [
+        2.6936,
+        14.99,
+        -3.3864,
+        3.0464,
+        15.0684,
+        -3.0336
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_018",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_PSV_InletFlange_Neck",
+      "bbox": [
+        2.765924,
+        15.0684,
+        -3.314076,
+        2.974076,
+        15.131120000000001,
+        -3.105924
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_019",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        3.0015300000000003,
+        14.982000000000001,
+        -3.2239999999999998,
+        3.02953,
+        15.0764,
+        -3.196
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_020",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        2.8560000000000003,
+        14.982000000000001,
+        -3.07847,
+        2.884,
+        15.0764,
+        -3.0504700000000002
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_021",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        2.7104700000000004,
+        14.982000000000001,
+        -3.2239999999999998,
+        2.73847,
+        15.0764,
+        -3.196
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        2.8560000000000003,
+        14.982000000000001,
+        -3.3695299999999997,
+        2.884,
+        15.0764,
+        -3.34153
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_023",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-305_Isom_PSV_Body",
+      "bbox": [
+        2.71124,
+        15.3036,
+        -3.36876,
+        3.02876,
+        15.6564,
+        -3.05124
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_024",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-305_Isom_PSV_Bonnet",
+      "bbox": [
+        2.7465200000000003,
+        15.6564,
+        -3.3334799999999998,
+        2.99348,
+        16.087600000000002,
+        -3.08652
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_025",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-305_Isom_PSV_Outlet",
+      "bbox": [
+        2.87,
+        15.321240000000001,
+        -3.3178,
+        3.3012,
+        15.53684,
+        -3.1022
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_026",
+      "material": "RESIN_AMBER",
+      "subtag": "Isom_Cat_Bed",
+      "bbox": [
+        2.3,
+        4.5,
+        -4.2,
+        4.7,
+        12.2,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_027",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-302_AlCl3Strip_Skirt",
+      "bbox": [
+        7.922,
+        0.0,
+        -4.078,
+        10.078,
+        2.0,
+        -1.922
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_BaseRing",
+      "bbox": [
+        7.768,
+        0.05,
+        -4.232,
+        10.232,
+        0.16999999999999998,
+        -1.7679999999999998
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_029",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_BaseRing_Neck",
+      "bbox": [
+        7.831799999999999,
+        0.16999999999999998,
+        -4.168200000000001,
+        10.1682,
+        0.266,
+        -1.8317999999999999
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_BaseRing_Bolts_01",
+      "bbox": [
+        10.1333,
+        0.042,
+        -3.014,
+        10.161299999999999,
+        0.178,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_031",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_BaseRing_Bolts_02",
+      "bbox": [
+        9.797263610055326,
+        0.042,
+        -2.2027363899446737,
+        9.825263610055325,
+        0.178,
+        -2.174736389944674
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_BaseRing_Bolts_03",
+      "bbox": [
+        8.986,
+        0.042,
+        -1.8666999999999998,
+        9.014,
+        0.178,
+        -1.8386999999999998
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_BaseRing_Bolts_04",
+      "bbox": [
+        8.174736389944675,
+        0.042,
+        -2.2027363899446737,
+        8.202736389944674,
+        0.178,
+        -2.174736389944674
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_BaseRing_Bolts_05",
+      "bbox": [
+        7.838699999999999,
+        0.042,
+        -3.014,
+        7.8667,
+        0.178,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_BaseRing_Bolts_06",
+      "bbox": [
+        8.174736389944675,
+        0.042,
+        -3.825263610055326,
+        8.202736389944674,
+        0.178,
+        -3.7972636100553263
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_BaseRing_Bolts_07",
+      "bbox": [
+        8.986,
+        0.042,
+        -4.161300000000001,
+        9.014,
+        0.178,
+        -4.1333
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_037",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_BaseRing_Bolts_08",
+      "bbox": [
+        9.797263610055326,
+        0.042,
+        -3.8252636100553263,
+        9.825263610055325,
+        0.178,
+        -3.7972636100553268
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_038",
+      "material": "SS304_SATIN",
+      "subtag": "T-302_AlCl3Strip_Shell",
+      "bbox": [
+        7.9,
+        2.0,
+        -4.1,
+        10.1,
+        19.5,
+        -1.9
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_039",
+      "material": "SS304_SATIN",
+      "subtag": "T-302_AlCl3Strip_TopHead",
+      "bbox": [
+        7.9,
+        19.5,
+        -4.1,
+        10.1,
+        20.05,
+        -1.9
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_040",
+      "material": "SS304_SATIN",
+      "subtag": "T-302_AlCl3Strip_BotHead",
+      "bbox": [
+        7.9,
+        1.45,
+        -4.1,
+        10.1,
+        2.0,
+        -1.9
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_041",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-302_AlCl3Strip_Tray_1",
+      "bbox": [
+        8.031,
+        4.1,
+        -3.969,
+        9.969,
+        4.239999999999999,
+        -2.031
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_042",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_Downcomer_1",
+      "bbox": [
+        9.4712,
+        2.84,
+        -3.4896,
+        9.671199999999999,
+        4.1,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_043",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-302_AlCl3Strip_Tray_2",
+      "bbox": [
+        8.031,
+        7.6,
+        -3.969,
+        9.969,
+        7.739999999999999,
+        -2.031
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_044",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_Downcomer_2",
+      "bbox": [
+        8.328800000000001,
+        6.34,
+        -3.4896,
+        8.5288,
+        7.6,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_045",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-302_AlCl3Strip_Tray_3",
+      "bbox": [
+        8.031,
+        11.1,
+        -3.969,
+        9.969,
+        11.24,
+        -2.031
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_046",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_Downcomer_3",
+      "bbox": [
+        9.4712,
+        9.84,
+        -3.4896,
+        9.671199999999999,
+        11.1,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_047",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-302_AlCl3Strip_Tray_4",
+      "bbox": [
+        8.031,
+        14.6,
+        -3.969,
+        9.969,
+        14.74,
+        -2.031
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_048",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_Downcomer_4",
+      "bbox": [
+        8.328800000000001,
+        13.34,
+        -3.4896,
+        8.5288,
+        14.6,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_049",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-302_AlCl3Strip_Tray_5",
+      "bbox": [
+        8.031,
+        18.1,
+        -3.969,
+        9.969,
+        18.240000000000002,
+        -2.031
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_050",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_Downcomer_5",
+      "bbox": [
+        9.4712,
+        16.84,
+        -3.4896,
+        9.671199999999999,
+        18.1,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_051",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "T-302_AlCl3Strip_BottomPool",
+      "bbox": [
+        8.0412,
+        2.12,
+        -3.9588,
+        9.9588,
+        3.4000000000000004,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_052",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_OvhdNozzle",
+      "bbox": [
+        8.736,
+        19.900000000000002,
+        -3.2640000000000002,
+        9.264,
+        20.85,
+        -2.7359999999999998
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_053",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_PSV_Inlet",
+      "bbox": [
+        8.433000000000002,
+        19.885,
+        -3.237,
+        8.577,
+        20.141000000000002,
+        -3.093
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_054",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_PSV_InletFlange",
+      "bbox": [
+        8.361,
+        19.885,
+        -3.309,
+        8.649000000000001,
+        19.949,
+        -3.021
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_055",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_PSV_InletFlange_Neck",
+      "bbox": [
+        8.42004,
+        19.949,
+        -3.24996,
+        8.589960000000001,
+        20.000200000000003,
+        -3.08004
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_056",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        8.61228,
+        19.877000000000002,
+        -3.17652,
+        8.635320000000002,
+        19.957,
+        -3.15348
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        8.49348,
+        19.877000000000002,
+        -3.05772,
+        8.516520000000002,
+        19.957,
+        -3.0346800000000003
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_058",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        8.37468,
+        19.877000000000002,
+        -3.17652,
+        8.397720000000001,
+        19.957,
+        -3.15348
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_059",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        8.49348,
+        19.877000000000002,
+        -3.29532,
+        8.516520000000002,
+        19.957,
+        -3.27228
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_060",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-302_AlCl3Strip_PSV_Body",
+      "bbox": [
+        8.3754,
+        20.141000000000002,
+        -3.2946,
+        8.6346,
+        20.429000000000002,
+        -3.0354
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_061",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-302_AlCl3Strip_PSV_Bonnet",
+      "bbox": [
+        8.404200000000001,
+        20.429000000000002,
+        -3.2658,
+        8.6058,
+        20.781000000000002,
+        -3.0642
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_062",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-302_AlCl3Strip_PSV_Outlet",
+      "bbox": [
+        8.505,
+        20.1554,
+        -3.253,
+        8.857000000000001,
+        20.331400000000002,
+        -3.077
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_063",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        3.32,
+        16.0,
+        -3.18,
+        3.68,
+        16.5,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_064",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        3.5,
+        16.32,
+        -3.18,
+        7.9,
+        16.68,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_065",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        7.720000000000001,
+        12.0,
+        -3.18,
+        8.08,
+        16.5,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_066",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        3.2696,
+        16.2696,
+        -3.2304,
+        3.7304,
+        16.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_067",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        3.2696,
+        16.2696,
+        -3.2304,
+        3.7304,
+        16.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_068",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        7.6696,
+        16.2696,
+        -3.2304,
+        8.1304,
+        16.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_069",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        7.6696,
+        16.2696,
+        -3.2304,
+        8.1304,
+        16.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_070",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        3.158,
+        16.0,
+        -3.342,
+        3.842,
+        16.08,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_071",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        3.2876,
+        16.08,
+        -3.2124,
+        3.7124,
+        16.144,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_072",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        3.7713,
+        15.992,
+        -3.014,
+        3.7992999999999997,
+        16.087999999999997,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_073",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        3.6286500000000004,
+        15.992,
+        -2.7669229523002996,
+        3.65665,
+        16.087999999999997,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_074",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        3.3433500000000005,
+        15.992,
+        -2.7669229523002996,
+        3.37135,
+        16.087999999999997,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_075",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        3.2007000000000003,
+        15.992,
+        -3.014,
+        3.2287,
+        16.087999999999997,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_076",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        3.34335,
+        15.992,
+        -3.2610770476997,
+        3.3713499999999996,
+        16.087999999999997,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_077",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        3.6286500000000004,
+        15.992,
+        -3.2610770476997,
+        3.65665,
+        16.087999999999997,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_078",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        7.558000000000001,
+        12.0,
+        -3.342,
+        8.242,
+        12.08,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_079",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        7.687600000000001,
+        12.08,
+        -3.2124,
+        8.112400000000001,
+        12.144,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_080",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        8.1713,
+        11.992,
+        -3.014,
+        8.1993,
+        12.088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_081",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        8.02865,
+        11.992,
+        -2.7669229523002996,
+        8.05665,
+        12.088,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_082",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        7.74335,
+        11.992,
+        -2.7669229523002996,
+        7.771350000000001,
+        12.088,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_083",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        7.6007,
+        11.992,
+        -3.014,
+        7.6287,
+        12.088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_084",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        7.74335,
+        11.992,
+        -3.2610770476997,
+        7.771350000000001,
+        12.088,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_085",
+      "material": "Isom_To_AlCl3Strip",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        8.02865,
+        11.992,
+        -3.2610770476997,
+        8.05665,
+        12.088,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_086",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        8.86,
+        20.85,
+        -3.14,
+        9.14,
+        21.0,
+        -2.86
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_087",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        4.9,
+        20.86,
+        -3.14,
+        9.0,
+        21.14,
+        -2.86
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_088",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        4.760000000000001,
+        11.0,
+        -3.14,
+        5.04,
+        21.0,
+        -2.86
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_089",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        8.8208,
+        20.8208,
+        -3.1792,
+        9.1792,
+        21.1792,
+        -2.8208
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_090",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        8.8208,
+        20.8208,
+        -3.1792,
+        9.1792,
+        21.1792,
+        -2.8208
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_091",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        4.7208000000000006,
+        20.8208,
+        -3.1792,
+        5.0792,
+        21.1792,
+        -2.8208
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_092",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        4.7208000000000006,
+        20.8208,
+        -3.1792,
+        5.0792,
+        21.1792,
+        -2.8208
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_093",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        8.734,
+        20.85,
+        -3.266,
+        9.266,
+        20.93,
+        -2.734
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_094",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        8.8348,
+        20.93,
+        -3.1652,
+        9.1652,
+        20.994,
+        -2.8348
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_095",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        9.2079,
+        20.842000000000002,
+        -3.014,
+        9.235899999999999,
+        20.938,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_096",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        8.986,
+        20.842000000000002,
+        -2.7920999999999996,
+        9.014,
+        20.938,
+        -2.7641
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_097",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        8.764100000000001,
+        20.842000000000002,
+        -3.014,
+        8.7921,
+        20.938,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_098",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        8.986,
+        20.842000000000002,
+        -3.2359,
+        9.014,
+        20.938,
+        -3.2079000000000004
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_099",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        4.634,
+        11.0,
+        -3.266,
+        5.166,
+        11.08,
+        -2.734
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_100",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        4.7348,
+        11.08,
+        -3.1652,
+        5.065200000000001,
+        11.144,
+        -2.8348
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_101",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        5.1079,
+        10.992,
+        -3.014,
+        5.1359,
+        11.088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_102",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        4.886,
+        10.992,
+        -2.7920999999999996,
+        4.914000000000001,
+        11.088,
+        -2.7641
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_103",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        4.6641,
+        10.992,
+        -3.014,
+        4.692100000000001,
+        11.088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_104",
+      "material": "HCl_Recycle",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        4.886,
+        10.992,
+        -3.2359,
+        4.914000000000001,
+        11.088,
+        -3.2079000000000004
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_105",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        10.1,
+        2.42,
+        -3.18,
+        12.0,
+        2.7800000000000002,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_106",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        10.06,
+        2.258,
+        -3.342,
+        10.139999999999999,
+        2.942,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_107",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        10.054,
+        2.588,
+        -2.7267,
+        10.145999999999999,
+        2.612,
+        -2.7027
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_108",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        10.054,
+        2.8350770476997003,
+        -2.86935,
+        10.145999999999999,
+        2.8590770476997003,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_109",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        10.054,
+        2.8350770476997003,
+        -3.1546499999999997,
+        10.145999999999999,
+        2.8590770476997003,
+        -3.1306499999999997
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_110",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        10.054,
+        2.588,
+        -3.2973,
+        10.145999999999999,
+        2.612,
+        -3.2733
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_111",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        10.054,
+        2.3409229523003,
+        -3.15465,
+        10.145999999999999,
+        2.3649229523003,
+        -3.13065
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_112",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        10.054,
+        2.3409229523003,
+        -2.86935,
+        10.145999999999999,
+        2.3649229523003,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_113",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        11.96,
+        2.258,
+        -3.342,
+        12.04,
+        2.942,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_114",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        11.954,
+        2.588,
+        -2.7267,
+        12.046,
+        2.612,
+        -2.7027
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_115",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        11.954,
+        2.8350770476997003,
+        -2.86935,
+        12.046,
+        2.8590770476997003,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_116",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        11.954,
+        2.8350770476997003,
+        -3.1546499999999997,
+        12.046,
+        2.8590770476997003,
+        -3.1306499999999997
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_117",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        11.954,
+        2.588,
+        -3.2973,
+        12.046,
+        2.612,
+        -3.2733
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_118",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        11.954,
+        2.3409229523003,
+        -3.15465,
+        12.046,
+        2.3649229523003,
+        -3.13065
+      ]
+    },
+    {
+      "body_name": "U400_Isomeri_Body_119",
+      "material": "BL_OUT_Isomerate",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        11.954,
+        2.3409229523003,
+        -2.86935,
+        12.046,
+        2.3649229523003,
+        -2.84535
+      ]
+    }
+  ]
+}

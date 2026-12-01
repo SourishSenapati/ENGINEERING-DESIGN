@@ -1,0 +1,2179 @@
+{
+  "unit_id": "U700_Interconnecting_Piping",
+  "stem": "U700_Interconnecting_Piping_Shared",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U700_Interconnecting_Piping_Shared.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U700_Interconnecting_Piping_Shared.glb",
+  "bodies": 166,
+  "vertices": 28120,
+  "faces": 26792,
+  "nodes": 60,
+  "bbox": [
+    -47.56480026245117,
+    5.9679999351501465,
+    -11.30720043182373,
+    36.61800003051758,
+    26.481599807739258,
+    8.918000221252441
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U700_Interco_Body_001",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -47.5,
+        6.22,
+        -3.2800000000000002,
+        -44.0,
+        6.78,
+        -2.7199999999999998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_002",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -47.5588,
+        5.968,
+        -3.532,
+        -47.4412,
+        7.032,
+        -2.468
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_003",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -47.5648,
+        6.488,
+        -2.5682,
+        -47.4352,
+        6.512,
+        -2.5442
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_004",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -47.5648,
+        6.872342074199534,
+        -2.7901,
+        -47.4352,
+        6.896342074199533,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_005",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -47.5648,
+        6.872342074199534,
+        -3.2338999999999998,
+        -47.4352,
+        6.896342074199533,
+        -3.2098999999999998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_006",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -47.5648,
+        6.488,
+        -3.4558,
+        -47.4352,
+        6.512,
+        -3.4318
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_007",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -47.5648,
+        6.103657925800467,
+        -3.2339,
+        -47.4352,
+        6.127657925800466,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_008",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -47.5648,
+        6.103657925800467,
+        -2.7901,
+        -47.4352,
+        6.127657925800466,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_009",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -44.0588,
+        5.968,
+        -3.532,
+        -43.9412,
+        7.032,
+        -2.468
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_010",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -44.0648,
+        6.488,
+        -2.5682,
+        -43.9352,
+        6.512,
+        -2.5442
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_011",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -44.0648,
+        6.872342074199534,
+        -2.7901,
+        -43.9352,
+        6.896342074199533,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_012",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -44.0648,
+        6.872342074199534,
+        -3.2338999999999998,
+        -43.9352,
+        6.896342074199533,
+        -3.2098999999999998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_013",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -44.0648,
+        6.488,
+        -3.4558,
+        -43.9352,
+        6.512,
+        -3.4318
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_014",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -44.0648,
+        6.103657925800467,
+        -3.2339,
+        -43.9352,
+        6.127657925800466,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_015",
+      "material": "Naphtha_To_Cracker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -44.0648,
+        6.103657925800467,
+        -2.7901,
+        -43.9352,
+        6.127657925800466,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_016",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.74,
+        19.3,
+        -3.24,
+        -27.26,
+        21.2,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_017",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.5,
+        20.96,
+        -3.24,
+        -19.5,
+        21.439999999999998,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_018",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -19.74,
+        21.2,
+        -3.24,
+        -19.26,
+        22.0,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_019",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.8072,
+        20.892799999999998,
+        -3.3072,
+        -27.1928,
+        21.5072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_020",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.8072,
+        20.892799999999998,
+        -3.3072,
+        -27.1928,
+        21.5072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_021",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -19.8072,
+        20.892799999999998,
+        -3.3072,
+        -19.1928,
+        21.5072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_022",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -19.8072,
+        20.892799999999998,
+        -3.3072,
+        -19.1928,
+        21.5072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_023",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -27.956,
+        19.3,
+        -3.456,
+        -27.044,
+        19.4008,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_024",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -27.7832,
+        19.4008,
+        -3.2832,
+        -27.2168,
+        19.48144,
+        -2.7168
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_025",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -27.133599999999998,
+        19.292,
+        -3.014,
+        -27.1056,
+        19.4088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_026",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -27.3238,
+        19.292,
+        -2.6845639364003993,
+        -27.2958,
+        19.4088,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_027",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -27.7042,
+        19.292,
+        -2.6845639364003993,
+        -27.6762,
+        19.4088,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_028",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -27.8944,
+        19.292,
+        -3.014,
+        -27.866400000000002,
+        19.4088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_029",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -27.7042,
+        19.292,
+        -3.3434360635996003,
+        -27.6762,
+        19.4088,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_030",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -27.3238,
+        19.292,
+        -3.3434360635996003,
+        -27.2958,
+        19.4088,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_031",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -19.956,
+        21.8992,
+        -3.456,
+        -19.044,
+        22.0,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_032",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -19.7832,
+        21.81856,
+        -3.2832,
+        -19.2168,
+        21.8992,
+        -2.7168
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_033",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -19.133599999999998,
+        21.8912,
+        -3.014,
+        -19.1056,
+        22.008,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_034",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -19.3238,
+        21.8912,
+        -2.6845639364003993,
+        -19.2958,
+        22.008,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_035",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -19.7042,
+        21.8912,
+        -2.6845639364003993,
+        -19.6762,
+        22.008,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_036",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -19.8944,
+        21.8912,
+        -3.014,
+        -19.866400000000002,
+        22.008,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_037",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -19.7042,
+        21.8912,
+        -3.3434360635996003,
+        -19.6762,
+        22.008,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_038",
+      "material": "Propylene_To_Sohio",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -19.3238,
+        21.8912,
+        -3.3434360635996003,
+        -19.2958,
+        22.008,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_039",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.72,
+        15.0,
+        -3.22,
+        -27.28,
+        20.0,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_040",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.72,
+        19.78,
+        -3.0,
+        -27.28,
+        20.22,
+        4.0
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_041",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.5,
+        19.78,
+        3.78,
+        -15.5,
+        20.22,
+        4.22
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_042",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -15.72,
+        19.78,
+        4.0,
+        -15.28,
+        20.22,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_043",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -15.72,
+        20.0,
+        8.28,
+        -15.28,
+        20.5,
+        8.72
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_044",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        19.7184,
+        -3.2816,
+        -27.2184,
+        20.2816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_045",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        19.7184,
+        -3.2816,
+        -27.2184,
+        20.2816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_046",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        19.7184,
+        3.7184,
+        -27.2184,
+        20.2816,
+        4.2816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_047",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        19.7184,
+        3.7184,
+        -27.2184,
+        20.2816,
+        4.2816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_048",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -15.7816,
+        19.7184,
+        3.7184,
+        -15.2184,
+        20.2816,
+        4.2816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_049",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -15.7816,
+        19.7184,
+        3.7184,
+        -15.2184,
+        20.2816,
+        4.2816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_050",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -15.7816,
+        19.7184,
+        8.2184,
+        -15.2184,
+        20.2816,
+        8.7816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_051",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -15.7816,
+        19.7184,
+        8.2184,
+        -15.2184,
+        20.2816,
+        8.7816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_052",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -27.918,
+        15.0,
+        -3.418,
+        -27.082,
+        15.0924,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_053",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -27.7596,
+        15.0924,
+        -3.2596,
+        -27.2404,
+        15.166319999999999,
+        -2.7404
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_054",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -27.1653,
+        14.992,
+        -3.014,
+        -27.1373,
+        15.100399999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_055",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -27.33965,
+        14.992,
+        -2.712016941700366,
+        -27.31165,
+        15.100399999999999,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_056",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -27.68835,
+        14.992,
+        -2.712016941700366,
+        -27.66035,
+        15.100399999999999,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_057",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -27.8627,
+        14.992,
+        -3.014,
+        -27.8347,
+        15.100399999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_058",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -27.68835,
+        14.992,
+        -3.3159830582996337,
+        -27.66035,
+        15.100399999999999,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_059",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -27.33965,
+        14.992,
+        -3.3159830582996337,
+        -27.31165,
+        15.100399999999999,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_060",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -15.918,
+        20.4076,
+        8.082,
+        -15.082,
+        20.5,
+        8.918
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_061",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -15.7596,
+        20.333679999999998,
+        8.2404,
+        -15.2404,
+        20.4076,
+        8.7596
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_062",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -15.165299999999998,
+        20.3996,
+        8.486,
+        -15.1373,
+        20.508,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_063",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -15.339649999999999,
+        20.3996,
+        8.787983058299634,
+        -15.31165,
+        20.508,
+        8.815983058299633
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_064",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -15.68835,
+        20.3996,
+        8.787983058299634,
+        -15.660350000000001,
+        20.508,
+        8.815983058299633
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_065",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -15.8627,
+        20.3996,
+        8.486,
+        -15.834700000000002,
+        20.508,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_066",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -15.68835,
+        20.3996,
+        8.184016941700367,
+        -15.660350000000001,
+        20.508,
+        8.212016941700366
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_067",
+      "material": "Propylene_To_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -15.339649999999999,
+        20.3996,
+        8.184016941700367,
+        -15.31165,
+        20.508,
+        8.212016941700366
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_068",
+      "material": "RESIN_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -6.5,
+        6.32,
+        -3.18,
+        -4.8,
+        6.68,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_069",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -6.54,
+        6.158,
+        -3.342,
+        -6.46,
+        6.842,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_070",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -6.546,
+        6.488,
+        -2.7267,
+        -6.454,
+        6.512,
+        -2.7027
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_071",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -6.546,
+        6.735077047699701,
+        -2.86935,
+        -6.454,
+        6.7590770476997,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_072",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -6.546,
+        6.735077047699701,
+        -3.1546499999999997,
+        -6.454,
+        6.7590770476997,
+        -3.1306499999999997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_073",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -6.546,
+        6.488,
+        -3.2973,
+        -6.454,
+        6.512,
+        -3.2733
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_074",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -6.546,
+        6.2409229523003,
+        -3.15465,
+        -6.454,
+        6.264922952300299,
+        -3.13065
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_075",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -6.546,
+        6.2409229523003,
+        -2.86935,
+        -6.454,
+        6.264922952300299,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_076",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -4.84,
+        6.158,
+        -3.342,
+        -4.76,
+        6.842,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_077",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -4.846,
+        6.488,
+        -2.7267,
+        -4.754,
+        6.512,
+        -2.7027
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_078",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -4.846,
+        6.735077047699701,
+        -2.86935,
+        -4.754,
+        6.7590770476997,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_079",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -4.846,
+        6.735077047699701,
+        -3.1546499999999997,
+        -4.754,
+        6.7590770476997,
+        -3.1306499999999997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_080",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -4.846,
+        6.488,
+        -3.2973,
+        -4.754,
+        6.512,
+        -3.2733
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_081",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -4.846,
+        6.2409229523003,
+        -3.15465,
+        -4.754,
+        6.264922952300299,
+        -3.13065
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_082",
+      "material": "Benzene_To_Phenol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -4.846,
+        6.2409229523003,
+        -2.86935,
+        -4.754,
+        6.264922952300299,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_083",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.72,
+        19.3,
+        -3.22,
+        -27.28,
+        24.2,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_084",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.72,
+        23.98,
+        -3.0,
+        -27.28,
+        24.419999999999998,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_085",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.5,
+        23.98,
+        8.28,
+        -0.8,
+        24.419999999999998,
+        8.72
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_086",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -1.02,
+        13.0,
+        8.28,
+        -0.5800000000000001,
+        24.2,
+        8.72
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_087",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        23.9184,
+        -3.2816,
+        -27.2184,
+        24.4816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_088",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        23.9184,
+        -3.2816,
+        -27.2184,
+        24.4816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_089",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        23.9184,
+        8.2184,
+        -27.2184,
+        24.4816,
+        8.7816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_090",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        23.9184,
+        8.2184,
+        -27.2184,
+        24.4816,
+        8.7816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_091",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -1.0816000000000001,
+        23.9184,
+        8.2184,
+        -0.5184,
+        24.4816,
+        8.7816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_092",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -1.0816000000000001,
+        23.9184,
+        8.2184,
+        -0.5184,
+        24.4816,
+        8.7816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_093",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -27.918,
+        19.3,
+        -3.418,
+        -27.082,
+        19.392400000000002,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_094",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -27.7596,
+        19.392400000000002,
+        -3.2596,
+        -27.2404,
+        19.466320000000003,
+        -2.7404
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_095",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -27.1653,
+        19.292,
+        -3.014,
+        -27.1373,
+        19.4004,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_096",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -27.33965,
+        19.292,
+        -2.712016941700366,
+        -27.31165,
+        19.4004,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_097",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -27.68835,
+        19.292,
+        -2.712016941700366,
+        -27.66035,
+        19.4004,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_098",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -27.8627,
+        19.292,
+        -3.014,
+        -27.8347,
+        19.4004,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_099",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -27.68835,
+        19.292,
+        -3.3159830582996337,
+        -27.66035,
+        19.4004,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_100",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -27.33965,
+        19.292,
+        -3.3159830582996337,
+        -27.31165,
+        19.4004,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_101",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -1.218,
+        13.0,
+        8.082,
+        -0.38200000000000006,
+        13.0924,
+        8.918
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_102",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -1.0596,
+        13.0924,
+        8.2404,
+        -0.5404,
+        13.166319999999999,
+        8.7596
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_103",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -0.46530000000000005,
+        12.992,
+        8.486,
+        -0.4373,
+        13.100399999999999,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_104",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -0.63965,
+        12.992,
+        8.787983058299634,
+        -0.61165,
+        13.100399999999999,
+        8.815983058299633
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_105",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -0.98835,
+        12.992,
+        8.787983058299634,
+        -0.9603499999999999,
+        13.100399999999999,
+        8.815983058299633
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_106",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -1.1627,
+        12.992,
+        8.486,
+        -1.1347,
+        13.100399999999999,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_107",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -0.9883500000000003,
+        12.992,
+        8.184016941700367,
+        -0.9603500000000003,
+        13.100399999999999,
+        8.212016941700366
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_108",
+      "material": "Ethylene_To_EBStyrene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -0.63965,
+        12.992,
+        8.184016941700367,
+        -0.61165,
+        13.100399999999999,
+        8.212016941700366
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_109",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.74,
+        19.3,
+        -3.24,
+        -27.26,
+        25.0,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_110",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.74,
+        24.76,
+        -11.0,
+        -27.26,
+        25.24,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_111",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.5,
+        24.76,
+        -11.24,
+        27.3,
+        25.24,
+        -10.76
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_112",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        27.060000000000002,
+        24.76,
+        -11.0,
+        27.54,
+        25.24,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_113",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        27.060000000000002,
+        10.5,
+        -3.24,
+        27.54,
+        25.0,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_114",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.8072,
+        24.6928,
+        -3.3072,
+        -27.1928,
+        25.3072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_115",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.8072,
+        24.6928,
+        -3.3072,
+        -27.1928,
+        25.3072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_116",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.8072,
+        24.6928,
+        -11.3072,
+        -27.1928,
+        25.3072,
+        -10.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_117",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.8072,
+        24.6928,
+        -11.3072,
+        -27.1928,
+        25.3072,
+        -10.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_118",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        26.9928,
+        24.6928,
+        -11.3072,
+        27.607200000000002,
+        25.3072,
+        -10.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_119",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        26.9928,
+        24.6928,
+        -11.3072,
+        27.607200000000002,
+        25.3072,
+        -10.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_120",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        26.9928,
+        24.6928,
+        -3.3072,
+        27.607200000000002,
+        25.3072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_121",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        26.9928,
+        24.6928,
+        -3.3072,
+        27.607200000000002,
+        25.3072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_122",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -27.956,
+        19.3,
+        -3.456,
+        -27.044,
+        19.4008,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_123",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -27.7832,
+        19.4008,
+        -3.2832,
+        -27.2168,
+        19.48144,
+        -2.7168
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_124",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -27.133599999999998,
+        19.292,
+        -3.014,
+        -27.1056,
+        19.4088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_125",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -27.3238,
+        19.292,
+        -2.6845639364003993,
+        -27.2958,
+        19.4088,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_126",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -27.7042,
+        19.292,
+        -2.6845639364003993,
+        -27.6762,
+        19.4088,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_127",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -27.8944,
+        19.292,
+        -3.014,
+        -27.866400000000002,
+        19.4088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_128",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -27.7042,
+        19.292,
+        -3.3434360635996003,
+        -27.6762,
+        19.4088,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_129",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -27.3238,
+        19.292,
+        -3.3434360635996003,
+        -27.2958,
+        19.4088,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_130",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        26.844,
+        10.5,
+        -3.456,
+        27.756,
+        10.6008,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_131",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        27.0168,
+        10.6008,
+        -3.2832,
+        27.5832,
+        10.68144,
+        -2.7168
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_132",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        27.666400000000003,
+        10.492,
+        -3.014,
+        27.6944,
+        10.608799999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_133",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        27.476200000000002,
+        10.492,
+        -2.6845639364003993,
+        27.5042,
+        10.608799999999999,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_134",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        27.0958,
+        10.492,
+        -2.6845639364003993,
+        27.1238,
+        10.608799999999999,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_135",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        26.9056,
+        10.492,
+        -3.014,
+        26.9336,
+        10.608799999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_136",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        27.0958,
+        10.492,
+        -3.3434360635996003,
+        27.1238,
+        10.608799999999999,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_137",
+      "material": "Ethylene_To_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        27.476200000000002,
+        10.492,
+        -3.3434360635996003,
+        27.5042,
+        10.608799999999999,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_138",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.72,
+        19.3,
+        -3.22,
+        -27.28,
+        26.2,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_139",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.72,
+        25.98,
+        -11.0,
+        -27.28,
+        26.419999999999998,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_140",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -27.5,
+        25.98,
+        -11.22,
+        36.2,
+        26.419999999999998,
+        -10.78
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_141",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        35.980000000000004,
+        25.98,
+        -11.0,
+        36.42,
+        26.419999999999998,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_142",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        35.980000000000004,
+        10.5,
+        -3.22,
+        36.42,
+        26.2,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_143",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        25.9184,
+        -3.2816,
+        -27.2184,
+        26.4816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_144",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        25.9184,
+        -3.2816,
+        -27.2184,
+        26.4816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_145",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        25.9184,
+        -11.2816,
+        -27.2184,
+        26.4816,
+        -10.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_146",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -27.7816,
+        25.9184,
+        -11.2816,
+        -27.2184,
+        26.4816,
+        -10.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_147",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        35.918400000000005,
+        25.9184,
+        -11.2816,
+        36.4816,
+        26.4816,
+        -10.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_148",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        35.918400000000005,
+        25.9184,
+        -11.2816,
+        36.4816,
+        26.4816,
+        -10.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_149",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        35.918400000000005,
+        25.9184,
+        -3.2816,
+        36.4816,
+        26.4816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_150",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        35.918400000000005,
+        25.9184,
+        -3.2816,
+        36.4816,
+        26.4816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_151",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -27.918,
+        19.3,
+        -3.418,
+        -27.082,
+        19.392400000000002,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_152",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -27.7596,
+        19.392400000000002,
+        -3.2596,
+        -27.2404,
+        19.466320000000003,
+        -2.7404
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_153",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -27.1653,
+        19.292,
+        -3.014,
+        -27.1373,
+        19.4004,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_154",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -27.33965,
+        19.292,
+        -2.712016941700366,
+        -27.31165,
+        19.4004,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_155",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -27.68835,
+        19.292,
+        -2.712016941700366,
+        -27.66035,
+        19.4004,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_156",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -27.8627,
+        19.292,
+        -3.014,
+        -27.8347,
+        19.4004,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_157",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -27.68835,
+        19.292,
+        -3.3159830582996337,
+        -27.66035,
+        19.4004,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_158",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -27.33965,
+        19.292,
+        -3.3159830582996337,
+        -27.31165,
+        19.4004,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_159",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        35.782000000000004,
+        10.5,
+        -3.418,
+        36.618,
+        10.5924,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_160",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        35.940400000000004,
+        10.5924,
+        -3.2596,
+        36.4596,
+        10.666319999999999,
+        -2.7404
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_161",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        36.5347,
+        10.492,
+        -3.014,
+        36.56270000000001,
+        10.600399999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_162",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        36.36035,
+        10.492,
+        -2.712016941700366,
+        36.38835,
+        10.600399999999999,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_163",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        36.01165,
+        10.492,
+        -2.712016941700366,
+        36.03965000000001,
+        10.600399999999999,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_164",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        35.8373,
+        10.492,
+        -3.014,
+        35.865300000000005,
+        10.600399999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_165",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        36.01165,
+        10.492,
+        -3.3159830582996337,
+        36.03965000000001,
+        10.600399999999999,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_166",
+      "material": "Ethylene_To_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        36.36035,
+        10.492,
+        -3.3159830582996337,
+        36.38835,
+        10.600399999999999,
+        -3.287983058299634
+      ]
+    }
+  ]
+}

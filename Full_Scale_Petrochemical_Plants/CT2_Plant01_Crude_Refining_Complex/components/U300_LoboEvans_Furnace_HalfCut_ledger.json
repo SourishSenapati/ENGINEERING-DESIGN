@@ -1,0 +1,385 @@
+{
+  "unit_id": "U300_LoboEvans_Furnace",
+  "stem": "U300_LoboEvans_Furnace_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_HalfCut.glb",
+  "bodies": 28,
+  "vertices": 3052,
+  "faces": 2788,
+  "nodes": 28,
+  "bbox": [
+    -24.899999618530273,
+    0.0,
+    -6.400000095367432,
+    -13.100000381469727,
+    35.0,
+    0.4000000059604645
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U300_LoboEva_Body_001",
+      "material": "SIEMENS_PLINTH_RAL7022",
+      "subtag": "Furnace_Plinth",
+      "bbox": [
+        -24.9,
+        0.0,
+        -6.4,
+        -13.1,
+        0.8,
+        0.3999999999999999
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_002",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-101_LoboEvans_Floor",
+      "bbox": [
+        -24.65,
+        0.8,
+        -6.2,
+        -13.35,
+        1.15,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_003",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-101_LoboEvans_Roof",
+      "bbox": [
+        -24.65,
+        8.950000000000001,
+        -6.2,
+        -13.35,
+        9.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_004",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-101_LoboEvans_BackWall",
+      "bbox": [
+        -24.65,
+        0.8,
+        -6.2,
+        -13.35,
+        9.3,
+        -5.8500000000000005
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_005",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-101_LoboEvans_LeftWall",
+      "bbox": [
+        -24.65,
+        0.8,
+        -6.2,
+        -24.299999999999997,
+        9.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_006",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-101_LoboEvans_RightWall",
+      "bbox": [
+        -13.7,
+        0.8,
+        -6.2,
+        -13.35,
+        9.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-101_LoboEvans_CutL",
+      "bbox": [
+        -24.65,
+        0.8,
+        -3.1575,
+        -24.299999999999997,
+        9.3,
+        -2.8425
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_008",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-101_LoboEvans_CutR",
+      "bbox": [
+        -13.7,
+        0.8,
+        -3.1575,
+        -13.35,
+        9.3,
+        -2.8425
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_009",
+      "material": "CERAMIC_BUSHING_BROWN",
+      "subtag": "BridgeWall_Left",
+      "bbox": [
+        -21.1,
+        0.8,
+        -5.6,
+        -20.5,
+        5.4,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_010",
+      "material": "CERAMIC_BUSHING_BROWN",
+      "subtag": "BridgeWall_Right",
+      "bbox": [
+        -17.5,
+        0.8,
+        -5.6,
+        -16.9,
+        5.4,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_011",
+      "material": "SS304_SATIN",
+      "subtag": "Radiant_Tube_-4.4",
+      "bbox": [
+        -23.56,
+        7.890000000000001,
+        -5.7,
+        -23.24,
+        8.21,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_012",
+      "material": "SS304_SATIN",
+      "subtag": "Radiant_Tube_-3.5",
+      "bbox": [
+        -22.66,
+        7.890000000000001,
+        -5.7,
+        -22.34,
+        8.21,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_013",
+      "material": "SS304_SATIN",
+      "subtag": "Radiant_Tube_-2.6",
+      "bbox": [
+        -21.76,
+        7.890000000000001,
+        -5.7,
+        -21.44,
+        8.21,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_014",
+      "material": "SS304_SATIN",
+      "subtag": "Radiant_Tube_+2.6",
+      "bbox": [
+        -16.56,
+        7.890000000000001,
+        -5.7,
+        -16.24,
+        8.21,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_015",
+      "material": "SS304_SATIN",
+      "subtag": "Radiant_Tube_+3.5",
+      "bbox": [
+        -15.66,
+        7.890000000000001,
+        -5.7,
+        -15.34,
+        8.21,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_016",
+      "material": "SS304_SATIN",
+      "subtag": "Radiant_Tube_+4.4",
+      "bbox": [
+        -14.76,
+        7.890000000000001,
+        -5.7,
+        -14.44,
+        8.21,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_017",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "Conv_Tube_-0.8_2.5",
+      "bbox": [
+        -19.94,
+        2.36,
+        -5.7,
+        -19.66,
+        2.64,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_018",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "Conv_Tube_+0.0_2.5",
+      "bbox": [
+        -19.14,
+        2.36,
+        -5.7,
+        -18.86,
+        2.64,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_019",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "Conv_Tube_+0.8_2.5",
+      "bbox": [
+        -18.34,
+        2.36,
+        -5.7,
+        -18.06,
+        2.64,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_020",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "Conv_Tube_-0.8_3.7",
+      "bbox": [
+        -19.94,
+        3.56,
+        -5.7,
+        -19.66,
+        3.8400000000000003,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_021",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "Conv_Tube_+0.0_3.7",
+      "bbox": [
+        -19.14,
+        3.56,
+        -5.7,
+        -18.86,
+        3.8400000000000003,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_022",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "Conv_Tube_+0.8_3.7",
+      "bbox": [
+        -18.34,
+        3.56,
+        -5.7,
+        -18.06,
+        3.8400000000000003,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_023",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "Conv_Tube_-0.8_4.9",
+      "bbox": [
+        -19.94,
+        4.760000000000001,
+        -5.7,
+        -19.66,
+        5.04,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_024",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "Conv_Tube_+0.0_4.9",
+      "bbox": [
+        -19.14,
+        4.760000000000001,
+        -5.7,
+        -18.86,
+        5.04,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_025",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "Conv_Tube_+0.8_4.9",
+      "bbox": [
+        -18.34,
+        4.760000000000001,
+        -5.7,
+        -18.06,
+        5.04,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_026",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "Floor_Burner_-22.5",
+      "bbox": [
+        -22.98,
+        0.9,
+        -4.279999999999999,
+        -22.02,
+        1.85,
+        -3.32
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_027",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "Floor_Burner_-15.5",
+      "bbox": [
+        -15.98,
+        0.9,
+        -4.279999999999999,
+        -15.02,
+        1.85,
+        -3.32
+      ]
+    },
+    {
+      "body_name": "U300_LoboEva_Body_028",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "F101_FlueStack",
+      "bbox": [
+        -20.05,
+        9.3,
+        -5.1499999999999995,
+        -17.95,
+        35.0,
+        -3.05
+      ]
+    }
+  ]
+}

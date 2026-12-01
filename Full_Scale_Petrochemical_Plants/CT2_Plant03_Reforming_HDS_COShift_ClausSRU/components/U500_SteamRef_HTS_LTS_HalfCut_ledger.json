@@ -1,0 +1,1581 @@
+{
+  "unit_id": "U500_SteamRef_HTS_LTS",
+  "stem": "U500_SteamRef_HTS_LTS_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_HalfCut.glb",
+  "bodies": 120,
+  "vertices": 18612,
+  "faces": 16068,
+  "nodes": 97,
+  "bbox": [
+    11.300000190734863,
+    0.0,
+    -5.800000190734863,
+    28.40399932861328,
+    14.529999732971191,
+    6.880000114440918
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U500_SteamRe_Body_001",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-305_SteamRef_Floor",
+      "bbox": [
+        11.3,
+        0.5,
+        -5.8,
+        17.7,
+        0.85,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_002",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-305_SteamRef_Roof",
+      "bbox": [
+        11.3,
+        14.15,
+        -5.8,
+        17.7,
+        14.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_003",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-305_SteamRef_BackWall",
+      "bbox": [
+        11.3,
+        0.5,
+        -5.8,
+        17.7,
+        14.5,
+        -5.45
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_004",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-305_SteamRef_LeftWall",
+      "bbox": [
+        11.3,
+        0.5,
+        -5.8,
+        11.65,
+        14.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_005",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-305_SteamRef_RightWall",
+      "bbox": [
+        17.349999999999998,
+        0.5,
+        -5.8,
+        17.7,
+        14.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_006",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-305_SteamRef_CutL",
+      "bbox": [
+        11.3,
+        0.5,
+        -3.1575,
+        11.65,
+        14.5,
+        -2.8425
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-305_SteamRef_CutR",
+      "bbox": [
+        17.349999999999998,
+        0.5,
+        -3.1575,
+        17.7,
+        14.5,
+        -2.8425
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_008",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-306_HTS_Skirt",
+      "bbox": [
+        19.432,
+        0.0,
+        -4.568,
+        22.568,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_009",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-306_HTS_Skirt_CutEdgeR",
+      "bbox": [
+        22.408,
+        0.0,
+        -3.072,
+        22.568,
+        2.0,
+        -2.928
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_010",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-306_HTS_Skirt_CutEdgeL",
+      "bbox": [
+        19.432,
+        0.0,
+        -3.072,
+        19.592,
+        2.0,
+        -2.928
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_011",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_BaseRing",
+      "bbox": [
+        19.208,
+        0.05,
+        -4.792,
+        22.792,
+        0.178,
+        -1.2079999999999997
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_012",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_BaseRing_Neck",
+      "bbox": [
+        19.3008,
+        0.178,
+        -4.6992,
+        22.6992,
+        0.2804,
+        -1.3008
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_013",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_Shell",
+      "bbox": [
+        19.4,
+        2.0,
+        -4.6,
+        22.6,
+        12.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_014",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-306_HTS_Shell_CutEdgeR",
+      "bbox": [
+        22.512,
+        2.0,
+        -3.0396,
+        22.6,
+        12.5,
+        -2.9604
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_015",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-306_HTS_Shell_CutEdgeL",
+      "bbox": [
+        19.4,
+        2.0,
+        -3.0396,
+        19.488,
+        12.5,
+        -2.9604
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_016",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_TopHead_T1",
+      "bbox": [
+        19.4,
+        12.5,
+        -4.6,
+        22.6,
+        12.633333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_017",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_TopHead_T2",
+      "bbox": [
+        19.45451867793749,
+        12.633333333333333,
+        -4.54548132206251,
+        22.54548132206251,
+        12.766666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_018",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_TopHead_T3",
+      "bbox": [
+        19.6143593539449,
+        12.766666666666667,
+        -4.385640646055102,
+        22.3856406460551,
+        12.9,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_019",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_TopHead_T4",
+      "bbox": [
+        19.868629150101523,
+        12.9,
+        -4.1313708498984765,
+        22.131370849898477,
+        13.033333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_020",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_TopHead_T5",
+      "bbox": [
+        20.2,
+        13.033333333333333,
+        -3.8000000000000003,
+        21.8,
+        13.166666666666666,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_021",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_TopHead_T6",
+      "bbox": [
+        20.585889527835967,
+        13.166666666666666,
+        -3.414110472164033,
+        21.414110472164033,
+        13.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_022",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_BotHead_T1",
+      "bbox": [
+        19.4,
+        1.8666666666666667,
+        -4.6,
+        22.6,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_023",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_BotHead_T2",
+      "bbox": [
+        19.45451867793749,
+        1.7333333333333334,
+        -4.54548132206251,
+        22.54548132206251,
+        1.8666666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_024",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_BotHead_T3",
+      "bbox": [
+        19.6143593539449,
+        1.6,
+        -4.385640646055102,
+        22.3856406460551,
+        1.7333333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_025",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_BotHead_T4",
+      "bbox": [
+        19.868629150101523,
+        1.4666666666666668,
+        -4.1313708498984765,
+        22.131370849898477,
+        1.6,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_026",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_BotHead_T5",
+      "bbox": [
+        20.2,
+        1.3333333333333333,
+        -3.8000000000000003,
+        21.8,
+        1.4666666666666668,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_027",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-306_HTS_BotHead_T6",
+      "bbox": [
+        20.585889527835967,
+        1.2,
+        -3.414110472164033,
+        21.414110472164033,
+        1.3333333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_OvhdNozzle",
+      "bbox": [
+        20.616,
+        13.15,
+        -3.384,
+        21.384,
+        14.100000000000001,
+        -2.616
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_029",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_PSV_Inlet",
+      "bbox": [
+        20.1792,
+        13.06,
+        -3.3408,
+        20.3808,
+        13.4184,
+        -3.1392
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_PSV_InletFlange",
+      "bbox": [
+        20.078400000000002,
+        13.06,
+        -3.4416,
+        20.4816,
+        13.149600000000001,
+        -3.0384
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_031",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_PSV_InletFlange_Neck",
+      "bbox": [
+        20.161056000000002,
+        13.149600000000001,
+        -3.358944,
+        20.398944,
+        13.221280000000002,
+        -3.1210560000000003
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        20.43232,
+        13.052000000000001,
+        -3.254,
+        20.46032,
+        13.1576,
+        -3.2260000000000004
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        20.266000000000002,
+        13.052000000000001,
+        -3.08768,
+        20.294,
+        13.1576,
+        -3.0596800000000006
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        20.099680000000003,
+        13.052000000000001,
+        -3.254,
+        20.12768,
+        13.1576,
+        -3.2260000000000004
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        20.266000000000002,
+        13.052000000000001,
+        -3.42032,
+        20.294,
+        13.1576,
+        -3.3923200000000002
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_036",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-306_HTS_PSV_Body",
+      "bbox": [
+        20.098560000000003,
+        13.4184,
+        -3.42144,
+        20.46144,
+        13.8216,
+        -3.0585600000000004
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_037",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-306_HTS_PSV_Bonnet",
+      "bbox": [
+        20.13888,
+        13.8216,
+        -3.38112,
+        20.421120000000002,
+        14.314400000000001,
+        -3.0988800000000003
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_038",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-306_HTS_PSV_Outlet",
+      "bbox": [
+        20.28,
+        13.438559999999999,
+        -3.3632000000000004,
+        20.7728,
+        13.68496,
+        -3.1168
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_039",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "FeO_Cr2O3_Bed",
+      "bbox": [
+        19.62,
+        4.0,
+        -4.38,
+        22.38,
+        10.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_040",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-307_LTS_Skirt",
+      "bbox": [
+        24.834,
+        0.0,
+        -4.666,
+        28.166,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_041",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-307_LTS_Skirt_CutEdgeR",
+      "bbox": [
+        27.996,
+        0.0,
+        -3.0765,
+        28.166,
+        2.0,
+        -2.9235
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_042",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-307_LTS_Skirt_CutEdgeL",
+      "bbox": [
+        24.834,
+        0.0,
+        -3.0765,
+        25.004,
+        2.0,
+        -2.9235
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_043",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_BaseRing",
+      "bbox": [
+        24.596,
+        0.05,
+        -4.904,
+        28.404,
+        0.186,
+        -1.0959999999999999
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_044",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_BaseRing_Neck",
+      "bbox": [
+        24.6946,
+        0.186,
+        -4.8054,
+        28.3054,
+        0.2948,
+        -1.1946
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_045",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_Shell",
+      "bbox": [
+        24.8,
+        2.0,
+        -4.7,
+        28.2,
+        12.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_046",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-307_LTS_Shell_CutEdgeR",
+      "bbox": [
+        28.1065,
+        2.0,
+        -3.042075,
+        28.2,
+        12.5,
+        -2.957925
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_047",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-307_LTS_Shell_CutEdgeL",
+      "bbox": [
+        24.8,
+        2.0,
+        -3.042075,
+        24.8935,
+        12.5,
+        -2.957925
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_048",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_TopHead_T1",
+      "bbox": [
+        24.8,
+        12.5,
+        -4.7,
+        28.2,
+        12.641666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_049",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_TopHead_T2",
+      "bbox": [
+        24.857926095308585,
+        12.641666666666667,
+        -4.642073904691416,
+        28.142073904691415,
+        12.783333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_050",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_TopHead_T3",
+      "bbox": [
+        25.027756813566455,
+        12.783333333333333,
+        -4.472243186433546,
+        27.972243186433545,
+        12.925,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_051",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_TopHead_T4",
+      "bbox": [
+        25.297918471982868,
+        12.925,
+        -4.202081528017131,
+        27.702081528017132,
+        13.066666666666666,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_052",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_TopHead_T5",
+      "bbox": [
+        25.65,
+        13.066666666666666,
+        -3.85,
+        27.35,
+        13.208333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_053",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_TopHead_T6",
+      "bbox": [
+        26.060007623325713,
+        13.208333333333334,
+        -3.4399923766742853,
+        26.939992376674287,
+        13.35,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_054",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_BotHead_T1",
+      "bbox": [
+        24.8,
+        1.8583333333333334,
+        -4.7,
+        28.2,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_055",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_BotHead_T2",
+      "bbox": [
+        24.857926095308585,
+        1.7166666666666668,
+        -4.642073904691416,
+        28.142073904691415,
+        1.8583333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_056",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_BotHead_T3",
+      "bbox": [
+        25.027756813566455,
+        1.575,
+        -4.472243186433546,
+        27.972243186433545,
+        1.7166666666666668,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_057",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_BotHead_T4",
+      "bbox": [
+        25.297918471982868,
+        1.4333333333333333,
+        -4.202081528017131,
+        27.702081528017132,
+        1.575,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_058",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_BotHead_T5",
+      "bbox": [
+        25.65,
+        1.2916666666666665,
+        -3.85,
+        27.35,
+        1.4333333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_059",
+      "material": "COPPER_COIL",
+      "subtag": "R-307_LTS_BotHead_T6",
+      "bbox": [
+        26.060007623325713,
+        1.15,
+        -3.4399923766742853,
+        26.939992376674287,
+        1.2916666666666665,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_060",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_OvhdNozzle",
+      "bbox": [
+        26.092,
+        13.2,
+        -3.408,
+        26.908,
+        14.15,
+        -2.592
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_061",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_PSV_Inlet",
+      "bbox": [
+        25.6279,
+        13.095,
+        -3.3621,
+        25.8421,
+        13.475800000000001,
+        -3.1479
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_062",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_PSV_InletFlange",
+      "bbox": [
+        25.520799999999998,
+        13.095,
+        -3.4692,
+        25.9492,
+        13.1902,
+        -3.0408
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_063",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_PSV_InletFlange_Neck",
+      "bbox": [
+        25.608622,
+        13.1902,
+        -3.3813779999999998,
+        25.861378,
+        13.26636,
+        -3.128622
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_064",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        25.897715,
+        13.087000000000002,
+        -3.2689999999999997,
+        25.925715,
+        13.1982,
+        -3.241
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_065",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        25.721,
+        13.087000000000002,
+        -3.0922849999999995,
+        25.749,
+        13.1982,
+        -3.064285
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_066",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        25.544285,
+        13.087000000000002,
+        -3.2689999999999997,
+        25.572284999999997,
+        13.1982,
+        -3.241
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_067",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        25.721,
+        13.087000000000002,
+        -3.445715,
+        25.749,
+        13.1982,
+        -3.4177150000000003
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_068",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-307_LTS_PSV_Body",
+      "bbox": [
+        25.54222,
+        13.475800000000001,
+        -3.44778,
+        25.92778,
+        13.904200000000001,
+        -3.06222
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_069",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-307_LTS_PSV_Bonnet",
+      "bbox": [
+        25.58506,
+        13.904200000000001,
+        -3.40494,
+        25.88494,
+        14.427800000000001,
+        -3.10506
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_070",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-307_LTS_PSV_Outlet",
+      "bbox": [
+        25.735,
+        13.49722,
+        -3.3859,
+        26.258599999999998,
+        13.759020000000001,
+        -3.1241
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_071",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "CuO_ZnO_Bed",
+      "bbox": [
+        25.02,
+        4.0,
+        -4.48,
+        27.98,
+        10.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_072",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        17.7,
+        9.28,
+        -3.22,
+        19.4,
+        9.72,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_073",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        17.6538,
+        9.082,
+        -3.418,
+        17.746199999999998,
+        9.918,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_074",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        17.6478,
+        9.488,
+        -2.6633,
+        17.7522,
+        9.512,
+        -2.6393
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_075",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        17.6478,
+        9.789983058299633,
+        -2.83765,
+        17.7522,
+        9.813983058299634,
+        -2.81365
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_076",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        17.6478,
+        9.789983058299633,
+        -3.18635,
+        17.7522,
+        9.813983058299634,
+        -3.16235
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_077",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        17.6478,
+        9.488,
+        -3.3607,
+        17.7522,
+        9.512,
+        -3.3367
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_078",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        17.6478,
+        9.186016941700366,
+        -3.18635,
+        17.7522,
+        9.210016941700367,
+        -3.16235
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_079",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        17.6478,
+        9.186016941700366,
+        -2.83765,
+        17.7522,
+        9.210016941700367,
+        -2.81365
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_080",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        19.3538,
+        9.082,
+        -3.418,
+        19.446199999999997,
+        9.918,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_081",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        19.3478,
+        9.488,
+        -2.6633,
+        19.452199999999998,
+        9.512,
+        -2.6393
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_082",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        19.3478,
+        9.789983058299633,
+        -2.83765,
+        19.452199999999998,
+        9.813983058299634,
+        -2.81365
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_083",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        19.3478,
+        9.789983058299633,
+        -3.18635,
+        19.452199999999998,
+        9.813983058299634,
+        -3.16235
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_084",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        19.3478,
+        9.488,
+        -3.3607,
+        19.452199999999998,
+        9.512,
+        -3.3367
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_085",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        19.3478,
+        9.186016941700366,
+        -3.18635,
+        19.452199999999998,
+        9.210016941700367,
+        -3.16235
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_086",
+      "material": "Syngas_To_HTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        19.3478,
+        9.186016941700366,
+        -2.83765,
+        19.452199999999998,
+        9.210016941700367,
+        -2.81365
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_087",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        22.6,
+        8.28,
+        -3.22,
+        24.8,
+        8.72,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_088",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        22.553800000000003,
+        8.082,
+        -3.418,
+        22.6462,
+        8.918,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_089",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        22.547800000000002,
+        8.488,
+        -2.6633,
+        22.6522,
+        8.512,
+        -2.6393
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_090",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        22.547800000000002,
+        8.789983058299633,
+        -2.83765,
+        22.6522,
+        8.813983058299634,
+        -2.81365
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_091",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        22.547800000000002,
+        8.789983058299633,
+        -3.18635,
+        22.6522,
+        8.813983058299634,
+        -3.16235
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_092",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        22.547800000000002,
+        8.488,
+        -3.3607,
+        22.6522,
+        8.512,
+        -3.3367
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_093",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        22.547800000000002,
+        8.186016941700366,
+        -3.18635,
+        22.6522,
+        8.210016941700367,
+        -3.16235
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_094",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        22.547800000000002,
+        8.186016941700366,
+        -2.83765,
+        22.6522,
+        8.210016941700367,
+        -2.81365
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_095",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        24.753800000000002,
+        8.082,
+        -3.418,
+        24.8462,
+        8.918,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_096",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        24.7478,
+        8.488,
+        -2.6633,
+        24.8522,
+        8.512,
+        -2.6393
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_097",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        24.7478,
+        8.789983058299633,
+        -2.83765,
+        24.8522,
+        8.813983058299634,
+        -2.81365
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_098",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        24.7478,
+        8.789983058299633,
+        -3.18635,
+        24.8522,
+        8.813983058299634,
+        -3.16235
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_099",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        24.7478,
+        8.488,
+        -3.3607,
+        24.8522,
+        8.512,
+        -3.3367
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_100",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        24.7478,
+        8.186016941700366,
+        -3.18635,
+        24.8522,
+        8.210016941700367,
+        -3.16235
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_101",
+      "material": "HTS_To_LTS",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        24.7478,
+        8.186016941700366,
+        -2.83765,
+        24.8522,
+        8.210016941700367,
+        -2.81365
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_102",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        26.3,
+        13.950000000000001,
+        -3.0,
+        26.7,
+        14.35,
+        6.5
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_103",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        26.3,
+        14.15,
+        6.3,
+        26.7,
+        14.5,
+        6.7
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_104",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        26.244,
+        13.894,
+        6.244,
+        26.756,
+        14.406,
+        6.756
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_105",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        26.244,
+        13.894,
+        6.244,
+        26.756,
+        14.406,
+        6.756
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_106",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        26.12,
+        13.77,
+        -3.042,
+        26.88,
+        14.530000000000001,
+        -2.958
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_107",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        26.805,
+        14.138,
+        -3.0479999999999996,
+        26.829,
+        14.162,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_108",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        26.6465,
+        14.412530052999667,
+        -3.0479999999999996,
+        26.6705,
+        14.436530052999668,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_109",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        26.3295,
+        14.412530052999667,
+        -3.0479999999999996,
+        26.3535,
+        14.436530052999668,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_110",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        26.171,
+        14.138,
+        -3.0479999999999996,
+        26.195,
+        14.162,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_111",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        26.3295,
+        13.863469947000333,
+        -3.0479999999999996,
+        26.3535,
+        13.887469947000334,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_112",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        26.6465,
+        13.863469947000333,
+        -3.0479999999999996,
+        26.6705,
+        13.887469947000334,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_113",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        26.12,
+        14.416,
+        6.12,
+        26.88,
+        14.5,
+        6.88
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_114",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        26.264,
+        14.3488,
+        6.264,
+        26.736,
+        14.416,
+        6.736
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_115",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        26.803,
+        14.408000000000001,
+        6.486,
+        26.831,
+        14.508,
+        6.514
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_116",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        26.6445,
+        14.408000000000001,
+        6.760530052999667,
+        26.6725,
+        14.508,
+        6.7885300529996675
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_117",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        26.3275,
+        14.408000000000001,
+        6.760530052999667,
+        26.3555,
+        14.508,
+        6.7885300529996675
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_118",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        26.169,
+        14.408000000000001,
+        6.486,
+        26.197,
+        14.508,
+        6.514
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_119",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        26.3275,
+        14.408000000000001,
+        6.2114699470003325,
+        26.3555,
+        14.508,
+        6.239469947000333
+      ]
+    },
+    {
+      "body_name": "U500_SteamRe_Body_120",
+      "material": "BL_OUT_PureH2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        26.6445,
+        14.408000000000001,
+        6.2114699470003325,
+        26.6725,
+        14.508,
+        6.239469947000333
+      ]
+    }
+  ]
+}

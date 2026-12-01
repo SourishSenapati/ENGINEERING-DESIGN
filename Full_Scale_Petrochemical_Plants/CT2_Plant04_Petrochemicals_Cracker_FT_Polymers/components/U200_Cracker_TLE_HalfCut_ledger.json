@@ -1,0 +1,814 @@
+{
+  "unit_id": "U200_Cracker_TLE",
+  "stem": "U200_Cracker_TLE_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U200_Cracker_TLE_HalfCut.glb",
+  "bodies": 61,
+  "vertices": 9016,
+  "faces": 7744,
+  "nodes": 54,
+  "bbox": [
+    -44.0,
+    0.0,
+    -6.25,
+    -26.26799964904785,
+    32.0,
+    -1.7680000066757202
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U200_Cracker_Body_001",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-401_SteamCracker_Floor",
+      "bbox": [
+        -44.0,
+        0.5,
+        -6.25,
+        -32.0,
+        0.85,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_002",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-401_SteamCracker_Roof",
+      "bbox": [
+        -44.0,
+        16.15,
+        -6.25,
+        -32.0,
+        16.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_003",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-401_SteamCracker_BackWall",
+      "bbox": [
+        -44.0,
+        0.5,
+        -6.25,
+        -32.0,
+        16.5,
+        -5.9
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_004",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-401_SteamCracker_LeftWall",
+      "bbox": [
+        -44.0,
+        0.5,
+        -6.25,
+        -43.65,
+        16.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_005",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-401_SteamCracker_RightWall",
+      "bbox": [
+        -32.35,
+        0.5,
+        -6.25,
+        -32.0,
+        16.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_006",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-401_SteamCracker_CutL",
+      "bbox": [
+        -44.0,
+        0.5,
+        -3.1575,
+        -43.65,
+        16.5,
+        -2.8425
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-401_SteamCracker_CutR",
+      "bbox": [
+        -32.35,
+        0.5,
+        -3.1575,
+        -32.0,
+        16.5,
+        -2.8425
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_008",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Cracker_Coil_1",
+      "bbox": [
+        -42.24,
+        1.8,
+        -3.4400000000000004,
+        -41.76,
+        15.0,
+        -2.96
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_009",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Cracker_Coil_2",
+      "bbox": [
+        -39.64,
+        1.8,
+        -3.4400000000000004,
+        -39.16,
+        15.0,
+        -2.96
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_010",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Cracker_Coil_3",
+      "bbox": [
+        -37.04,
+        1.8,
+        -3.4400000000000004,
+        -36.559999999999995,
+        15.0,
+        -2.96
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_011",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Cracker_Coil_4",
+      "bbox": [
+        -34.440000000000005,
+        1.8,
+        -3.4400000000000004,
+        -33.96,
+        15.0,
+        -2.96
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_012",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "F401_Stack",
+      "bbox": [
+        -38.95,
+        16.5,
+        -4.95,
+        -37.05,
+        32.0,
+        -3.05
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_013",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "E-401_TLE_Quench_Skirt",
+      "bbox": [
+        -28.578,
+        0.0,
+        -4.078,
+        -26.422,
+        4.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_014",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-401_TLE_Quench_Skirt_CutEdgeR",
+      "bbox": [
+        -26.532,
+        0.0,
+        -3.0495,
+        -26.422,
+        4.0,
+        -2.9505
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_015",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-401_TLE_Quench_Skirt_CutEdgeL",
+      "bbox": [
+        -28.578,
+        0.0,
+        -3.0495,
+        -28.468,
+        4.0,
+        -2.9505
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_016",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_BaseRing",
+      "bbox": [
+        -28.732,
+        0.05,
+        -4.232,
+        -26.268,
+        0.16999999999999998,
+        -1.7679999999999998
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_017",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_BaseRing_Neck",
+      "bbox": [
+        -28.6682,
+        0.16999999999999998,
+        -4.168200000000001,
+        -26.3318,
+        0.266,
+        -1.8317999999999999
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_018",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_Shell",
+      "bbox": [
+        -28.6,
+        4.0,
+        -4.1,
+        -26.4,
+        17.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_019",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-401_TLE_Quench_Shell_CutEdgeR",
+      "bbox": [
+        -26.48,
+        4.0,
+        -3.036,
+        -26.4,
+        17.5,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_020",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-401_TLE_Quench_Shell_CutEdgeL",
+      "bbox": [
+        -28.6,
+        4.0,
+        -3.036,
+        -28.52,
+        17.5,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_021",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_TopHead_T1",
+      "bbox": [
+        -28.6,
+        17.5,
+        -4.1,
+        -26.4,
+        17.591666666666665,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_022",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_TopHead_T2",
+      "bbox": [
+        -28.562518408917974,
+        17.591666666666665,
+        -4.062518408917976,
+        -26.437481591082026,
+        17.683333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_023",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_TopHead_T3",
+      "bbox": [
+        -28.452627944162884,
+        17.683333333333334,
+        -3.9526279441628827,
+        -26.547372055837116,
+        17.775,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_024",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_TopHead_T4",
+      "bbox": [
+        -28.2778174593052,
+        17.775,
+        -3.7778174593052025,
+        -26.7221825406948,
+        17.866666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_025",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_TopHead_T5",
+      "bbox": [
+        -28.05,
+        17.866666666666667,
+        -3.5500000000000003,
+        -26.95,
+        17.958333333333332,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_026",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_TopHead_T6",
+      "bbox": [
+        -27.784700949612773,
+        17.958333333333332,
+        -3.284700949612773,
+        -27.215299050387227,
+        18.05,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_027",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_BotHead_T1",
+      "bbox": [
+        -28.6,
+        3.908333333333333,
+        -4.1,
+        -26.4,
+        4.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_028",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_BotHead_T2",
+      "bbox": [
+        -28.562518408917974,
+        3.8166666666666664,
+        -4.062518408917976,
+        -26.437481591082026,
+        3.908333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_029",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_BotHead_T3",
+      "bbox": [
+        -28.452627944162884,
+        3.725,
+        -3.9526279441628827,
+        -26.547372055837116,
+        3.8166666666666664,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_030",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_BotHead_T4",
+      "bbox": [
+        -28.2778174593052,
+        3.6333333333333333,
+        -3.7778174593052025,
+        -26.7221825406948,
+        3.725,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_031",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_BotHead_T5",
+      "bbox": [
+        -28.05,
+        3.5416666666666665,
+        -3.5500000000000003,
+        -26.95,
+        3.6333333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_032",
+      "material": "SS316L_POLISHED",
+      "subtag": "E-401_TLE_Quench_BotHead_T6",
+      "bbox": [
+        -27.784700949612773,
+        3.45,
+        -3.284700949612773,
+        -27.215299050387227,
+        3.5416666666666665,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_OvhdNozzle",
+      "bbox": [
+        -27.764,
+        17.900000000000002,
+        -3.2640000000000002,
+        -27.236,
+        18.85,
+        -2.7359999999999998
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_PSV_Inlet",
+      "bbox": [
+        -28.067,
+        17.885,
+        -3.237,
+        -27.923000000000002,
+        18.141000000000002,
+        -3.093
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_PSV_InletFlange",
+      "bbox": [
+        -28.139,
+        17.885,
+        -3.309,
+        -27.851000000000003,
+        17.949,
+        -3.021
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_PSV_InletFlange_Neck",
+      "bbox": [
+        -28.07996,
+        17.949,
+        -3.24996,
+        -27.910040000000002,
+        18.000200000000003,
+        -3.08004
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_037",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -27.88772,
+        17.877000000000002,
+        -3.17652,
+        -27.86468,
+        17.957,
+        -3.15348
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_038",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -28.006520000000002,
+        17.877000000000002,
+        -3.05772,
+        -27.98348,
+        17.957,
+        -3.0346800000000003
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_039",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -28.125320000000002,
+        17.877000000000002,
+        -3.17652,
+        -28.10228,
+        17.957,
+        -3.15348
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_040",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -28.006520000000002,
+        17.877000000000002,
+        -3.29532,
+        -27.98348,
+        17.957,
+        -3.27228
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_041",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "E-401_TLE_Quench_PSV_Body",
+      "bbox": [
+        -28.1246,
+        18.141000000000002,
+        -3.2946,
+        -27.8654,
+        18.429000000000002,
+        -3.0354
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_042",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "E-401_TLE_Quench_PSV_Bonnet",
+      "bbox": [
+        -28.0958,
+        18.429000000000002,
+        -3.2658,
+        -27.8942,
+        18.781000000000002,
+        -3.0642
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_043",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-401_TLE_Quench_PSV_Outlet",
+      "bbox": [
+        -27.995,
+        18.1554,
+        -3.253,
+        -27.643,
+        18.331400000000002,
+        -3.077
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_044",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "TLE_Tube_-0.42",
+      "bbox": [
+        -28.060000000000002,
+        4.5,
+        -3.14,
+        -27.78,
+        16.8,
+        -2.86
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_045",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "TLE_Tube_+0.00",
+      "bbox": [
+        -27.64,
+        4.5,
+        -3.14,
+        -27.36,
+        16.8,
+        -2.86
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_046",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "TLE_Tube_+0.42",
+      "bbox": [
+        -27.22,
+        4.5,
+        -3.14,
+        -26.939999999999998,
+        16.8,
+        -2.86
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_047",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -32.0,
+        11.7,
+        -3.3,
+        -28.6,
+        12.3,
+        -2.7
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_048",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -32.063,
+        11.43,
+        -3.57,
+        -31.937,
+        12.57,
+        -2.43
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_049",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -32.069,
+        11.988,
+        -2.5365,
+        -31.931,
+        12.012,
+        -2.5125
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_050",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -32.069,
+        12.3997950794995,
+        -2.77425,
+        -31.931,
+        12.4237950794995,
+        -2.75025
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_051",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -32.069,
+        12.3997950794995,
+        -3.2497499999999997,
+        -31.931,
+        12.4237950794995,
+        -3.2257499999999997
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_052",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -32.069,
+        11.988,
+        -3.4875,
+        -31.931,
+        12.012,
+        -3.4635
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_053",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -32.069,
+        11.5762049205005,
+        -3.24975,
+        -31.931,
+        11.6002049205005,
+        -3.22575
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_054",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -32.069,
+        11.5762049205005,
+        -2.77425,
+        -31.931,
+        11.6002049205005,
+        -2.75025
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_055",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -28.663,
+        11.43,
+        -3.57,
+        -28.537000000000003,
+        12.57,
+        -2.43
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_056",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -28.669,
+        11.988,
+        -2.5365,
+        -28.531000000000002,
+        12.012,
+        -2.5125
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_057",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -28.669,
+        12.3997950794995,
+        -2.77425,
+        -28.531000000000002,
+        12.4237950794995,
+        -2.75025
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_058",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -28.669,
+        12.3997950794995,
+        -3.2497499999999997,
+        -28.531000000000002,
+        12.4237950794995,
+        -3.2257499999999997
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_059",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -28.669,
+        11.988,
+        -3.4875,
+        -28.531000000000002,
+        12.012,
+        -3.4635
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_060",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -28.669,
+        11.5762049205005,
+        -3.24975,
+        -28.531000000000002,
+        11.6002049205005,
+        -3.22575
+      ]
+    },
+    {
+      "body_name": "U200_Cracker_Body_061",
+      "material": "Cracker_To_TLE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -28.669,
+        11.5762049205005,
+        -2.77425,
+        -28.531000000000002,
+        11.6002049205005,
+        -2.75025
+      ]
+    }
+  ]
+}

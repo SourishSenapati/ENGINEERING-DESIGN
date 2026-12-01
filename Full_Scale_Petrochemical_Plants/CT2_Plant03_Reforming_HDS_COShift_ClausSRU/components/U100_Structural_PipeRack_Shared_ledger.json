@@ -1,0 +1,996 @@
+{
+  "unit_id": "U100_Structural_PipeRack",
+  "stem": "U100_Structural_PipeRack_Shared",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U100_Structural_PipeRack_Shared.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U100_Structural_PipeRack_Shared.glb",
+  "bodies": 75,
+  "vertices": 7368,
+  "faces": 6244,
+  "nodes": 47,
+  "bbox": [
+    -53.0,
+    -0.5,
+    -22.5,
+    53.0,
+    24.0,
+    18.5
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U100_Structu_Body_001",
+      "material": "SIEMENS_PLINTH_RAL7022",
+      "subtag": "Concrete_Plant_Pad",
+      "bbox": [
+        -53.0,
+        -0.5,
+        -22.5,
+        53.0,
+        0.0,
+        18.5
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_002",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Baseplate",
+      "bbox": [
+        -45.7,
+        0.0,
+        -19.7,
+        -44.3,
+        0.15,
+        -18.3
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_003",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "ISMB_Column",
+      "bbox": [
+        -45.225,
+        0.15,
+        -19.45,
+        -44.775,
+        14.0,
+        -18.55
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_004",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "PipeRack_Post",
+      "bbox": [
+        -45.175,
+        14.0,
+        -19.325,
+        -44.825,
+        24.0,
+        -18.675
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_005",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "PipeRack_Cantilever",
+      "bbox": [
+        -45.14,
+        23.5,
+        -21.4,
+        -44.86,
+        24.0,
+        -13.4
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_006",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Baseplate",
+      "bbox": [
+        -45.7,
+        0.0,
+        -11.7,
+        -44.3,
+        0.15,
+        -10.3
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_007",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "ISMB_Column",
+      "bbox": [
+        -45.225,
+        0.15,
+        -11.45,
+        -44.775,
+        14.0,
+        -10.55
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_008",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Baseplate",
+      "bbox": [
+        -15.7,
+        0.0,
+        -19.7,
+        -14.3,
+        0.15,
+        -18.3
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_009",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "ISMB_Column",
+      "bbox": [
+        -15.225,
+        0.15,
+        -19.45,
+        -14.775,
+        14.0,
+        -18.55
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_010",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "PipeRack_Post",
+      "bbox": [
+        -15.175,
+        14.0,
+        -19.325,
+        -14.825,
+        24.0,
+        -18.675
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_011",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "PipeRack_Cantilever",
+      "bbox": [
+        -15.14,
+        23.5,
+        -21.4,
+        -14.86,
+        24.0,
+        -13.4
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_012",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Baseplate",
+      "bbox": [
+        -15.7,
+        0.0,
+        -11.7,
+        -14.3,
+        0.15,
+        -10.3
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_013",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "ISMB_Column",
+      "bbox": [
+        -15.225,
+        0.15,
+        -11.45,
+        -14.775,
+        14.0,
+        -10.55
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_014",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Baseplate",
+      "bbox": [
+        14.3,
+        0.0,
+        -19.7,
+        15.7,
+        0.15,
+        -18.3
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_015",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "ISMB_Column",
+      "bbox": [
+        14.775,
+        0.15,
+        -19.45,
+        15.225,
+        14.0,
+        -18.55
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_016",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "PipeRack_Post",
+      "bbox": [
+        14.825,
+        14.0,
+        -19.325,
+        15.175,
+        24.0,
+        -18.675
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_017",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "PipeRack_Cantilever",
+      "bbox": [
+        14.86,
+        23.5,
+        -21.4,
+        15.14,
+        24.0,
+        -13.4
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_018",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Baseplate",
+      "bbox": [
+        14.3,
+        0.0,
+        -11.7,
+        15.7,
+        0.15,
+        -10.3
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_019",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "ISMB_Column",
+      "bbox": [
+        14.775,
+        0.15,
+        -11.45,
+        15.225,
+        14.0,
+        -10.55
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_020",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Baseplate",
+      "bbox": [
+        44.3,
+        0.0,
+        -19.7,
+        45.7,
+        0.15,
+        -18.3
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_021",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "ISMB_Column",
+      "bbox": [
+        44.775,
+        0.15,
+        -19.45,
+        45.225,
+        14.0,
+        -18.55
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_022",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "PipeRack_Post",
+      "bbox": [
+        44.825,
+        14.0,
+        -19.325,
+        45.175,
+        24.0,
+        -18.675
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_023",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "PipeRack_Cantilever",
+      "bbox": [
+        44.86,
+        23.5,
+        -21.4,
+        45.14,
+        24.0,
+        -13.4
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_024",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Baseplate",
+      "bbox": [
+        44.3,
+        0.0,
+        -11.7,
+        45.7,
+        0.15,
+        -10.3
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_025",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "ISMB_Column",
+      "bbox": [
+        44.775,
+        0.15,
+        -11.45,
+        45.225,
+        14.0,
+        -10.55
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_026",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Long_Girder",
+      "bbox": [
+        -46.0,
+        13.1,
+        -19.225,
+        46.0,
+        14.0,
+        -18.775
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_027",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Long_Girder",
+      "bbox": [
+        -46.0,
+        13.1,
+        -11.225,
+        46.0,
+        14.0,
+        -10.775
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_028",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Rack_Stringer",
+      "bbox": [
+        -46.0,
+        23.0,
+        -19.15,
+        46.0,
+        23.55,
+        -18.85
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_029",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Cross_Girder",
+      "bbox": [
+        -45.2,
+        13.2,
+        -19.0,
+        -44.8,
+        14.0,
+        -11.0
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_030",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Cross_Girder",
+      "bbox": [
+        -15.2,
+        13.2,
+        -19.0,
+        -14.8,
+        14.0,
+        -11.0
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_031",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Cross_Girder",
+      "bbox": [
+        14.8,
+        13.2,
+        -19.0,
+        15.2,
+        14.0,
+        -11.0
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_032",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Cross_Girder",
+      "bbox": [
+        44.8,
+        13.2,
+        -19.0,
+        45.2,
+        14.0,
+        -11.0
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_033",
+      "material": "DECK_GALVANIZED",
+      "subtag": "Mezzanine_Walkway",
+      "bbox": [
+        -46.0,
+        13.92,
+        -20.2,
+        46.0,
+        14.08,
+        -16.4
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_034",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Handrail_Top",
+      "bbox": [
+        -46.0,
+        15.175,
+        -20.175,
+        46.0,
+        15.325,
+        -20.025000000000002
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_035",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Handrail_Mid",
+      "bbox": [
+        -46.0,
+        14.585,
+        -20.165000000000003,
+        46.0,
+        14.715,
+        -20.035
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_036",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Handrail_Post",
+      "bbox": [
+        -45.075,
+        14.0,
+        -20.175,
+        -44.925,
+        15.25,
+        -20.025000000000002
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_037",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Handrail_Post",
+      "bbox": [
+        -15.075,
+        14.0,
+        -20.175,
+        -14.925,
+        15.25,
+        -20.025000000000002
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_038",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Handrail_Post",
+      "bbox": [
+        14.925,
+        14.0,
+        -20.175,
+        15.075,
+        15.25,
+        -20.025000000000002
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_039",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Handrail_Post",
+      "bbox": [
+        44.925,
+        14.0,
+        -20.175,
+        45.075,
+        15.25,
+        -20.025000000000002
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_040",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rail_L",
+      "bbox": [
+        -46.265,
+        0.0,
+        -18.815,
+        -46.135000000000005,
+        15.25,
+        -18.685
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_041",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rail_R",
+      "bbox": [
+        -46.265,
+        0.0,
+        -17.715,
+        -46.135000000000005,
+        15.25,
+        -17.584999999999997
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_042",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_1",
+      "bbox": [
+        -46.245000000000005,
+        1.1216666666666666,
+        -18.75,
+        -46.155,
+        1.2116666666666664,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_043",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_2",
+      "bbox": [
+        -46.245000000000005,
+        2.288333333333333,
+        -18.75,
+        -46.155,
+        2.378333333333333,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_044",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_3",
+      "bbox": [
+        -46.245000000000005,
+        3.455,
+        -18.75,
+        -46.155,
+        3.545,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_045",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_4",
+      "bbox": [
+        -46.245000000000005,
+        4.621666666666666,
+        -18.75,
+        -46.155,
+        4.711666666666666,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_046",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_5",
+      "bbox": [
+        -46.245000000000005,
+        5.788333333333334,
+        -18.75,
+        -46.155,
+        5.878333333333334,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_047",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_6",
+      "bbox": [
+        -46.245000000000005,
+        6.955,
+        -18.75,
+        -46.155,
+        7.045,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_048",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_7",
+      "bbox": [
+        -46.245000000000005,
+        8.121666666666668,
+        -18.75,
+        -46.155,
+        8.211666666666668,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_049",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_8",
+      "bbox": [
+        -46.245000000000005,
+        9.288333333333332,
+        -18.75,
+        -46.155,
+        9.378333333333332,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_050",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_9",
+      "bbox": [
+        -46.245000000000005,
+        10.455,
+        -18.75,
+        -46.155,
+        10.545,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_051",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_10",
+      "bbox": [
+        -46.245000000000005,
+        11.621666666666668,
+        -18.75,
+        -46.155,
+        11.711666666666668,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_052",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_11",
+      "bbox": [
+        -46.245000000000005,
+        12.788333333333332,
+        -18.75,
+        -46.155,
+        12.878333333333332,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_053",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Ladder_Rung_12",
+      "bbox": [
+        -46.245000000000005,
+        13.955,
+        -18.75,
+        -46.155,
+        14.045,
+        -17.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_054",
+      "material": "SIEMENS_PLINTH_RAL7022",
+      "subtag": "DCS_Control_Room_Plinth",
+      "bbox": [
+        42.6,
+        0.0,
+        11.1,
+        49.4,
+        0.35,
+        15.9
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_055",
+      "material": "SIEMENS_RAL7035",
+      "subtag": "DCS_Control_Room_Building",
+      "bbox": [
+        42.8,
+        0.35,
+        11.3,
+        49.2,
+        4.15,
+        15.7
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_056",
+      "material": "HMI_SCREEN_DARK",
+      "subtag": "DCS_Control_Room_Window_L",
+      "bbox": [
+        43.5,
+        1.85,
+        15.65,
+        45.7,
+        3.2,
+        15.78
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_057",
+      "material": "HMI_SCREEN_DARK",
+      "subtag": "DCS_Control_Room_Window_R",
+      "bbox": [
+        46.3,
+        1.85,
+        15.65,
+        48.5,
+        3.2,
+        15.78
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_058",
+      "material": "LED_GREEN",
+      "subtag": "DCS_Control_Room_RunLED",
+      "bbox": [
+        44.440000000000005,
+        3.4899999999999998,
+        15.65,
+        44.76,
+        3.81,
+        15.84
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_059",
+      "material": "SIEMENS_PETROL_TEAL",
+      "subtag": "DCS_Control_Room_StatusBeacon",
+      "bbox": [
+        47.24,
+        3.4899999999999998,
+        15.65,
+        47.559999999999995,
+        3.81,
+        15.84
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_060",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Operator_Leg_L",
+      "bbox": [
+        -48.19,
+        0.0,
+        14.42,
+        -48.03,
+        0.85,
+        14.58
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_061",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "Operator_Leg_R",
+      "bbox": [
+        -47.97,
+        0.0,
+        14.42,
+        -47.81,
+        0.85,
+        14.58
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_062",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "Operator_HiVisVest",
+      "bbox": [
+        -48.24,
+        0.85,
+        14.36,
+        -47.76,
+        1.45,
+        14.64
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_063",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "Operator_Head",
+      "bbox": [
+        -48.12,
+        1.45,
+        14.38,
+        -47.88,
+        1.66,
+        14.62
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_064",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Operator_Hardhat",
+      "bbox": [
+        -48.15,
+        1.64,
+        14.35,
+        -47.85,
+        1.75,
+        14.65
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_065",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "ScalePole_Base",
+      "bbox": [
+        -46.95,
+        0.0,
+        14.15,
+        -46.25,
+        0.2,
+        14.85
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_066",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "ScalePole_Seg_1",
+      "bbox": [
+        -46.74,
+        0.0,
+        14.36,
+        -46.46,
+        1.0,
+        14.64
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_067",
+      "material": "COKE_CARBON_BLACK",
+      "subtag": "ScalePole_Seg_2",
+      "bbox": [
+        -46.74,
+        1.0,
+        14.36,
+        -46.46,
+        2.0,
+        14.64
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_068",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "ScalePole_Seg_3",
+      "bbox": [
+        -46.74,
+        2.0,
+        14.36,
+        -46.46,
+        3.0,
+        14.64
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_069",
+      "material": "COKE_CARBON_BLACK",
+      "subtag": "ScalePole_Seg_4",
+      "bbox": [
+        -46.74,
+        3.0,
+        14.36,
+        -46.46,
+        4.0,
+        14.64
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_070",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "ScalePole_Seg_5",
+      "bbox": [
+        -46.74,
+        4.0,
+        14.36,
+        -46.46,
+        5.0,
+        14.64
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_071",
+      "material": "COKE_CARBON_BLACK",
+      "subtag": "ScalePole_Seg_6",
+      "bbox": [
+        -46.74,
+        5.0,
+        14.36,
+        -46.46,
+        6.0,
+        14.64
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_072",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "ScalePole_Seg_7",
+      "bbox": [
+        -46.74,
+        6.0,
+        14.36,
+        -46.46,
+        7.0,
+        14.64
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_073",
+      "material": "COKE_CARBON_BLACK",
+      "subtag": "ScalePole_Seg_8",
+      "bbox": [
+        -46.74,
+        7.0,
+        14.36,
+        -46.46,
+        8.0,
+        14.64
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_074",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "ScalePole_Seg_9",
+      "bbox": [
+        -46.74,
+        8.0,
+        14.36,
+        -46.46,
+        9.0,
+        14.64
+      ]
+    },
+    {
+      "body_name": "U100_Structu_Body_075",
+      "material": "COKE_CARBON_BLACK",
+      "subtag": "ScalePole_Seg_10",
+      "bbox": [
+        -46.74,
+        9.0,
+        14.36,
+        -46.46,
+        10.0,
+        14.64
+      ]
+    }
+  ]
+}

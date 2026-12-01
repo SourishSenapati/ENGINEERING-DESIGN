@@ -1,0 +1,2985 @@
+{
+  "unit_id": "U500_SoapFlash_GlycerineResins",
+  "stem": "U500_SoapFlash_GlycerineResins_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_HalfCut.glb",
+  "bodies": 228,
+  "vertices": 36828,
+  "faces": 31920,
+  "nodes": 179,
+  "bbox": [
+    13.491999626159668,
+    0.0,
+    -4.343999862670898,
+    26.04599952697754,
+    26.23040008544922,
+    9.508000373840332
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U500_SoapFla_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-503_ColgateHydrolyzer_Skirt",
+      "bbox": [
+        13.618,
+        0.0,
+        -3.882,
+        15.382,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_002",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-503_ColgateHydrolyzer_Skirt_CutEdgeR",
+      "bbox": [
+        15.292,
+        0.0,
+        -3.0405,
+        15.382,
+        2.0,
+        -2.9595
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_003",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-503_ColgateHydrolyzer_Skirt_CutEdgeL",
+      "bbox": [
+        13.618,
+        0.0,
+        -3.0405,
+        13.708,
+        2.0,
+        -2.9595
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_004",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_BaseRing",
+      "bbox": [
+        13.491999999999999,
+        0.05,
+        -4.008,
+        15.508000000000001,
+        0.16999999999999998,
+        -1.9919999999999998
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_005",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_BaseRing_Neck",
+      "bbox": [
+        13.5442,
+        0.16999999999999998,
+        -3.9558,
+        15.4558,
+        0.266,
+        -2.0442
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_006",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_Shell",
+      "bbox": [
+        13.6,
+        2.0,
+        -3.9,
+        15.4,
+        24.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-503_ColgateHydrolyzer_Shell_CutEdgeR",
+      "bbox": [
+        15.32,
+        2.0,
+        -3.036,
+        15.4,
+        24.5,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_008",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-503_ColgateHydrolyzer_Shell_CutEdgeL",
+      "bbox": [
+        13.6,
+        2.0,
+        -3.036,
+        13.68,
+        24.5,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_009",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_TopHead_T1",
+      "bbox": [
+        13.6,
+        24.5,
+        -3.9,
+        15.4,
+        24.575,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_010",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_TopHead_T2",
+      "bbox": [
+        13.630666756339838,
+        24.575,
+        -3.8693332436601615,
+        15.369333243660162,
+        24.65,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_011",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_TopHead_T3",
+      "bbox": [
+        13.720577136594006,
+        24.65,
+        -3.779422863405995,
+        15.279422863405994,
+        24.725,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_012",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_TopHead_T4",
+      "bbox": [
+        13.863603896932107,
+        24.725,
+        -3.636396103067893,
+        15.136396103067893,
+        24.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_013",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_TopHead_T5",
+      "bbox": [
+        14.05,
+        24.8,
+        -3.45,
+        14.95,
+        24.875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_014",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_TopHead_T6",
+      "bbox": [
+        14.267062859407732,
+        24.875,
+        -3.2329371405922687,
+        14.732937140592268,
+        24.95,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_015",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_BotHead_T1",
+      "bbox": [
+        13.6,
+        1.925,
+        -3.9,
+        15.4,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_016",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_BotHead_T2",
+      "bbox": [
+        13.630666756339838,
+        1.85,
+        -3.8693332436601615,
+        15.369333243660162,
+        1.925,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_017",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_BotHead_T3",
+      "bbox": [
+        13.720577136594006,
+        1.775,
+        -3.779422863405995,
+        15.279422863405994,
+        1.85,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_018",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_BotHead_T4",
+      "bbox": [
+        13.863603896932107,
+        1.7,
+        -3.636396103067893,
+        15.136396103067893,
+        1.775,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_019",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_BotHead_T5",
+      "bbox": [
+        14.05,
+        1.625,
+        -3.45,
+        14.95,
+        1.7,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_020",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-503_ColgateHydrolyzer_BotHead_T6",
+      "bbox": [
+        14.267062859407732,
+        1.55,
+        -3.2329371405922687,
+        14.732937140592268,
+        1.625,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_021",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-503_ColgateHydrolyzer_Tray_1",
+      "bbox": [
+        13.721,
+        4.699999999999999,
+        -3.779,
+        15.279,
+        4.879999999999999,
+        -2.221
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_Downcomer_1",
+      "bbox": [
+        14.8592,
+        2.6749999999999994,
+        -3.3936,
+        15.059199999999999,
+        4.699999999999999,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_023",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-503_ColgateHydrolyzer_Tray_2",
+      "bbox": [
+        13.721,
+        10.7,
+        -3.779,
+        15.279,
+        10.879999999999999,
+        -2.221
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_024",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_Downcomer_2",
+      "bbox": [
+        13.940800000000001,
+        8.674999999999999,
+        -3.3936,
+        14.1408,
+        10.7,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_025",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-503_ColgateHydrolyzer_Tray_3",
+      "bbox": [
+        13.721,
+        16.7,
+        -3.779,
+        15.279,
+        16.88,
+        -2.221
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_026",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_Downcomer_3",
+      "bbox": [
+        14.8592,
+        14.674999999999999,
+        -3.3936,
+        15.059199999999999,
+        16.7,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_027",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-503_ColgateHydrolyzer_Tray_4",
+      "bbox": [
+        13.721,
+        22.7,
+        -3.779,
+        15.279,
+        22.88,
+        -2.221
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_Downcomer_4",
+      "bbox": [
+        13.940800000000001,
+        20.675,
+        -3.3936,
+        14.1408,
+        22.7,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_029",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "T-503_ColgateHydrolyzer_BottomPool",
+      "bbox": [
+        13.7292,
+        2.12,
+        -3.7708,
+        15.2708,
+        3.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_OvhdNozzle",
+      "bbox": [
+        14.284,
+        24.8,
+        -3.216,
+        14.716,
+        25.75,
+        -2.784
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_031",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_PSV_Inlet",
+      "bbox": [
+        14.023000000000001,
+        24.815,
+        -3.207,
+        14.167,
+        25.071,
+        -3.0629999999999997
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_PSV_InletFlange",
+      "bbox": [
+        13.951,
+        24.815,
+        -3.279,
+        14.239,
+        24.879,
+        -2.9909999999999997
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_PSV_InletFlange_Neck",
+      "bbox": [
+        14.01004,
+        24.879,
+        -3.21996,
+        14.179960000000001,
+        24.930200000000003,
+        -3.0500399999999996
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        14.20228,
+        24.807000000000002,
+        -3.1465199999999998,
+        14.225320000000002,
+        24.887,
+        -3.12348
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        14.08348,
+        24.807000000000002,
+        -3.02772,
+        14.106520000000002,
+        24.887,
+        -3.00468
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        13.96468,
+        24.807000000000002,
+        -3.1465199999999998,
+        13.987720000000001,
+        24.887,
+        -3.12348
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_037",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        14.08348,
+        24.807000000000002,
+        -3.2653199999999996,
+        14.106520000000002,
+        24.887,
+        -3.2422799999999996
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_038",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-503_ColgateHydrolyzer_PSV_Body",
+      "bbox": [
+        13.9654,
+        25.071,
+        -3.2645999999999997,
+        14.2246,
+        25.359,
+        -3.0054
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_039",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-503_ColgateHydrolyzer_PSV_Bonnet",
+      "bbox": [
+        13.994200000000001,
+        25.359,
+        -3.2358,
+        14.1958,
+        25.711000000000002,
+        -3.0342
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_040",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-503_ColgateHydrolyzer_PSV_Outlet",
+      "bbox": [
+        14.095,
+        25.0854,
+        -3.223,
+        14.447000000000001,
+        25.261400000000002,
+        -3.0469999999999997
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_041",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-502_FA_FlashTank_Skirt",
+      "bbox": [
+        19.824,
+        0.0,
+        -4.176,
+        22.176,
+        4.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_042",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "V-502_FA_FlashTank_Skirt_CutEdgeR",
+      "bbox": [
+        22.056,
+        0.0,
+        -3.054,
+        22.176,
+        4.5,
+        -2.946
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_043",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "V-502_FA_FlashTank_Skirt_CutEdgeL",
+      "bbox": [
+        19.824,
+        0.0,
+        -3.054,
+        19.944,
+        4.5,
+        -2.946
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_044",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_BaseRing",
+      "bbox": [
+        19.656,
+        0.05,
+        -4.344,
+        22.344,
+        0.16999999999999998,
+        -1.656
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_045",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_BaseRing_Neck",
+      "bbox": [
+        19.7256,
+        0.16999999999999998,
+        -4.2744,
+        22.2744,
+        0.266,
+        -1.7256
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_046",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_Shell",
+      "bbox": [
+        19.8,
+        4.5,
+        -4.2,
+        22.2,
+        14.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_047",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "V-502_FA_FlashTank_Shell_CutEdgeR",
+      "bbox": [
+        22.12,
+        4.5,
+        -3.036,
+        22.2,
+        14.5,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_048",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "V-502_FA_FlashTank_Shell_CutEdgeL",
+      "bbox": [
+        19.8,
+        4.5,
+        -3.036,
+        19.88,
+        14.5,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_049",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_TopHead_T1",
+      "bbox": [
+        19.8,
+        14.5,
+        -4.2,
+        22.2,
+        14.6,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_050",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_TopHead_T2",
+      "bbox": [
+        19.840889008453118,
+        14.6,
+        -4.159110991546882,
+        22.159110991546882,
+        14.7,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_051",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_TopHead_T3",
+      "bbox": [
+        19.960769515458672,
+        14.7,
+        -4.039230484541326,
+        22.039230484541328,
+        14.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_052",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_TopHead_T4",
+      "bbox": [
+        20.151471862576145,
+        14.8,
+        -3.848528137423857,
+        21.848528137423855,
+        14.9,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_053",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_TopHead_T5",
+      "bbox": [
+        20.4,
+        14.9,
+        -3.6,
+        21.6,
+        15.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_054",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_TopHead_T6",
+      "bbox": [
+        20.689417145876973,
+        15.0,
+        -3.310582854123025,
+        21.310582854123027,
+        15.1,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_055",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_BotHead_T1",
+      "bbox": [
+        19.8,
+        4.4,
+        -4.2,
+        22.2,
+        4.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_056",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_BotHead_T2",
+      "bbox": [
+        19.840889008453118,
+        4.3,
+        -4.159110991546882,
+        22.159110991546882,
+        4.4,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_057",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_BotHead_T3",
+      "bbox": [
+        19.960769515458672,
+        4.2,
+        -4.039230484541326,
+        22.039230484541328,
+        4.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_058",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_BotHead_T4",
+      "bbox": [
+        20.151471862576145,
+        4.1,
+        -3.848528137423857,
+        21.848528137423855,
+        4.2,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_059",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_BotHead_T5",
+      "bbox": [
+        20.4,
+        4.0,
+        -3.6,
+        21.6,
+        4.1,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_060",
+      "material": "SS304_SATIN",
+      "subtag": "V-502_FA_FlashTank_BotHead_T6",
+      "bbox": [
+        20.689417145876973,
+        3.9,
+        -3.310582854123025,
+        21.310582854123027,
+        4.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_061",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "V-502_FA_FlashTank_BottomPool",
+      "bbox": [
+        19.9472,
+        4.62,
+        -4.0527999999999995,
+        22.0528,
+        5.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_062",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_OvhdNozzle",
+      "bbox": [
+        20.712,
+        14.95,
+        -3.288,
+        21.288,
+        15.9,
+        -2.712
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_063",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_PSV_Inlet",
+      "bbox": [
+        20.3844,
+        14.92,
+        -3.2556000000000003,
+        20.535600000000002,
+        15.1888,
+        -3.1044
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_064",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_PSV_InletFlange",
+      "bbox": [
+        20.3088,
+        14.92,
+        -3.3312,
+        20.6112,
+        14.9872,
+        -3.0288000000000004
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_065",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_PSV_InletFlange_Neck",
+      "bbox": [
+        20.370792,
+        14.9872,
+        -3.2692080000000003,
+        20.549208,
+        15.04096,
+        -3.090792
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_066",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        20.572644,
+        14.912,
+        -3.1920960000000003,
+        20.596836,
+        14.995199999999999,
+        -3.167904
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_067",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        20.447904,
+        14.912,
+        -3.067356,
+        20.472096,
+        14.995199999999999,
+        -3.043164
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_068",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        20.323164000000002,
+        14.912,
+        -3.1920960000000003,
+        20.347356,
+        14.995199999999999,
+        -3.167904
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_069",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        20.447904,
+        14.912,
+        -3.3168360000000003,
+        20.472096,
+        14.995199999999999,
+        -3.292644
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_070",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "V-502_FA_FlashTank_PSV_Body",
+      "bbox": [
+        20.32392,
+        15.1888,
+        -3.3160800000000004,
+        20.59608,
+        15.4912,
+        -3.04392
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_071",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "V-502_FA_FlashTank_PSV_Bonnet",
+      "bbox": [
+        20.35416,
+        15.4912,
+        -3.2858400000000003,
+        20.56584,
+        15.8608,
+        -3.07416
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_072",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-502_FA_FlashTank_PSV_Outlet",
+      "bbox": [
+        20.46,
+        15.20392,
+        -3.2724,
+        20.8296,
+        15.38872,
+        -3.0876
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_073",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "C-501_CationResin_Skirt",
+      "bbox": [
+        13.618,
+        0.0,
+        7.618,
+        15.382,
+        1.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_074",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "C-501_CationResin_Skirt_CutEdgeR",
+      "bbox": [
+        15.292,
+        0.0,
+        8.4595,
+        15.382,
+        1.5,
+        8.5405
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_075",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "C-501_CationResin_Skirt_CutEdgeL",
+      "bbox": [
+        13.618,
+        0.0,
+        8.4595,
+        13.708,
+        1.5,
+        8.5405
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_076",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_BaseRing",
+      "bbox": [
+        13.491999999999999,
+        0.05,
+        7.492,
+        15.508000000000001,
+        0.16999999999999998,
+        9.508000000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_077",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_BaseRing_Neck",
+      "bbox": [
+        13.5442,
+        0.16999999999999998,
+        7.5442,
+        15.4558,
+        0.266,
+        9.4558
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_078",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_Shell",
+      "bbox": [
+        13.6,
+        1.5,
+        7.6,
+        15.4,
+        8.0,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_079",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "C-501_CationResin_Shell_CutEdgeR",
+      "bbox": [
+        15.32,
+        1.5,
+        8.464,
+        15.4,
+        8.0,
+        8.536
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_080",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "C-501_CationResin_Shell_CutEdgeL",
+      "bbox": [
+        13.6,
+        1.5,
+        8.464,
+        13.68,
+        8.0,
+        8.536
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_081",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_TopHead_T1",
+      "bbox": [
+        13.6,
+        8.0,
+        7.6,
+        15.4,
+        8.075,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_082",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_TopHead_T2",
+      "bbox": [
+        13.630666756339838,
+        8.075,
+        7.6306667563398385,
+        15.369333243660162,
+        8.15,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_083",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_TopHead_T3",
+      "bbox": [
+        13.720577136594006,
+        8.15,
+        7.720577136594005,
+        15.279422863405994,
+        8.225,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_084",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_TopHead_T4",
+      "bbox": [
+        13.863603896932107,
+        8.225,
+        7.863603896932107,
+        15.136396103067893,
+        8.3,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_085",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_TopHead_T5",
+      "bbox": [
+        14.05,
+        8.3,
+        8.05,
+        14.95,
+        8.375,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_086",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_TopHead_T6",
+      "bbox": [
+        14.267062859407732,
+        8.375,
+        8.267062859407732,
+        14.732937140592268,
+        8.45,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_087",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_BotHead_T1",
+      "bbox": [
+        13.6,
+        1.425,
+        7.6,
+        15.4,
+        1.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_088",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_BotHead_T2",
+      "bbox": [
+        13.630666756339838,
+        1.35,
+        7.6306667563398385,
+        15.369333243660162,
+        1.425,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_089",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_BotHead_T3",
+      "bbox": [
+        13.720577136594006,
+        1.275,
+        7.720577136594005,
+        15.279422863405994,
+        1.35,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_090",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_BotHead_T4",
+      "bbox": [
+        13.863603896932107,
+        1.2,
+        7.863603896932107,
+        15.136396103067893,
+        1.275,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_091",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_BotHead_T5",
+      "bbox": [
+        14.05,
+        1.125,
+        8.05,
+        14.95,
+        1.2,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_092",
+      "material": "RESIN_AMBER",
+      "subtag": "C-501_CationResin_BotHead_T6",
+      "bbox": [
+        14.267062859407732,
+        1.05,
+        8.267062859407732,
+        14.732937140592268,
+        1.125,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_093",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_OvhdNozzle",
+      "bbox": [
+        14.284,
+        8.299999999999999,
+        8.284,
+        14.716,
+        9.25,
+        8.716
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_094",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_PSV_Inlet",
+      "bbox": [
+        14.023000000000001,
+        8.315,
+        8.293000000000001,
+        14.167,
+        8.571,
+        8.437
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_095",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_PSV_InletFlange",
+      "bbox": [
+        13.951,
+        8.315,
+        8.221,
+        14.239,
+        8.379,
+        8.509
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_096",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_PSV_InletFlange_Neck",
+      "bbox": [
+        14.01004,
+        8.379,
+        8.28004,
+        14.179960000000001,
+        8.4302,
+        8.44996
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_097",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        14.20228,
+        8.307,
+        8.35348,
+        14.225320000000002,
+        8.386999999999999,
+        8.376520000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_098",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        14.08348,
+        8.307,
+        8.47228,
+        14.106520000000002,
+        8.386999999999999,
+        8.495320000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_099",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        13.96468,
+        8.307,
+        8.35348,
+        13.987720000000001,
+        8.386999999999999,
+        8.376520000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_100",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        14.08348,
+        8.307,
+        8.234679999999999,
+        14.106520000000002,
+        8.386999999999999,
+        8.25772
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_101",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "C-501_CationResin_PSV_Body",
+      "bbox": [
+        13.9654,
+        8.571,
+        8.2354,
+        14.2246,
+        8.859,
+        8.4946
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_102",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "C-501_CationResin_PSV_Bonnet",
+      "bbox": [
+        13.994200000000001,
+        8.859,
+        8.2642,
+        14.1958,
+        9.211,
+        8.4658
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_103",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-501_CationResin_PSV_Outlet",
+      "bbox": [
+        14.095,
+        8.5854,
+        8.277000000000001,
+        14.447000000000001,
+        8.761399999999998,
+        8.453
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_104",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "C-502_AnionResin_Skirt",
+      "bbox": [
+        20.118,
+        0.0,
+        7.618,
+        21.882,
+        1.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_105",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "C-502_AnionResin_Skirt_CutEdgeR",
+      "bbox": [
+        21.792,
+        0.0,
+        8.4595,
+        21.882,
+        1.5,
+        8.5405
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_106",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "C-502_AnionResin_Skirt_CutEdgeL",
+      "bbox": [
+        20.118,
+        0.0,
+        8.4595,
+        20.208,
+        1.5,
+        8.5405
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_107",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_BaseRing",
+      "bbox": [
+        19.992,
+        0.05,
+        7.492,
+        22.008,
+        0.16999999999999998,
+        9.508000000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_108",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_BaseRing_Neck",
+      "bbox": [
+        20.0442,
+        0.16999999999999998,
+        7.5442,
+        21.9558,
+        0.266,
+        9.4558
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_109",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_Shell",
+      "bbox": [
+        20.1,
+        1.5,
+        7.6,
+        21.9,
+        8.0,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_110",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "C-502_AnionResin_Shell_CutEdgeR",
+      "bbox": [
+        21.82,
+        1.5,
+        8.464,
+        21.9,
+        8.0,
+        8.536
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_111",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "C-502_AnionResin_Shell_CutEdgeL",
+      "bbox": [
+        20.1,
+        1.5,
+        8.464,
+        20.18,
+        8.0,
+        8.536
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_112",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_TopHead_T1",
+      "bbox": [
+        20.1,
+        8.0,
+        7.6,
+        21.9,
+        8.075,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_113",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_TopHead_T2",
+      "bbox": [
+        20.13066675633984,
+        8.075,
+        7.6306667563398385,
+        21.86933324366016,
+        8.15,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_114",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_TopHead_T3",
+      "bbox": [
+        20.220577136594006,
+        8.15,
+        7.720577136594005,
+        21.779422863405994,
+        8.225,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_115",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_TopHead_T4",
+      "bbox": [
+        20.36360389693211,
+        8.225,
+        7.863603896932107,
+        21.63639610306789,
+        8.3,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_116",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_TopHead_T5",
+      "bbox": [
+        20.55,
+        8.3,
+        8.05,
+        21.45,
+        8.375,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_117",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_TopHead_T6",
+      "bbox": [
+        20.76706285940773,
+        8.375,
+        8.267062859407732,
+        21.23293714059227,
+        8.45,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_118",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_BotHead_T1",
+      "bbox": [
+        20.1,
+        1.425,
+        7.6,
+        21.9,
+        1.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_119",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_BotHead_T2",
+      "bbox": [
+        20.13066675633984,
+        1.35,
+        7.6306667563398385,
+        21.86933324366016,
+        1.425,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_120",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_BotHead_T3",
+      "bbox": [
+        20.220577136594006,
+        1.275,
+        7.720577136594005,
+        21.779422863405994,
+        1.35,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_121",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_BotHead_T4",
+      "bbox": [
+        20.36360389693211,
+        1.2,
+        7.863603896932107,
+        21.63639610306789,
+        1.275,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_122",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_BotHead_T5",
+      "bbox": [
+        20.55,
+        1.125,
+        8.05,
+        21.45,
+        1.2,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_123",
+      "material": "PRODUCT_GREEN",
+      "subtag": "C-502_AnionResin_BotHead_T6",
+      "bbox": [
+        20.76706285940773,
+        1.05,
+        8.267062859407732,
+        21.23293714059227,
+        1.125,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_124",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_OvhdNozzle",
+      "bbox": [
+        20.784,
+        8.299999999999999,
+        8.284,
+        21.216,
+        9.25,
+        8.716
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_125",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_PSV_Inlet",
+      "bbox": [
+        20.523,
+        8.315,
+        8.293000000000001,
+        20.666999999999998,
+        8.571,
+        8.437
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_126",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_PSV_InletFlange",
+      "bbox": [
+        20.451,
+        8.315,
+        8.221,
+        20.738999999999997,
+        8.379,
+        8.509
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_127",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_PSV_InletFlange_Neck",
+      "bbox": [
+        20.51004,
+        8.379,
+        8.28004,
+        20.679959999999998,
+        8.4302,
+        8.44996
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_128",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        20.70228,
+        8.307,
+        8.35348,
+        20.72532,
+        8.386999999999999,
+        8.376520000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_129",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        20.583479999999998,
+        8.307,
+        8.47228,
+        20.60652,
+        8.386999999999999,
+        8.495320000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_130",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        20.464679999999998,
+        8.307,
+        8.35348,
+        20.48772,
+        8.386999999999999,
+        8.376520000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_131",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        20.583479999999998,
+        8.307,
+        8.234679999999999,
+        20.60652,
+        8.386999999999999,
+        8.25772
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_132",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "C-502_AnionResin_PSV_Body",
+      "bbox": [
+        20.4654,
+        8.571,
+        8.2354,
+        20.7246,
+        8.859,
+        8.4946
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_133",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "C-502_AnionResin_PSV_Bonnet",
+      "bbox": [
+        20.4942,
+        8.859,
+        8.2642,
+        20.6958,
+        9.211,
+        8.4658
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_134",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "C-502_AnionResin_PSV_Outlet",
+      "bbox": [
+        20.595,
+        8.5854,
+        8.277000000000001,
+        20.947,
+        8.761399999999998,
+        8.453
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_135",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        14.32,
+        25.75,
+        -3.18,
+        14.68,
+        26.0,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_136",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        14.5,
+        25.82,
+        -3.18,
+        19.8,
+        26.18,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_137",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        19.62,
+        12.0,
+        -3.18,
+        19.98,
+        26.0,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_138",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        14.2696,
+        25.7696,
+        -3.2304,
+        14.7304,
+        26.2304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_139",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        14.2696,
+        25.7696,
+        -3.2304,
+        14.7304,
+        26.2304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_140",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        19.5696,
+        25.7696,
+        -3.2304,
+        20.0304,
+        26.2304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_141",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        19.5696,
+        25.7696,
+        -3.2304,
+        20.0304,
+        26.2304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_142",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        14.158,
+        25.75,
+        -3.342,
+        14.842,
+        25.83,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_143",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        14.2876,
+        25.83,
+        -3.2124,
+        14.7124,
+        25.894,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_144",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        14.7713,
+        25.742,
+        -3.014,
+        14.799299999999999,
+        25.837999999999997,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_145",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        14.62865,
+        25.742,
+        -2.7669229523002996,
+        14.656649999999999,
+        25.837999999999997,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_146",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        14.343350000000001,
+        25.742,
+        -2.7669229523002996,
+        14.37135,
+        25.837999999999997,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_147",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        14.200700000000001,
+        25.742,
+        -3.014,
+        14.2287,
+        25.837999999999997,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_148",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        14.343350000000001,
+        25.742,
+        -3.2610770476997,
+        14.37135,
+        25.837999999999997,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_149",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        14.62865,
+        25.742,
+        -3.2610770476997,
+        14.656649999999999,
+        25.837999999999997,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_150",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        19.458000000000002,
+        12.0,
+        -3.342,
+        20.142,
+        12.08,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_151",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        19.587600000000002,
+        12.08,
+        -3.2124,
+        20.0124,
+        12.144,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_152",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        20.0713,
+        11.992,
+        -3.014,
+        20.0993,
+        12.088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_153",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        19.92865,
+        11.992,
+        -2.7669229523002996,
+        19.95665,
+        12.088,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_154",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        19.64335,
+        11.992,
+        -2.7669229523002996,
+        19.67135,
+        12.088,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_155",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        19.500700000000002,
+        11.992,
+        -3.014,
+        19.5287,
+        12.088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_156",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        19.64335,
+        11.992,
+        -3.2610770476997,
+        19.67135,
+        12.088,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_157",
+      "material": "OvhdFA_To_FlashTank",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        19.92865,
+        11.992,
+        -3.2610770476997,
+        19.95665,
+        12.088,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_158",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        21.0,
+        15.72,
+        -3.18,
+        25.0,
+        16.080000000000002,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_159",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        24.82,
+        15.9,
+        -3.18,
+        25.18,
+        16.5,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_160",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        24.7696,
+        15.6696,
+        -3.2304,
+        25.2304,
+        16.1304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_161",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        24.7696,
+        15.6696,
+        -3.2304,
+        25.2304,
+        16.1304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_162",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        20.96,
+        15.558,
+        -3.342,
+        21.04,
+        16.242,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_163",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        20.954,
+        15.888,
+        -2.7267,
+        21.046,
+        15.912,
+        -2.7027
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_164",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        20.954,
+        16.1350770476997,
+        -2.86935,
+        21.046,
+        16.1590770476997,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_165",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        20.954,
+        16.1350770476997,
+        -3.1546499999999997,
+        21.046,
+        16.1590770476997,
+        -3.1306499999999997
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_166",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        20.954,
+        15.888,
+        -3.2973,
+        21.046,
+        15.912,
+        -3.2733
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_167",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        20.954,
+        15.640922952300299,
+        -3.15465,
+        21.046,
+        15.6649229523003,
+        -3.13065
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_168",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        20.954,
+        15.640922952300299,
+        -2.86935,
+        21.046,
+        15.6649229523003,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_169",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        24.658,
+        16.42,
+        -3.342,
+        25.342,
+        16.5,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_170",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        24.7876,
+        16.356,
+        -3.2124,
+        25.2124,
+        16.42,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_171",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        25.2713,
+        16.412000000000003,
+        -3.014,
+        25.2993,
+        16.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_172",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        25.12865,
+        16.412000000000003,
+        -2.7669229523002996,
+        25.15665,
+        16.508,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_173",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        24.84335,
+        16.412000000000003,
+        -2.7669229523002996,
+        24.87135,
+        16.508,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_174",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        24.7007,
+        16.412000000000003,
+        -3.014,
+        24.7287,
+        16.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_175",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        24.84335,
+        16.412000000000003,
+        -3.2610770476997,
+        24.87135,
+        16.508,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_176",
+      "material": "BL_OUT_FattyAcids",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        25.12865,
+        16.412000000000003,
+        -3.2610770476997,
+        25.15665,
+        16.508,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_177",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        14.34,
+        0.9400000000000001,
+        -3.0,
+        14.66,
+        1.26,
+        2.5
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_178",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        14.34,
+        0.9400000000000001,
+        2.5,
+        14.66,
+        1.26,
+        7.6
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_179",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        14.34,
+        1.1,
+        7.4399999999999995,
+        14.66,
+        6.0,
+        7.76
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_180",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        14.2952,
+        0.8952000000000001,
+        2.2952,
+        14.7048,
+        1.3048000000000002,
+        2.7048
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_181",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        14.2952,
+        0.8952000000000001,
+        2.2952,
+        14.7048,
+        1.3048000000000002,
+        2.7048
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_182",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        14.2952,
+        0.8952000000000001,
+        7.3952,
+        14.7048,
+        1.3048000000000002,
+        7.804799999999999
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_183",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        14.2952,
+        0.8952000000000001,
+        7.3952,
+        14.7048,
+        1.3048000000000002,
+        7.804799999999999
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_184",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        14.196,
+        0.796,
+        -3.04,
+        14.804,
+        1.4040000000000001,
+        -2.96
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_185",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        14.7416,
+        1.088,
+        -3.046,
+        14.765600000000001,
+        1.112,
+        -2.954
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_186",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        14.614799999999999,
+        1.3076240423997336,
+        -3.046,
+        14.6388,
+        1.3316240423997336,
+        -2.954
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_187",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        14.3612,
+        1.3076240423997336,
+        -3.046,
+        14.385200000000001,
+        1.3316240423997336,
+        -2.954
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_188",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        14.234399999999999,
+        1.088,
+        -3.046,
+        14.2584,
+        1.112,
+        -2.954
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_189",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        14.3612,
+        0.8683759576002665,
+        -3.046,
+        14.385200000000001,
+        0.8923759576002666,
+        -2.954
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_190",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        14.614799999999999,
+        0.8683759576002664,
+        -3.046,
+        14.6388,
+        0.8923759576002664,
+        -2.954
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_191",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        14.196,
+        5.92,
+        7.295999999999999,
+        14.804,
+        6.0,
+        7.904
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_192",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        14.3112,
+        5.856,
+        7.4112,
+        14.6888,
+        5.92,
+        7.788799999999999
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_193",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        14.739600000000001,
+        5.912,
+        7.585999999999999,
+        14.7676,
+        6.008,
+        7.614
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_194",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        14.6128,
+        5.912,
+        7.805624042399733,
+        14.640799999999999,
+        6.008,
+        7.833624042399734
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_195",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        14.359200000000001,
+        5.912,
+        7.805624042399733,
+        14.3872,
+        6.008,
+        7.833624042399734
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_196",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        14.2324,
+        5.912,
+        7.585999999999999,
+        14.260399999999999,
+        6.008,
+        7.614
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_197",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        14.359200000000001,
+        5.912,
+        7.366375957600265,
+        14.3872,
+        6.008,
+        7.394375957600266
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_198",
+      "material": "SweetWater_To_Cation",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        14.6128,
+        5.912,
+        7.366375957600265,
+        14.640799999999999,
+        6.008,
+        7.394375957600266
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_199",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        15.4,
+        4.84,
+        8.34,
+        20.1,
+        5.16,
+        8.66
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_200",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        15.360000000000001,
+        4.696,
+        8.196,
+        15.44,
+        5.304,
+        8.804
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_201",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        15.354000000000001,
+        4.988,
+        8.7416,
+        15.446,
+        5.012,
+        8.765600000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_202",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        15.354000000000001,
+        5.207624042399734,
+        8.614799999999999,
+        15.446,
+        5.2316240423997336,
+        8.6388
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_203",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        15.354000000000001,
+        5.207624042399734,
+        8.3612,
+        15.446,
+        5.2316240423997336,
+        8.385200000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_204",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        15.354000000000001,
+        4.988,
+        8.234399999999999,
+        15.446,
+        5.012,
+        8.2584
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_205",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        15.354000000000001,
+        4.7683759576002664,
+        8.3612,
+        15.446,
+        4.792375957600266,
+        8.385200000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_206",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        15.354000000000001,
+        4.7683759576002664,
+        8.614799999999999,
+        15.446,
+        4.792375957600266,
+        8.6388
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_207",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        20.060000000000002,
+        4.696,
+        8.196,
+        20.14,
+        5.304,
+        8.804
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_208",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        20.054000000000002,
+        4.988,
+        8.7416,
+        20.146,
+        5.012,
+        8.765600000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_209",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        20.054000000000002,
+        5.207624042399734,
+        8.614799999999999,
+        20.146,
+        5.2316240423997336,
+        8.6388
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_210",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        20.054000000000002,
+        5.207624042399734,
+        8.3612,
+        20.146,
+        5.2316240423997336,
+        8.385200000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_211",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        20.054000000000002,
+        4.988,
+        8.234399999999999,
+        20.146,
+        5.012,
+        8.2584
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_212",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        20.054000000000002,
+        4.7683759576002664,
+        8.3612,
+        20.146,
+        4.792375957600266,
+        8.385200000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_213",
+      "material": "Cation_To_Anion",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        20.054000000000002,
+        4.7683759576002664,
+        8.614799999999999,
+        20.146,
+        4.792375957600266,
+        8.6388
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_214",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        21.9,
+        4.84,
+        8.34,
+        26.0,
+        5.16,
+        8.66
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_215",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        21.86,
+        4.696,
+        8.196,
+        21.939999999999998,
+        5.304,
+        8.804
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_216",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        21.854,
+        4.988,
+        8.7416,
+        21.945999999999998,
+        5.012,
+        8.765600000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_217",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        21.854,
+        5.207624042399734,
+        8.614799999999999,
+        21.945999999999998,
+        5.2316240423997336,
+        8.6388
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_218",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        21.854,
+        5.207624042399734,
+        8.3612,
+        21.945999999999998,
+        5.2316240423997336,
+        8.385200000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_219",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        21.854,
+        4.988,
+        8.234399999999999,
+        21.945999999999998,
+        5.012,
+        8.2584
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_220",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        21.854,
+        4.7683759576002664,
+        8.3612,
+        21.945999999999998,
+        4.792375957600266,
+        8.385200000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_221",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        21.854,
+        4.7683759576002664,
+        8.614799999999999,
+        21.945999999999998,
+        4.792375957600266,
+        8.6388
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_222",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        25.96,
+        4.696,
+        8.196,
+        26.04,
+        5.304,
+        8.804
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_223",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        25.954,
+        4.988,
+        8.7416,
+        26.046,
+        5.012,
+        8.765600000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_224",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        25.954,
+        5.207624042399734,
+        8.614799999999999,
+        26.046,
+        5.2316240423997336,
+        8.6388
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_225",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        25.954,
+        5.207624042399734,
+        8.3612,
+        26.046,
+        5.2316240423997336,
+        8.385200000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_226",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        25.954,
+        4.988,
+        8.234399999999999,
+        26.046,
+        5.012,
+        8.2584
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_227",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        25.954,
+        4.7683759576002664,
+        8.3612,
+        26.046,
+        4.792375957600266,
+        8.385200000000001
+      ]
+    },
+    {
+      "body_name": "U500_SoapFla_Body_228",
+      "material": "BL_OUT_PureGlycerine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        25.954,
+        4.7683759576002664,
+        8.614799999999999,
+        26.046,
+        4.792375957600266,
+        8.6388
+      ]
+    }
+  ]
+}

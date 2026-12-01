@@ -1,0 +1,996 @@
+{
+  "unit_id": "U200_SugarMill_4Roll_Evap",
+  "stem": "U200_SugarMill_4Roll_Evap_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_HalfCut.glb",
+  "bodies": 75,
+  "vertices": 10646,
+  "faces": 9228,
+  "nodes": 63,
+  "bbox": [
+    -44.0,
+    0.0,
+    -5.5,
+    -32.0,
+    15.814399719238281,
+    10.291999816894531
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U200_SugarMi_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "M-501_SugarMill_Floor",
+      "bbox": [
+        -44.0,
+        0.0,
+        -5.5,
+        -32.0,
+        0.25,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_002",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "M-501_SugarMill_Roof",
+      "bbox": [
+        -44.0,
+        6.25,
+        -5.5,
+        -32.0,
+        6.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_003",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "M-501_SugarMill_BackWall",
+      "bbox": [
+        -44.0,
+        0.0,
+        -5.5,
+        -32.0,
+        6.5,
+        -5.25
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_004",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "M-501_SugarMill_LeftWall",
+      "bbox": [
+        -44.0,
+        0.0,
+        -5.5,
+        -43.75,
+        6.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_005",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "M-501_SugarMill_RightWall",
+      "bbox": [
+        -32.25,
+        0.0,
+        -5.5,
+        -32.0,
+        6.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_006",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "M-501_SugarMill_CutL",
+      "bbox": [
+        -44.0,
+        0.0,
+        -3.1125,
+        -43.75,
+        6.5,
+        -2.8875
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "M-501_SugarMill_CutR",
+      "bbox": [
+        -32.25,
+        0.0,
+        -3.1125,
+        -32.0,
+        6.5,
+        -2.8875
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_008",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Bot_GroovedRoll_1",
+      "bbox": [
+        -42.42,
+        1.6999999999999997,
+        -5.0,
+        -41.379999999999995,
+        2.7399999999999998,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_009",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Top_GroovedRoll_1",
+      "bbox": [
+        -42.42,
+        3.86,
+        -5.0,
+        -41.379999999999995,
+        4.9,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_010",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Bot_GroovedRoll_2",
+      "bbox": [
+        -39.82,
+        1.7599999999999998,
+        -5.0,
+        -38.779999999999994,
+        2.8,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_011",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Top_GroovedRoll_2",
+      "bbox": [
+        -39.82,
+        3.7999999999999994,
+        -5.0,
+        -38.779999999999994,
+        4.84,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_012",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Bot_GroovedRoll_3",
+      "bbox": [
+        -37.22,
+        1.8199999999999998,
+        -5.0,
+        -36.17999999999999,
+        2.86,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_013",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Top_GroovedRoll_3",
+      "bbox": [
+        -37.22,
+        3.7399999999999998,
+        -5.0,
+        -36.17999999999999,
+        4.779999999999999,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_014",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Bot_GroovedRoll_4",
+      "bbox": [
+        -34.62,
+        1.88,
+        -5.0,
+        -33.57999999999999,
+        2.92,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_015",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Top_GroovedRoll_4",
+      "bbox": [
+        -34.62,
+        3.6799999999999993,
+        -5.0,
+        -33.57999999999999,
+        4.719999999999999,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_016",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "E-501_MEE_Evap_Skirt",
+      "bbox": [
+        -39.568,
+        0.0,
+        6.932,
+        -36.432,
+        1.8,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_017",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-501_MEE_Evap_Skirt_CutEdgeR",
+      "bbox": [
+        -36.592,
+        0.0,
+        8.428,
+        -36.432,
+        1.8,
+        8.572
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_018",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-501_MEE_Evap_Skirt_CutEdgeL",
+      "bbox": [
+        -39.568,
+        0.0,
+        8.428,
+        -39.408,
+        1.8,
+        8.572
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_019",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_BaseRing",
+      "bbox": [
+        -39.792,
+        0.05,
+        6.708,
+        -36.208,
+        0.178,
+        10.292
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_020",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_BaseRing_Neck",
+      "bbox": [
+        -39.6992,
+        0.178,
+        6.8008,
+        -36.3008,
+        0.2804,
+        10.1992
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_021",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_Shell",
+      "bbox": [
+        -39.6,
+        1.8,
+        6.9,
+        -36.4,
+        14.0,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_022",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-501_MEE_Evap_Shell_CutEdgeR",
+      "bbox": [
+        -36.488,
+        1.8,
+        8.4604,
+        -36.4,
+        14.0,
+        8.5396
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_023",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-501_MEE_Evap_Shell_CutEdgeL",
+      "bbox": [
+        -39.6,
+        1.8,
+        8.4604,
+        -39.512,
+        14.0,
+        8.5396
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_024",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_TopHead_T1",
+      "bbox": [
+        -39.6,
+        14.0,
+        6.9,
+        -36.4,
+        14.133333333333333,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_025",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_TopHead_T2",
+      "bbox": [
+        -39.54548132206251,
+        14.133333333333333,
+        6.95451867793749,
+        -36.45451867793749,
+        14.266666666666667,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_026",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_TopHead_T3",
+      "bbox": [
+        -39.3856406460551,
+        14.266666666666667,
+        7.114359353944898,
+        -36.6143593539449,
+        14.4,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_027",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_TopHead_T4",
+      "bbox": [
+        -39.131370849898474,
+        14.4,
+        7.3686291501015235,
+        -36.868629150101526,
+        14.533333333333333,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_028",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_TopHead_T5",
+      "bbox": [
+        -38.8,
+        14.533333333333333,
+        7.699999999999999,
+        -37.2,
+        14.666666666666666,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_029",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_TopHead_T6",
+      "bbox": [
+        -38.41411047216403,
+        14.666666666666666,
+        8.085889527835967,
+        -37.58588952783597,
+        14.8,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_030",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_BotHead_T1",
+      "bbox": [
+        -39.6,
+        1.6666666666666667,
+        6.9,
+        -36.4,
+        1.8,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_031",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_BotHead_T2",
+      "bbox": [
+        -39.54548132206251,
+        1.5333333333333334,
+        6.95451867793749,
+        -36.45451867793749,
+        1.6666666666666667,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_032",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_BotHead_T3",
+      "bbox": [
+        -39.3856406460551,
+        1.4,
+        7.114359353944898,
+        -36.6143593539449,
+        1.5333333333333334,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_033",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_BotHead_T4",
+      "bbox": [
+        -39.131370849898474,
+        1.2666666666666666,
+        7.3686291501015235,
+        -36.868629150101526,
+        1.4,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_034",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_BotHead_T5",
+      "bbox": [
+        -38.8,
+        1.1333333333333333,
+        7.699999999999999,
+        -37.2,
+        1.2666666666666666,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_035",
+      "material": "SS304_SATIN",
+      "subtag": "E-501_MEE_Evap_BotHead_T6",
+      "bbox": [
+        -38.41411047216403,
+        1.0,
+        8.085889527835967,
+        -37.58588952783597,
+        1.1333333333333333,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_036",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "E-501_MEE_Evap_Tray_1",
+      "bbox": [
+        -39.4364,
+        3.2640000000000002,
+        7.0636,
+        -36.5636,
+        3.3840000000000003,
+        9.936399999999999
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_037",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_Downcomer_1",
+      "bbox": [
+        -37.27424,
+        1.8000000000000003,
+        7.77424,
+        -37.032320000000006,
+        3.2640000000000002,
+        8.62096
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_038",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "E-501_MEE_Evap_Tray_2",
+      "bbox": [
+        -39.4364,
+        8.144,
+        7.0636,
+        -36.5636,
+        8.264,
+        9.936399999999999
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_039",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_Downcomer_2",
+      "bbox": [
+        -38.967679999999994,
+        6.68,
+        7.77424,
+        -38.72576,
+        8.144,
+        8.62096
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_040",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "E-501_MEE_Evap_Tray_3",
+      "bbox": [
+        -39.4364,
+        13.024000000000001,
+        7.0636,
+        -36.5636,
+        13.144,
+        9.936399999999999
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_041",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_Downcomer_3",
+      "bbox": [
+        -37.27424,
+        11.56,
+        7.77424,
+        -37.032320000000006,
+        13.024000000000001,
+        8.62096
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_042",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "E-501_MEE_Evap_BottomPool",
+      "bbox": [
+        -39.42128,
+        1.92,
+        7.078720000000001,
+        -36.57872,
+        2.776,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_043",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_OvhdNozzle",
+      "bbox": [
+        -38.384,
+        14.65,
+        8.116,
+        -37.616,
+        15.600000000000001,
+        8.884
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_044",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_PSV_Inlet",
+      "bbox": [
+        -38.8208,
+        14.56,
+        8.1592,
+        -38.6192,
+        14.9184,
+        8.3608
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_045",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_PSV_InletFlange",
+      "bbox": [
+        -38.9216,
+        14.56,
+        8.0584,
+        -38.5184,
+        14.649600000000001,
+        8.461599999999999
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_046",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_PSV_InletFlange_Neck",
+      "bbox": [
+        -38.838944,
+        14.649600000000001,
+        8.141055999999999,
+        -38.601056,
+        14.721280000000002,
+        8.378944
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_047",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -38.56768,
+        14.552000000000001,
+        8.246,
+        -38.53968,
+        14.6576,
+        8.274
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_048",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -38.734,
+        14.552000000000001,
+        8.412320000000001,
+        -38.705999999999996,
+        14.6576,
+        8.44032
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_049",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -38.90032,
+        14.552000000000001,
+        8.246,
+        -38.872319999999995,
+        14.6576,
+        8.274
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_050",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -38.734,
+        14.552000000000001,
+        8.07968,
+        -38.705999999999996,
+        14.6576,
+        8.107679999999998
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_051",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "E-501_MEE_Evap_PSV_Body",
+      "bbox": [
+        -38.90144,
+        14.9184,
+        8.07856,
+        -38.53856,
+        15.3216,
+        8.44144
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_052",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "E-501_MEE_Evap_PSV_Bonnet",
+      "bbox": [
+        -38.86112,
+        15.3216,
+        8.118879999999999,
+        -38.57888,
+        15.814400000000001,
+        8.40112
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_053",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-501_MEE_Evap_PSV_Outlet",
+      "bbox": [
+        -38.72,
+        14.938559999999999,
+        8.1368,
+        -38.227199999999996,
+        15.18496,
+        8.3832
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_054",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -38.22,
+        2.98,
+        -0.5,
+        -37.78,
+        3.4200000000000004,
+        2.0
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_055",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -38.22,
+        2.98,
+        2.0,
+        -37.78,
+        3.4200000000000004,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_056",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -38.22,
+        3.2,
+        6.680000000000001,
+        -37.78,
+        6.5,
+        7.12
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_057",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -38.2816,
+        2.9184,
+        1.7184,
+        -37.7184,
+        3.4816000000000003,
+        2.2816
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_058",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -38.2816,
+        2.9184,
+        1.7184,
+        -37.7184,
+        3.4816000000000003,
+        2.2816
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_059",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -38.2816,
+        2.9184,
+        6.6184,
+        -37.7184,
+        3.4816000000000003,
+        7.1816
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_060",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -38.2816,
+        2.9184,
+        6.6184,
+        -37.7184,
+        3.4816000000000003,
+        7.1816
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_061",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -38.418,
+        2.782,
+        -0.5462,
+        -37.582,
+        3.6180000000000003,
+        -0.4538
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_062",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -37.6633,
+        3.188,
+        -0.5522,
+        -37.6393,
+        3.212,
+        -0.4478
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_063",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -37.837650000000004,
+        3.489983058299634,
+        -0.5522,
+        -37.81365,
+        3.513983058299634,
+        -0.4478
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_064",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -38.18635,
+        3.489983058299634,
+        -0.5522,
+        -38.162349999999996,
+        3.513983058299634,
+        -0.4478
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_065",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -38.3607,
+        3.188,
+        -0.5522,
+        -38.3367,
+        3.212,
+        -0.4478
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_066",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -38.18635,
+        2.8860169417003663,
+        -0.5522,
+        -38.162349999999996,
+        2.9100169417003663,
+        -0.4478
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_067",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -37.837650000000004,
+        2.8860169417003663,
+        -0.5522,
+        -37.81365,
+        2.9100169417003663,
+        -0.4478
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_068",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -38.418,
+        6.4076,
+        6.482,
+        -37.582,
+        6.5,
+        7.3180000000000005
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_069",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -38.2596,
+        6.33368,
+        6.6404000000000005,
+        -37.7404,
+        6.4076,
+        7.1596
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_070",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -37.6653,
+        6.3996,
+        6.886,
+        -37.637299999999996,
+        6.508,
+        6.914000000000001
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_071",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -37.839650000000006,
+        6.3996,
+        7.187983058299634,
+        -37.81165,
+        6.508,
+        7.215983058299634
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_072",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -38.18835,
+        6.3996,
+        7.187983058299634,
+        -38.160349999999994,
+        6.508,
+        7.215983058299634
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_073",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -38.362700000000004,
+        6.3996,
+        6.886,
+        -38.3347,
+        6.508,
+        6.914000000000001
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_074",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -38.18835,
+        6.3996,
+        6.584016941700367,
+        -38.160349999999994,
+        6.508,
+        6.612016941700367
+      ]
+    },
+    {
+      "body_name": "U200_SugarMi_Body_075",
+      "material": "Juice_To_Evap",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -37.839650000000006,
+        6.3996,
+        6.584016941700367,
+        -37.81165,
+        6.508,
+        6.612016941700367
+      ]
+    }
+  ]
+}

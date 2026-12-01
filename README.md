@@ -17,6 +17,7 @@ All drawings are designed in strict compliance with **ASME Boiler and Pressure V
 
 ## Table of Contents
 
+- [Full-Scale End-to-End SolidWorks 2025 Plants (1:1 Scale)](#full-scale-end-to-end-solidworks-2025-plants-11-scale)
 - [Project Portfolios](#project-portfolios)
   - [1. Packed-Bed Bromine Absorber – Mass Transfer and Process Safety Design](#1-packed-bed-bromine-absorber--mass-transfer-and-process-safety-design)
   - [2. Triple-Effect NaOH Evaporation Plant – Process Design and Equipment CAD](#2-triple-effect-naoh-evaporation-plant--process-design-and-equipment-cad)
@@ -31,6 +32,29 @@ All drawings are designed in strict compliance with **ASME Boiler and Pressure V
 - [Drawing Formats & Standards](#drawing-formats--standards)
 - [Licensing & Intellectual Property](#licensing--intellectual-property)
 - [Author & Academic Credits](#author--academic-credits)
+
+---
+
+## Full-Scale End-to-End SolidWorks 2025 Plants (1:1 Scale)
+
+- **Repository Location**: [`Full_Scale_Petrochemical_Plants/`](Full_Scale_Petrochemical_Plants/)
+- **Scale & Standards**: True `1:1` metric industrial scale (`1.75 m` operator reference, `5.0 m` plot grid), ASME BPVC Section VIII Div 1 vessels, ASME B16.5 flanges, TEMA heat exchangers, and ISA-5.1 instrumentation.
+- **Included CAD Formats (321 verified files)**:
+  - **Native SolidWorks 2025**: Complete & 180-deg Half-Cut assemblies (`.SLDASM`) + individual component parts (`.SLDPRT`) under `components/`.
+  - **Neutral Exchange CAD**: Precision B-Rep `.STEP` (AP214/AP203) for Complete and Half-Cut assemblies.
+  - **Interactive WebGL**: Compressed `.glb` binaries (Complete, Half-Cut, and per-component GLBs) + `plant_manifest.json` connectivity & stream metadata.
+  - **32 Pure-Vector PFDs**: ASME/ISA-5.1 SVG blueprints in [`Full_Scale_Petrochemical_Plants/32_ASME_ISA_PFDs/`](Full_Scale_Petrochemical_Plants/32_ASME_ISA_PFDs/).
+  - **Parametric Generation Engines**: [`scripts/build_ct2_end_to_end_solidworks_plants.py`](scripts/build_ct2_end_to_end_solidworks_plants.py), [`scripts/ct2_solidworks_plants_engine.py`](scripts/ct2_solidworks_plants_engine.py), and [`scripts/export_ct2_solidworks_parts.py`](scripts/export_ct2_solidworks_parts.py).
+
+| Plant Assembly | Major Process Units (1:1 Metric Scale) | Complete Exterior | 180-deg Half-Cut Section |
+| :--- | :--- | :---: | :---: |
+| **[Plant 01: Crude Refining Complex](Full_Scale_Petrochemical_Plants/CT2_Plant01_Crude_Refining_Complex/)** | Electrostatic Desalter, Lobo-Evans Box Still, `42 m` Atmospheric CDU + Side Strippers, Deep Vacuum VDU (`35 mmHg`), Naphtha Stabilizer Train | ![Plant 01 Complete](Full_Scale_Petrochemical_Plants/renders/Plant01_Complete.png) | ![Plant 01 Half-Cut](Full_Scale_Petrochemical_Plants/renders/Plant01_HalfCut.png) |
+| **[Plant 02: Heavy Oil Conversion](Full_Scale_Petrochemical_Plants/CT2_Plant02_HeavyOil_FCC_Coker_Sweetening/)** | FCC Riser-Regenerator (`525°C`/`710°C`), Coil/Soaker Visbreaker, Twin-Drum Delayed Coker (`64 m` derrick), Lube Oil Complex, Merox Sweetening | ![Plant 02 Complete](Full_Scale_Petrochemical_Plants/renders/Plant02_Complete.png) | ![Plant 02 Half-Cut](Full_Scale_Petrochemical_Plants/renders/Plant02_HalfCut.png) |
+| **[Plant 03: Reforming, HDS & Claus SRU](Full_Scale_Petrochemical_Plants/CT2_Plant03_Reforming_HDS_COShift_ClausSRU/)** | Naphtha HDS Guard Bed, 4-Stage CCR Platformer (`R1-R4`), Penex Isomerization, SMR + HTS/LTS CO Shift + PSA, 3-Stage Claus SRU + SCOT | ![Plant 03 Complete](Full_Scale_Petrochemical_Plants/renders/Plant03_Complete.png) | ![Plant 03 Half-Cut](Full_Scale_Petrochemical_Plants/renders/Plant03_HalfCut.png) |
+| **[Plant 04: Petrochemicals & Polyolefins](Full_Scale_Petrochemical_Plants/CT2_Plant04_Petrochemicals_Cracker_FT_Polymers/)** | Naphtha Steam Cracker (`850°C`) + TLE Quench Boiler, Sohio ACN Fluidized Bed, Cumene-Phenol Cleavage, Fischer-Tropsch SBCR, HDPE/LDPE/PP | ![Plant 04 Complete](Full_Scale_Petrochemical_Plants/renders/Plant04_Complete.png) | ![Plant 04 Half-Cut](Full_Scale_Petrochemical_Plants/renders/Plant04_HalfCut.png) |
+| **[Plant 05: BioRefinery, Soap & Leather](Full_Scale_Petrochemical_Plants/CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather/)** | 4-Roll Cane Sugar Mill + Quadruple-Effect Evaporator, Molasses Fermenter + Beer/Rectifier/3A Zeolite MSDU, Colgate-Emery Fat Splitter, Chrome Tanning Drum | ![Plant 05 Complete](Full_Scale_Petrochemical_Plants/renders/Plant05_Complete.png) | ![Plant 05 Half-Cut](Full_Scale_Petrochemical_Plants/renders/Plant05_HalfCut.png) |
+
+> **Interactive WebGL Twin**: Run the full 1:1 interactive browser studio (with Component Isolation, X-Ray, and Graphyfy Physics Labs) in **[SourishSenapati/VIRTUAL-PLANT](https://github.com/SourishSenapati/VIRTUAL-PLANT)** (`ct2_petrochemical_academy/`).
 
 ---
 

@@ -1,0 +1,1789 @@
+{
+  "unit_id": "U300_Visbreaker_Soaker_1_7",
+  "stem": "U300_Visbreaker_Soaker_1_7_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U300_Visbreaker_Soaker_1_7_HalfCut.glb",
+  "bodies": 136,
+  "vertices": 19352,
+  "faces": 16632,
+  "nodes": 116,
+  "bbox": [
+    -13.5,
+    0.0,
+    -5.75,
+    0.5091143250465393,
+    29.041200637817383,
+    10.515999794006348
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U300_Visbrea_Body_001",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-201_VB_Heater_Floor",
+      "bbox": [
+        -13.5,
+        0.0,
+        -5.75,
+        -5.5,
+        0.35,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_002",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-201_VB_Heater_Roof",
+      "bbox": [
+        -13.5,
+        11.65,
+        -5.75,
+        -5.5,
+        12.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_003",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-201_VB_Heater_BackWall",
+      "bbox": [
+        -13.5,
+        0.0,
+        -5.75,
+        -5.5,
+        12.0,
+        -5.4
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_004",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-201_VB_Heater_LeftWall",
+      "bbox": [
+        -13.5,
+        0.0,
+        -5.75,
+        -13.15,
+        12.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_005",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-201_VB_Heater_RightWall",
+      "bbox": [
+        -5.85,
+        0.0,
+        -5.75,
+        -5.5,
+        12.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_006",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-201_VB_Heater_CutL",
+      "bbox": [
+        -13.5,
+        0.0,
+        -3.1575,
+        -13.15,
+        12.0,
+        -2.8425
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-201_VB_Heater_CutR",
+      "bbox": [
+        -5.85,
+        0.0,
+        -3.1575,
+        -5.5,
+        12.0,
+        -2.8425
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_008",
+      "material": "SS304_SATIN",
+      "subtag": "VB_Coil_-1.6",
+      "bbox": [
+        -11.34,
+        1.5,
+        -3.84,
+        -10.86,
+        11.0,
+        -3.3600000000000003
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_009",
+      "material": "SS304_SATIN",
+      "subtag": "VB_Coil_+0.0",
+      "bbox": [
+        -9.74,
+        1.5,
+        -3.84,
+        -9.26,
+        11.0,
+        -3.3600000000000003
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_010",
+      "material": "SS304_SATIN",
+      "subtag": "VB_Coil_+1.6",
+      "bbox": [
+        -8.14,
+        1.5,
+        -3.84,
+        -7.66,
+        11.0,
+        -3.3600000000000003
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_011",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "D-201_Soaker_435C_Skirt",
+      "bbox": [
+        -3.068,
+        0.0,
+        -4.568,
+        0.06800000000000006,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_012",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "D-201_Soaker_435C_Skirt_CutEdgeR",
+      "bbox": [
+        -0.09199999999999986,
+        0.0,
+        -3.072,
+        0.06800000000000006,
+        2.5,
+        -2.928
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_013",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "D-201_Soaker_435C_Skirt_CutEdgeL",
+      "bbox": [
+        -3.068,
+        0.0,
+        -3.072,
+        -2.9080000000000004,
+        2.5,
+        -2.928
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_014",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_BaseRing",
+      "bbox": [
+        -3.2920000000000003,
+        0.05,
+        -4.792,
+        0.29200000000000026,
+        0.178,
+        -1.2079999999999997
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_015",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_BaseRing_Neck",
+      "bbox": [
+        -3.1992000000000003,
+        0.178,
+        -4.6992,
+        0.19920000000000004,
+        0.2804,
+        -1.3008
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_016",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_Shell",
+      "bbox": [
+        -3.1,
+        2.5,
+        -4.6,
+        0.10000000000000009,
+        16.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_017",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "D-201_Soaker_435C_Shell_CutEdgeR",
+      "bbox": [
+        0.01200000000000001,
+        2.5,
+        -3.0396,
+        0.10000000000000009,
+        16.5,
+        -2.9604
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_018",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "D-201_Soaker_435C_Shell_CutEdgeL",
+      "bbox": [
+        -3.1,
+        2.5,
+        -3.0396,
+        -3.012,
+        16.5,
+        -2.9604
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_019",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_TopHead_T1",
+      "bbox": [
+        -3.1,
+        16.5,
+        -4.6,
+        0.10000000000000009,
+        16.633333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_020",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_TopHead_T2",
+      "bbox": [
+        -3.0454813220625097,
+        16.633333333333333,
+        -4.54548132206251,
+        0.04548132206250943,
+        16.766666666666666,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_021",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_TopHead_T3",
+      "bbox": [
+        -2.8856406460551023,
+        16.766666666666666,
+        -4.385640646055102,
+        -0.11435935394489793,
+        16.9,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_022",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_TopHead_T4",
+      "bbox": [
+        -2.6313708498984765,
+        16.9,
+        -4.1313708498984765,
+        -0.36862915010152375,
+        17.033333333333335,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_023",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_TopHead_T5",
+      "bbox": [
+        -2.3000000000000003,
+        17.033333333333335,
+        -3.8000000000000003,
+        -0.6999999999999997,
+        17.166666666666668,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_024",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_TopHead_T6",
+      "bbox": [
+        -1.9141104721640332,
+        17.166666666666668,
+        -3.414110472164033,
+        -1.0858895278359668,
+        17.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_025",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_BotHead_T1",
+      "bbox": [
+        -3.1,
+        2.3666666666666667,
+        -4.6,
+        0.10000000000000009,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_026",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_BotHead_T2",
+      "bbox": [
+        -3.0454813220625097,
+        2.2333333333333334,
+        -4.54548132206251,
+        0.04548132206250943,
+        2.3666666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_027",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_BotHead_T3",
+      "bbox": [
+        -2.8856406460551023,
+        2.1,
+        -4.385640646055102,
+        -0.11435935394489793,
+        2.2333333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_028",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_BotHead_T4",
+      "bbox": [
+        -2.6313708498984765,
+        1.9666666666666668,
+        -4.1313708498984765,
+        -0.36862915010152375,
+        2.1,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_029",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_BotHead_T5",
+      "bbox": [
+        -2.3000000000000003,
+        1.8333333333333333,
+        -3.8000000000000003,
+        -0.6999999999999997,
+        1.9666666666666668,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_030",
+      "material": "INSULATION_CLAD_ALU",
+      "subtag": "D-201_Soaker_435C_BotHead_T6",
+      "bbox": [
+        -1.9141104721640332,
+        1.7,
+        -3.414110472164033,
+        -1.0858895278359668,
+        1.8333333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_031",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "D-201_Soaker_435C_Tray_1",
+      "bbox": [
+        -2.9364,
+        4.18,
+        -4.4364,
+        -0.0636000000000001,
+        4.3,
+        -1.5636
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_Downcomer_1",
+      "bbox": [
+        -0.7742399999999998,
+        3.1719999999999997,
+        -3.72576,
+        -0.5323199999999999,
+        4.18,
+        -2.87904
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_033",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "D-201_Soaker_435C_Tray_2",
+      "bbox": [
+        -2.9364,
+        6.98,
+        -4.4364,
+        -0.0636000000000001,
+        7.1000000000000005,
+        -1.5636
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_Downcomer_2",
+      "bbox": [
+        -2.4676800000000005,
+        5.972,
+        -3.72576,
+        -2.22576,
+        6.98,
+        -2.87904
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_035",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "D-201_Soaker_435C_Tray_3",
+      "bbox": [
+        -2.9364,
+        9.780000000000001,
+        -4.4364,
+        -0.0636000000000001,
+        9.9,
+        -1.5636
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_Downcomer_3",
+      "bbox": [
+        -0.7742399999999998,
+        8.772,
+        -3.72576,
+        -0.5323199999999999,
+        9.780000000000001,
+        -2.87904
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_037",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "D-201_Soaker_435C_Tray_4",
+      "bbox": [
+        -2.9364,
+        12.58,
+        -4.4364,
+        -0.0636000000000001,
+        12.7,
+        -1.5636
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_038",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_Downcomer_4",
+      "bbox": [
+        -2.4676800000000005,
+        11.572,
+        -3.72576,
+        -2.22576,
+        12.58,
+        -2.87904
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_039",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "D-201_Soaker_435C_Tray_5",
+      "bbox": [
+        -2.9364,
+        15.38,
+        -4.4364,
+        -0.0636000000000001,
+        15.5,
+        -1.5636
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_040",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_Downcomer_5",
+      "bbox": [
+        -0.7742399999999998,
+        14.372,
+        -3.72576,
+        -0.5323199999999999,
+        15.38,
+        -2.87904
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_041",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "D-201_Soaker_435C_BottomPool",
+      "bbox": [
+        -2.92128,
+        2.62,
+        -4.421279999999999,
+        -0.07872000000000012,
+        3.62,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_042",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_OvhdNozzle",
+      "bbox": [
+        -1.884,
+        17.150000000000002,
+        -3.384,
+        -1.116,
+        18.1,
+        -2.616
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_043",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_PSV_Inlet",
+      "bbox": [
+        -2.3208,
+        17.06,
+        -3.3408,
+        -2.1192,
+        17.4184,
+        -3.1392
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_044",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_PSV_InletFlange",
+      "bbox": [
+        -2.4216,
+        17.06,
+        -3.4416,
+        -2.0184,
+        17.1496,
+        -3.0384
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_045",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_PSV_InletFlange_Neck",
+      "bbox": [
+        -2.338944,
+        17.1496,
+        -3.358944,
+        -2.1010560000000003,
+        17.22128,
+        -3.1210560000000003
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_046",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -2.06768,
+        17.052,
+        -3.254,
+        -2.0396800000000006,
+        17.1576,
+        -3.2260000000000004
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_047",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -2.234,
+        17.052,
+        -3.08768,
+        -2.2060000000000004,
+        17.1576,
+        -3.0596800000000006
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_048",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -2.40032,
+        17.052,
+        -3.254,
+        -2.37232,
+        17.1576,
+        -3.2260000000000004
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_049",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -2.234,
+        17.052,
+        -3.42032,
+        -2.2060000000000004,
+        17.1576,
+        -3.3923200000000002
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_050",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "D-201_Soaker_435C_PSV_Body",
+      "bbox": [
+        -2.40144,
+        17.4184,
+        -3.42144,
+        -2.0385600000000004,
+        17.8216,
+        -3.0585600000000004
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_051",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "D-201_Soaker_435C_PSV_Bonnet",
+      "bbox": [
+        -2.36112,
+        17.8216,
+        -3.38112,
+        -2.0788800000000003,
+        18.3144,
+        -3.0988800000000003
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_052",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-201_Soaker_435C_PSV_Outlet",
+      "bbox": [
+        -2.22,
+        17.43856,
+        -3.3632000000000004,
+        -1.7272000000000003,
+        17.68496,
+        -3.1168
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_053",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-202_VB_Frac_Skirt",
+      "bbox": [
+        -3.2640000000000002,
+        0.0,
+        6.736,
+        0.264,
+        3.0,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_054",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-202_VB_Frac_Skirt_CutEdgeR",
+      "bbox": [
+        0.08400000000000007,
+        0.0,
+        8.419,
+        0.264,
+        3.0,
+        8.581
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_055",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-202_VB_Frac_Skirt_CutEdgeL",
+      "bbox": [
+        -3.2640000000000002,
+        0.0,
+        8.419,
+        -3.084,
+        3.0,
+        8.581
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_056",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_BaseRing",
+      "bbox": [
+        -3.5160000000000005,
+        0.05,
+        6.484,
+        0.5160000000000005,
+        0.194,
+        10.516
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_BaseRing_Neck",
+      "bbox": [
+        -3.4116,
+        0.194,
+        6.5884,
+        0.41159999999999997,
+        0.30920000000000003,
+        10.4116
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_058",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_Shell",
+      "bbox": [
+        -3.3,
+        3.0,
+        6.7,
+        0.30000000000000004,
+        27.0,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_059",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-202_VB_Frac_Shell_CutEdgeR",
+      "bbox": [
+        0.20100000000000007,
+        3.0,
+        8.45545,
+        0.30000000000000004,
+        27.0,
+        8.54455
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_060",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-202_VB_Frac_Shell_CutEdgeL",
+      "bbox": [
+        -3.3,
+        3.0,
+        8.45545,
+        -3.201,
+        27.0,
+        8.54455
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_061",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_TopHead_T1",
+      "bbox": [
+        -3.3,
+        27.0,
+        6.7,
+        0.30000000000000004,
+        27.15,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_062",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_TopHead_T2",
+      "bbox": [
+        -3.238666487320323,
+        27.15,
+        6.761333512679677,
+        0.23866648732032303,
+        27.3,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_063",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_TopHead_T3",
+      "bbox": [
+        -3.05884572681199,
+        27.3,
+        6.94115427318801,
+        0.05884572681198974,
+        27.45,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_064",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_TopHead_T4",
+      "bbox": [
+        -2.7727922061357857,
+        27.45,
+        7.227207793864214,
+        -0.2272077938642143,
+        27.6,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_065",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_TopHead_T5",
+      "bbox": [
+        -2.4000000000000004,
+        27.6,
+        7.6,
+        -0.5999999999999998,
+        27.75,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_066",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_TopHead_T6",
+      "bbox": [
+        -1.9658742811845373,
+        27.75,
+        8.034125718815464,
+        -1.0341257188154627,
+        27.9,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_067",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_BotHead_T1",
+      "bbox": [
+        -3.3,
+        2.85,
+        6.7,
+        0.30000000000000004,
+        3.0,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_068",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_BotHead_T2",
+      "bbox": [
+        -3.238666487320323,
+        2.7,
+        6.761333512679677,
+        0.23866648732032303,
+        2.85,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_069",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_BotHead_T3",
+      "bbox": [
+        -3.05884572681199,
+        2.55,
+        6.94115427318801,
+        0.05884572681198974,
+        2.7,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_070",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_BotHead_T4",
+      "bbox": [
+        -2.7727922061357857,
+        2.4,
+        7.227207793864214,
+        -0.2272077938642143,
+        2.55,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_071",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_BotHead_T5",
+      "bbox": [
+        -2.4000000000000004,
+        2.25,
+        7.6,
+        -0.5999999999999998,
+        2.4,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_072",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-202_VB_Frac_BotHead_T6",
+      "bbox": [
+        -1.9658742811845373,
+        2.1,
+        8.034125718815464,
+        -1.0341257188154627,
+        2.25,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_073",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-202_VB_Frac_Tray_1",
+      "bbox": [
+        -3.1159499999999998,
+        5.88,
+        6.88405,
+        0.11595,
+        6.072,
+        10.11595
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_074",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_Downcomer_1",
+      "bbox": [
+        -0.6835199999999999,
+        4.645714285714286,
+        7.68352,
+        -0.41135999999999995,
+        5.88,
+        8.63608
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_075",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-202_VB_Frac_Tray_2",
+      "bbox": [
+        -3.1159499999999998,
+        9.08,
+        6.88405,
+        0.11595,
+        9.272,
+        10.11595
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_076",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_Downcomer_2",
+      "bbox": [
+        -2.5886400000000003,
+        7.845714285714285,
+        7.68352,
+        -2.31648,
+        9.08,
+        8.63608
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_077",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-202_VB_Frac_Tray_3",
+      "bbox": [
+        -3.1159499999999998,
+        12.280000000000001,
+        6.88405,
+        0.11595,
+        12.472000000000001,
+        10.11595
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_078",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_Downcomer_3",
+      "bbox": [
+        -0.6835199999999999,
+        11.045714285714286,
+        7.68352,
+        -0.41135999999999995,
+        12.280000000000001,
+        8.63608
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_079",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-202_VB_Frac_Tray_4",
+      "bbox": [
+        -3.1159499999999998,
+        15.48,
+        6.88405,
+        0.11595,
+        15.672,
+        10.11595
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_080",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_Downcomer_4",
+      "bbox": [
+        -2.5886400000000003,
+        14.245714285714286,
+        7.68352,
+        -2.31648,
+        15.48,
+        8.63608
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_081",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-202_VB_Frac_Tray_5",
+      "bbox": [
+        -3.1159499999999998,
+        18.68,
+        6.88405,
+        0.11595,
+        18.872,
+        10.11595
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_082",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_Downcomer_5",
+      "bbox": [
+        -0.6835199999999999,
+        17.445714285714285,
+        7.68352,
+        -0.41135999999999995,
+        18.68,
+        8.63608
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_083",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-202_VB_Frac_Tray_6",
+      "bbox": [
+        -3.1159499999999998,
+        21.880000000000003,
+        6.88405,
+        0.11595,
+        22.072000000000003,
+        10.11595
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_084",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_Downcomer_6",
+      "bbox": [
+        -2.5886400000000003,
+        20.645714285714288,
+        7.68352,
+        -2.31648,
+        21.880000000000003,
+        8.63608
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_085",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-202_VB_Frac_Tray_7",
+      "bbox": [
+        -3.1159499999999998,
+        25.080000000000002,
+        6.88405,
+        0.11595,
+        25.272000000000002,
+        10.11595
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_086",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_Downcomer_7",
+      "bbox": [
+        -0.6835199999999999,
+        23.845714285714287,
+        7.68352,
+        -0.41135999999999995,
+        25.080000000000002,
+        8.63608
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_087",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "T-202_VB_Frac_BottomPool",
+      "bbox": [
+        -3.09894,
+        3.12,
+        6.90106,
+        0.09894000000000003,
+        4.92,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_088",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_OvhdNozzle",
+      "bbox": [
+        -1.932,
+        27.75,
+        8.068,
+        -1.068,
+        28.709999999999997,
+        8.932
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_089",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_PSV_Inlet",
+      "bbox": [
+        -2.4234,
+        27.63,
+        8.1166,
+        -2.1966,
+        28.0332,
+        8.3434
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_090",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_PSV_InletFlange",
+      "bbox": [
+        -2.5368,
+        27.63,
+        8.0032,
+        -2.0832,
+        27.7308,
+        8.456800000000001
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_091",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_PSV_InletFlange_Neck",
+      "bbox": [
+        -2.443812,
+        27.7308,
+        8.096188,
+        -2.1761880000000002,
+        27.811439999999997,
+        8.363812000000001
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_092",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -2.1368899999999997,
+        27.622,
+        8.216000000000001,
+        -2.10889,
+        27.738799999999998,
+        8.244
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_093",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -2.324,
+        27.622,
+        8.403110000000002,
+        -2.2960000000000003,
+        27.738799999999998,
+        8.43111
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_094",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -2.51111,
+        27.622,
+        8.216000000000001,
+        -2.4831100000000004,
+        27.738799999999998,
+        8.244
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_095",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -2.324,
+        27.622,
+        8.02889,
+        -2.2960000000000003,
+        27.738799999999998,
+        8.05689
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_096",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-202_VB_Frac_PSV_Body",
+      "bbox": [
+        -2.51412,
+        28.0332,
+        8.02588,
+        -2.10588,
+        28.4868,
+        8.43412
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_097",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-202_VB_Frac_PSV_Bonnet",
+      "bbox": [
+        -2.46876,
+        28.4868,
+        8.071240000000001,
+        -2.15124,
+        29.0412,
+        8.38876
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_098",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-202_VB_Frac_PSV_Outlet",
+      "bbox": [
+        -2.31,
+        28.05588,
+        8.0914,
+        -1.7556,
+        28.33308,
+        8.3686
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_099",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -5.5,
+        8.22,
+        -3.2800000000000002,
+        -3.1,
+        8.78,
+        -2.7199999999999998
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_100",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -5.5588,
+        7.968,
+        -3.532,
+        -5.4412,
+        9.032,
+        -2.468
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_101",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -5.5648,
+        8.488,
+        -2.5682,
+        -5.4352,
+        8.512,
+        -2.5442
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_102",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -5.5648,
+        8.872342074199533,
+        -2.7901,
+        -5.4352,
+        8.896342074199534,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_103",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -5.5648,
+        8.872342074199533,
+        -3.2338999999999998,
+        -5.4352,
+        8.896342074199534,
+        -3.2098999999999998
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_104",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -5.5648,
+        8.488,
+        -3.4558,
+        -5.4352,
+        8.512,
+        -3.4318
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_105",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -5.5648,
+        8.103657925800466,
+        -3.2339,
+        -5.4352,
+        8.127657925800467,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_106",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -5.5648,
+        8.103657925800466,
+        -2.7901,
+        -5.4352,
+        8.127657925800467,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_107",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -3.1588000000000003,
+        7.968,
+        -3.532,
+        -3.0412,
+        9.032,
+        -2.468
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_108",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -3.1648,
+        8.488,
+        -2.5682,
+        -3.0352,
+        8.512,
+        -2.5442
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_109",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -3.1648,
+        8.872342074199533,
+        -2.7901,
+        -3.0352,
+        8.896342074199534,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_110",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -3.1648,
+        8.872342074199533,
+        -3.2338999999999998,
+        -3.0352,
+        8.896342074199534,
+        -3.2098999999999998
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_111",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -3.1648,
+        8.488,
+        -3.4558,
+        -3.0352,
+        8.512,
+        -3.4318
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_112",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -3.1648,
+        8.103657925800466,
+        -3.2339,
+        -3.0352,
+        8.127657925800467,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_113",
+      "material": "VB_Coil_To_Soaker",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -3.1648,
+        8.103657925800466,
+        -2.7901,
+        -3.0352,
+        8.127657925800467,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_114",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -1.76,
+        18.1,
+        -3.26,
+        -1.24,
+        18.2,
+        -2.74
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_115",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -1.76,
+        17.939999999999998,
+        -3.0,
+        -1.24,
+        18.46,
+        6.7
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_116",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -1.76,
+        16.0,
+        6.44,
+        -1.24,
+        18.2,
+        6.96
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_117",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -1.8328,
+        17.8672,
+        -3.3328,
+        -1.1672,
+        18.532799999999998,
+        -2.6672
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_118",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -1.8328,
+        17.8672,
+        -3.3328,
+        -1.1672,
+        18.532799999999998,
+        -2.6672
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_119",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -1.8328,
+        17.8672,
+        6.3672,
+        -1.1672,
+        18.532799999999998,
+        7.0328
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_120",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -1.8328,
+        17.8672,
+        6.3672,
+        -1.1672,
+        18.532799999999998,
+        7.0328
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_121",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -1.994,
+        18.1,
+        -3.4939999999999998,
+        -1.006,
+        18.209200000000003,
+        -2.5060000000000002
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_122",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -1.8068,
+        18.209200000000003,
+        -3.3068,
+        -1.1932,
+        18.296560000000003,
+        -2.6932
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_123",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -1.1018999999999999,
+        18.092000000000002,
+        -3.014,
+        -1.0738999999999999,
+        18.217200000000002,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_124",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -1.30795,
+        18.092000000000002,
+        -2.6571109311004326,
+        -1.27995,
+        18.217200000000002,
+        -2.629110931100433
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_125",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -1.7200499999999999,
+        18.092000000000002,
+        -2.6571109311004326,
+        -1.6920499999999998,
+        18.217200000000002,
+        -2.629110931100433
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_126",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -1.9261000000000001,
+        18.092000000000002,
+        -3.014,
+        -1.8981000000000001,
+        18.217200000000002,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_127",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -1.7200500000000003,
+        18.092000000000002,
+        -3.370889068899567,
+        -1.6920500000000003,
+        18.217200000000002,
+        -3.3428890688995674
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_128",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -1.30795,
+        18.092000000000002,
+        -3.370889068899567,
+        -1.27995,
+        18.217200000000002,
+        -3.3428890688995674
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_129",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -1.994,
+        16.0,
+        6.206,
+        -1.006,
+        16.1092,
+        7.194
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_130",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -1.8068,
+        16.1092,
+        6.3932,
+        -1.1932,
+        16.19656,
+        7.0068
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_131",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -1.1018999999999999,
+        15.992,
+        6.686,
+        -1.0738999999999999,
+        16.1172,
+        6.714
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_132",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -1.30795,
+        15.992,
+        7.042889068899567,
+        -1.27995,
+        16.1172,
+        7.070889068899567
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_133",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -1.7200499999999999,
+        15.992,
+        7.042889068899568,
+        -1.6920499999999998,
+        16.1172,
+        7.070889068899568
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_134",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -1.9261000000000001,
+        15.992,
+        6.686,
+        -1.8981000000000001,
+        16.1172,
+        6.714
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_135",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -1.7200500000000003,
+        15.992,
+        6.329110931100433,
+        -1.6920500000000003,
+        16.1172,
+        6.357110931100434
+      ]
+    },
+    {
+      "body_name": "U300_Visbrea_Body_136",
+      "material": "Soaker_To_VBFrac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -1.30795,
+        15.992,
+        6.329110931100433,
+        -1.27995,
+        16.1172,
+        6.357110931100434
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2179 @@
+{
+  "unit_id": "U200_FCC_Riser_Regen",
+  "stem": "U200_FCC_Riser_Regen_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U200_FCC_Riser_Regen_HalfCut.glb",
+  "bodies": 166,
+  "vertices": 25644,
+  "faces": 21964,
+  "nodes": 131,
+  "bbox": [
+    -44.25,
+    0.0,
+    -8.880000114440918,
+    -16.148000717163086,
+    41.07600021362305,
+    3.0759999752044678
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U200_FCC_Ris_Body_001",
+      "material": "SS304_SATIN",
+      "subtag": "R-201_Riser",
+      "bbox": [
+        -41.22,
+        1.5,
+        -3.7199999999999998,
+        -39.78,
+        34.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_002",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-201_Riser_CutEdgeR",
+      "bbox": [
+        -39.92,
+        1.5,
+        -3.063,
+        -39.78,
+        34.0,
+        -2.937
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_003",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-201_Riser_CutEdgeL",
+      "bbox": [
+        -41.22,
+        1.5,
+        -3.063,
+        -41.08,
+        34.0,
+        -2.937
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_004",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_Disengager",
+      "bbox": [
+        -44.25,
+        24.0,
+        -6.75,
+        -36.75,
+        35.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_005",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-201_Disengager_CutEdgeR",
+      "bbox": [
+        -36.95,
+        24.0,
+        -3.09,
+        -36.75,
+        35.5,
+        -2.91
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_006",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-201_Disengager_CutEdgeL",
+      "bbox": [
+        -44.25,
+        24.0,
+        -3.09,
+        -44.05,
+        35.5,
+        -2.91
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_007",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_TopHead_T1",
+      "bbox": [
+        -44.25,
+        35.5,
+        -6.75,
+        -36.75,
+        35.8125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_008",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_TopHead_T2",
+      "bbox": [
+        -44.122221848584005,
+        35.8125,
+        -6.622221848584006,
+        -36.877778151415995,
+        36.125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_009",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_TopHead_T3",
+      "bbox": [
+        -43.747595264191645,
+        36.125,
+        -6.247595264191645,
+        -37.252404735808355,
+        36.4375,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_010",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_TopHead_T4",
+      "bbox": [
+        -43.15165042944955,
+        36.4375,
+        -5.651650429449553,
+        -37.84834957055045,
+        36.75,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_011",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_TopHead_T5",
+      "bbox": [
+        -42.375,
+        36.75,
+        -4.875,
+        -38.625,
+        37.0625,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_012",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_TopHead_T6",
+      "bbox": [
+        -41.47057141913445,
+        37.0625,
+        -3.970571419134453,
+        -39.52942858086555,
+        37.375,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_013",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_BotHead_T1",
+      "bbox": [
+        -44.25,
+        23.6875,
+        -6.75,
+        -36.75,
+        24.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_014",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_BotHead_T2",
+      "bbox": [
+        -44.122221848584005,
+        23.375,
+        -6.622221848584006,
+        -36.877778151415995,
+        23.6875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_015",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_BotHead_T3",
+      "bbox": [
+        -43.747595264191645,
+        23.0625,
+        -6.247595264191645,
+        -37.252404735808355,
+        23.375,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_016",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_BotHead_T4",
+      "bbox": [
+        -43.15165042944955,
+        22.75,
+        -5.651650429449553,
+        -37.84834957055045,
+        23.0625,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_017",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_BotHead_T5",
+      "bbox": [
+        -42.375,
+        22.4375,
+        -4.875,
+        -38.625,
+        22.75,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_018",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-201_BotHead_T6",
+      "bbox": [
+        -41.47057141913445,
+        22.125,
+        -3.970571419134453,
+        -39.52942858086555,
+        22.4375,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_019",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "FCC_Cyclone_1",
+      "bbox": [
+        -42.550000000000004,
+        27.0,
+        -4.45,
+        -40.85,
+        34.5,
+        -2.75
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_020",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "FCC_Cyclone_2",
+      "bbox": [
+        -40.15,
+        27.0,
+        -4.45,
+        -38.449999999999996,
+        34.5,
+        -2.75
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_021",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-201_OvhdNozzle",
+      "bbox": [
+        -40.9,
+        37.3,
+        -3.4,
+        -40.1,
+        38.6,
+        -2.6
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_022",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-202_Regenerator_Skirt",
+      "bbox": [
+        -34.144999999999996,
+        0.0,
+        -8.145,
+        -23.855,
+        4.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_023",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-202_Regenerator_Skirt_CutEdgeR",
+      "bbox": [
+        -24.38,
+        0.0,
+        -3.2362499999999996,
+        -23.855,
+        4.5,
+        -2.7637500000000004
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_024",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-202_Regenerator_Skirt_CutEdgeL",
+      "bbox": [
+        -34.144999999999996,
+        0.0,
+        -3.2362499999999996,
+        -33.62,
+        4.5,
+        -2.7637500000000004
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_025",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_BaseRing",
+      "bbox": [
+        -34.88,
+        0.05,
+        -8.88,
+        -23.119999999999997,
+        0.47,
+        2.880000000000001
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_026",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_BaseRing_Neck",
+      "bbox": [
+        -34.5755,
+        0.47,
+        -8.5755,
+        -23.424500000000002,
+        0.806,
+        2.5755
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_027",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_Shell",
+      "bbox": [
+        -34.25,
+        4.5,
+        -8.25,
+        -23.75,
+        22.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_028",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-202_Regenerator_Shell_CutEdgeR",
+      "bbox": [
+        -24.03875,
+        4.5,
+        -3.1299375,
+        -23.75,
+        22.5,
+        -2.8700625
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_029",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-202_Regenerator_Shell_CutEdgeL",
+      "bbox": [
+        -34.25,
+        4.5,
+        -3.1299375,
+        -33.96125,
+        22.5,
+        -2.8700625
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_030",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_TopHead_T1",
+      "bbox": [
+        -34.25,
+        22.5,
+        -8.25,
+        -23.75,
+        22.9375,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_031",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_TopHead_T2",
+      "bbox": [
+        -34.07111058801761,
+        22.9375,
+        -8.071110588017609,
+        -23.92888941198239,
+        23.375,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_032",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_TopHead_T3",
+      "bbox": [
+        -33.5466333698683,
+        23.375,
+        -7.546633369868303,
+        -24.453366630131697,
+        23.8125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_033",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_TopHead_T4",
+      "bbox": [
+        -32.712310601229376,
+        23.8125,
+        -6.712310601229374,
+        -25.287689398770624,
+        24.25,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_034",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_TopHead_T5",
+      "bbox": [
+        -31.625,
+        24.25,
+        -5.625,
+        -26.375,
+        24.6875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_035",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_TopHead_T6",
+      "bbox": [
+        -30.358799986788235,
+        24.6875,
+        -4.358799986788234,
+        -27.641200013211765,
+        25.125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_036",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_BotHead_T1",
+      "bbox": [
+        -34.25,
+        4.0625,
+        -8.25,
+        -23.75,
+        4.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_037",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_BotHead_T2",
+      "bbox": [
+        -34.07111058801761,
+        3.625,
+        -8.071110588017609,
+        -23.92888941198239,
+        4.0625,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_038",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_BotHead_T3",
+      "bbox": [
+        -33.5466333698683,
+        3.1875,
+        -7.546633369868303,
+        -24.453366630131697,
+        3.625,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_039",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_BotHead_T4",
+      "bbox": [
+        -32.712310601229376,
+        2.75,
+        -6.712310601229374,
+        -25.287689398770624,
+        3.1875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_040",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_BotHead_T5",
+      "bbox": [
+        -31.625,
+        2.3125,
+        -5.625,
+        -26.375,
+        2.75,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_041",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "R-202_Regenerator_BotHead_T6",
+      "bbox": [
+        -30.358799986788235,
+        1.875,
+        -4.358799986788234,
+        -27.641200013211765,
+        2.3125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_042",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_OvhdNozzle",
+      "bbox": [
+        -29.45,
+        24.975,
+        -3.45,
+        -28.55,
+        27.4875,
+        -2.55
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_043",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_PSV_Inlet",
+      "bbox": [
+        -31.5065,
+        24.3375,
+        -3.9315,
+        -31.218500000000002,
+        24.8495,
+        -3.6435
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_044",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_PSV_InletFlange",
+      "bbox": [
+        -31.6505,
+        24.3375,
+        -4.0755,
+        -31.0745,
+        24.4655,
+        -3.4995000000000003
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_045",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_PSV_InletFlange_Neck",
+      "bbox": [
+        -31.532420000000002,
+        24.4655,
+        -3.95742,
+        -31.19258,
+        24.567899999999998,
+        -3.6175800000000002
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_046",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -31.1389,
+        24.3295,
+        -3.8015,
+        -31.1109,
+        24.473499999999998,
+        -3.7735000000000003
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_047",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -31.3765,
+        24.3295,
+        -3.5639,
+        -31.3485,
+        24.473499999999998,
+        -3.5359000000000003
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_048",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -31.6141,
+        24.3295,
+        -3.8015,
+        -31.586100000000002,
+        24.473499999999998,
+        -3.7735000000000003
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_049",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -31.3765,
+        24.3295,
+        -4.0391,
+        -31.3485,
+        24.473499999999998,
+        -4.0111
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_050",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-202_Regenerator_PSV_Body",
+      "bbox": [
+        -31.6217,
+        24.8495,
+        -4.0467,
+        -31.1033,
+        25.4255,
+        -3.5283
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_051",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-202_Regenerator_PSV_Bonnet",
+      "bbox": [
+        -31.5641,
+        25.4255,
+        -3.9891,
+        -31.1609,
+        26.1295,
+        -3.5859
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_052",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-202_Regenerator_PSV_Outlet",
+      "bbox": [
+        -31.3625,
+        24.8783,
+        -3.9635000000000002,
+        -30.6585,
+        25.230299999999996,
+        -3.6115
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_053",
+      "material": "CATALYST_ZEOLITE_TAN",
+      "subtag": "Fluid_Zeolite_Bed",
+      "bbox": [
+        -33.75,
+        5.5,
+        -7.75,
+        -24.25,
+        14.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_054",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-201_FCC_Frac_Skirt",
+      "bbox": [
+        -20.558,
+        0.0,
+        -5.058,
+        -16.442,
+        3.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_055",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-201_FCC_Frac_Skirt_CutEdgeR",
+      "bbox": [
+        -16.652,
+        0.0,
+        -3.0945,
+        -16.442,
+        3.5,
+        -2.9055
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_056",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-201_FCC_Frac_Skirt_CutEdgeL",
+      "bbox": [
+        -20.558,
+        0.0,
+        -3.0945,
+        -20.348,
+        3.5,
+        -2.9055
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_BaseRing",
+      "bbox": [
+        -20.852,
+        0.05,
+        -5.352,
+        -16.148,
+        0.21800000000000003,
+        -0.6479999999999997
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_058",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_BaseRing_Neck",
+      "bbox": [
+        -20.7302,
+        0.21800000000000003,
+        -5.2302,
+        -16.2698,
+        0.35240000000000005,
+        -0.7698
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_059",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_Shell",
+      "bbox": [
+        -20.6,
+        3.5,
+        -5.1,
+        -16.4,
+        35.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_060",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-201_FCC_Frac_Shell_CutEdgeR",
+      "bbox": [
+        -16.5155,
+        3.5,
+        -3.051975,
+        -16.4,
+        35.0,
+        -2.948025
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_061",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-201_FCC_Frac_Shell_CutEdgeL",
+      "bbox": [
+        -20.6,
+        3.5,
+        -3.051975,
+        -20.4845,
+        35.0,
+        -2.948025
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_062",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_TopHead_T1",
+      "bbox": [
+        -20.6,
+        35.0,
+        -5.1,
+        -16.4,
+        35.175,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_063",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_TopHead_T2",
+      "bbox": [
+        -20.528444235207044,
+        35.175,
+        -5.0284442352070435,
+        -16.471555764792956,
+        35.35,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_064",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_TopHead_T3",
+      "bbox": [
+        -20.318653347947322,
+        35.35,
+        -4.818653347947321,
+        -16.681346652052678,
+        35.525,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_065",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_TopHead_T4",
+      "bbox": [
+        -19.98492424049175,
+        35.525,
+        -4.48492424049175,
+        -17.01507575950825,
+        35.7,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_066",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_TopHead_T5",
+      "bbox": [
+        -19.55,
+        35.7,
+        -4.050000000000001,
+        -17.45,
+        35.875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_067",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_TopHead_T6",
+      "bbox": [
+        -19.043519994715293,
+        35.875,
+        -3.5435199947152936,
+        -17.956480005284707,
+        36.05,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_068",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_BotHead_T1",
+      "bbox": [
+        -20.6,
+        3.325,
+        -5.1,
+        -16.4,
+        3.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_069",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_BotHead_T2",
+      "bbox": [
+        -20.528444235207044,
+        3.15,
+        -5.0284442352070435,
+        -16.471555764792956,
+        3.325,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_070",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_BotHead_T3",
+      "bbox": [
+        -20.318653347947322,
+        2.975,
+        -4.818653347947321,
+        -16.681346652052678,
+        3.15,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_071",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_BotHead_T4",
+      "bbox": [
+        -19.98492424049175,
+        2.8,
+        -4.48492424049175,
+        -17.01507575950825,
+        2.975,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_072",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_BotHead_T5",
+      "bbox": [
+        -19.55,
+        2.625,
+        -4.050000000000001,
+        -17.45,
+        2.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_073",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-201_FCC_Frac_BotHead_T6",
+      "bbox": [
+        -19.043519994715293,
+        2.45,
+        -3.5435199947152936,
+        -17.956480005284707,
+        2.625,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_074",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-201_FCC_Frac_Tray_1",
+      "bbox": [
+        -20.385275,
+        7.279999999999999,
+        -4.885275,
+        -16.614725,
+        7.531999999999999,
+        -1.114725
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_075",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_Downcomer_1",
+      "bbox": [
+        -17.54744,
+        6.02,
+        -3.95256,
+        -17.22992,
+        7.279999999999999,
+        -2.84124
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_076",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-201_FCC_Frac_Tray_2",
+      "bbox": [
+        -20.385275,
+        10.43,
+        -4.885275,
+        -16.614725,
+        10.682,
+        -1.114725
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_077",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_Downcomer_2",
+      "bbox": [
+        -19.77008,
+        9.17,
+        -3.95256,
+        -19.45256,
+        10.43,
+        -2.84124
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_078",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-201_FCC_Frac_Tray_3",
+      "bbox": [
+        -20.385275,
+        13.58,
+        -4.885275,
+        -16.614725,
+        13.832,
+        -1.114725
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_079",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_Downcomer_3",
+      "bbox": [
+        -17.54744,
+        12.32,
+        -3.95256,
+        -17.22992,
+        13.58,
+        -2.84124
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_080",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-201_FCC_Frac_Tray_4",
+      "bbox": [
+        -20.385275,
+        16.73,
+        -4.885275,
+        -16.614725,
+        16.982,
+        -1.114725
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_081",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_Downcomer_4",
+      "bbox": [
+        -19.77008,
+        15.47,
+        -3.95256,
+        -19.45256,
+        16.73,
+        -2.84124
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_082",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-201_FCC_Frac_Tray_5",
+      "bbox": [
+        -20.385275,
+        19.880000000000003,
+        -4.885275,
+        -16.614725,
+        20.132,
+        -1.114725
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_083",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_Downcomer_5",
+      "bbox": [
+        -17.54744,
+        18.62,
+        -3.95256,
+        -17.22992,
+        19.880000000000003,
+        -2.84124
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_084",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-201_FCC_Frac_Tray_6",
+      "bbox": [
+        -20.385275,
+        23.03,
+        -4.885275,
+        -16.614725,
+        23.282,
+        -1.114725
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_085",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_Downcomer_6",
+      "bbox": [
+        -19.77008,
+        21.77,
+        -3.95256,
+        -19.45256,
+        23.03,
+        -2.84124
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_086",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-201_FCC_Frac_Tray_7",
+      "bbox": [
+        -20.385275,
+        26.18,
+        -4.885275,
+        -16.614725,
+        26.432,
+        -1.114725
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_087",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_Downcomer_7",
+      "bbox": [
+        -17.54744,
+        24.919999999999998,
+        -3.95256,
+        -17.22992,
+        26.18,
+        -2.84124
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_088",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-201_FCC_Frac_Tray_8",
+      "bbox": [
+        -20.385275,
+        29.330000000000005,
+        -4.885275,
+        -16.614725,
+        29.582000000000004,
+        -1.114725
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_089",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_Downcomer_8",
+      "bbox": [
+        -19.77008,
+        28.070000000000004,
+        -3.95256,
+        -19.45256,
+        29.330000000000005,
+        -2.84124
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_090",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-201_FCC_Frac_Tray_9",
+      "bbox": [
+        -20.385275,
+        32.480000000000004,
+        -4.885275,
+        -16.614725,
+        32.732000000000006,
+        -1.114725
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_091",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_Downcomer_9",
+      "bbox": [
+        -17.54744,
+        31.220000000000002,
+        -3.95256,
+        -17.22992,
+        32.480000000000004,
+        -2.84124
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_092",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "T-201_FCC_Frac_BottomPool",
+      "bbox": [
+        -20.36543,
+        3.62,
+        -4.86543,
+        -16.63457,
+        6.02,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_093",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_OvhdNozzle",
+      "bbox": [
+        -18.95,
+        35.9,
+        -3.45,
+        -18.05,
+        36.995,
+        -2.55
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_094",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_PSV_Inlet",
+      "bbox": [
+        -19.5773,
+        35.735,
+        -3.4473,
+        -19.3127,
+        36.2054,
+        -3.1827
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_095",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_PSV_InletFlange",
+      "bbox": [
+        -19.709600000000002,
+        35.735,
+        -3.5796,
+        -19.1804,
+        35.8526,
+        -3.0504
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_096",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_PSV_InletFlange_Neck",
+      "bbox": [
+        -19.601114,
+        35.8526,
+        -3.471114,
+        -19.288886,
+        35.94668,
+        -3.158886
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_097",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -19.240705,
+        35.727,
+        -3.3289999999999997,
+        -19.212705,
+        35.860600000000005,
+        -3.301
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_098",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -19.459,
+        35.727,
+        -3.110705,
+        -19.431,
+        35.860600000000005,
+        -3.0827050000000003
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_099",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -19.677295,
+        35.727,
+        -3.3289999999999997,
+        -19.649295000000002,
+        35.860600000000005,
+        -3.301
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_100",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -19.459,
+        35.727,
+        -3.5472949999999996,
+        -19.431,
+        35.860600000000005,
+        -3.519295
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_101",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-201_FCC_Frac_PSV_Body",
+      "bbox": [
+        -19.68314,
+        36.2054,
+        -3.55314,
+        -19.20686,
+        36.7346,
+        -3.07686
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_102",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-201_FCC_Frac_PSV_Bonnet",
+      "bbox": [
+        -19.63022,
+        36.7346,
+        -3.50022,
+        -19.25978,
+        37.3814,
+        -3.12978
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_103",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-201_FCC_Frac_PSV_Outlet",
+      "bbox": [
+        -19.445,
+        36.23186,
+        -3.4767,
+        -18.7982,
+        36.555260000000004,
+        -3.1532999999999998
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_104",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -36.85,
+        23.95,
+        -3.55,
+        -34.15,
+        25.05,
+        -2.45
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_105",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -36.9655,
+        23.455,
+        -4.045,
+        -36.734500000000004,
+        25.545,
+        -1.955
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_106",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -36.9715,
+        24.488,
+        -2.14025,
+        -36.728500000000004,
+        24.512,
+        -2.11625
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_107",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -36.9715,
+        25.242957645749083,
+        -2.5761249999999998,
+        -36.728500000000004,
+        25.266957645749084,
+        -2.5521249999999998
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_108",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -36.9715,
+        25.242957645749083,
+        -3.447875,
+        -36.728500000000004,
+        25.266957645749084,
+        -3.423875
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_109",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -36.9715,
+        24.488,
+        -3.88375,
+        -36.728500000000004,
+        24.512,
+        -3.85975
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_110",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -36.9715,
+        23.733042354250916,
+        -3.4478750000000002,
+        -36.728500000000004,
+        23.757042354250917,
+        -3.4238750000000002
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_111",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -36.9715,
+        23.733042354250916,
+        -2.5761249999999998,
+        -36.728500000000004,
+        23.757042354250917,
+        -2.5521249999999998
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_112",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -34.265499999999996,
+        23.455,
+        -4.045,
+        -34.0345,
+        25.545,
+        -1.955
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_113",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -34.271499999999996,
+        24.488,
+        -2.14025,
+        -34.0285,
+        24.512,
+        -2.11625
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_114",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -34.271499999999996,
+        25.242957645749083,
+        -2.5761249999999998,
+        -34.0285,
+        25.266957645749084,
+        -2.5521249999999998
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_115",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -34.271499999999996,
+        25.242957645749083,
+        -3.447875,
+        -34.0285,
+        25.266957645749084,
+        -3.423875
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_116",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -34.271499999999996,
+        24.488,
+        -3.88375,
+        -34.0285,
+        24.512,
+        -3.85975
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_117",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -34.271499999999996,
+        23.733042354250916,
+        -3.4478750000000002,
+        -34.0285,
+        23.757042354250917,
+        -3.4238750000000002
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_118",
+      "material": "Spent_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -34.271499999999996,
+        23.733042354250916,
+        -2.5761249999999998,
+        -34.0285,
+        23.757042354250917,
+        -2.5521249999999998
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_119",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -39.85,
+        6.95,
+        -3.55,
+        -34.25,
+        8.05,
+        -2.45
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_120",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -40.4,
+        3.0,
+        -3.55,
+        -39.300000000000004,
+        7.5,
+        -2.45
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_121",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -40.554,
+        6.796,
+        -3.704,
+        -39.146,
+        8.204,
+        -2.296
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_122",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -40.554,
+        6.796,
+        -3.704,
+        -39.146,
+        8.204,
+        -2.296
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_123",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -34.3655,
+        6.455,
+        -4.045,
+        -34.1345,
+        8.545,
+        -1.955
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_124",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -34.3715,
+        7.488,
+        -2.14025,
+        -34.1285,
+        7.512,
+        -2.11625
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_125",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -34.3715,
+        8.242957645749083,
+        -2.5761249999999998,
+        -34.1285,
+        8.266957645749084,
+        -2.5521249999999998
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_126",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -34.3715,
+        8.242957645749083,
+        -3.447875,
+        -34.1285,
+        8.266957645749084,
+        -3.423875
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_127",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -34.3715,
+        7.488,
+        -3.88375,
+        -34.1285,
+        7.512,
+        -3.85975
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_128",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -34.3715,
+        6.733042354250916,
+        -3.4478750000000002,
+        -34.1285,
+        6.757042354250915,
+        -3.4238750000000002
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_129",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -34.3715,
+        6.733042354250916,
+        -2.5761249999999998,
+        -34.1285,
+        6.757042354250915,
+        -2.5521249999999998
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_130",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -40.895,
+        3.0,
+        -4.045,
+        -38.805,
+        3.231,
+        -1.955
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_131",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -40.499,
+        3.231,
+        -3.649,
+        -39.201,
+        3.4158,
+        -2.351
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_132",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -38.992250000000006,
+        2.992,
+        -3.014,
+        -38.96425,
+        3.239,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_133",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -39.428125,
+        2.992,
+        -2.2590423542509153,
+        -39.400124999999996,
+        3.239,
+        -2.2310423542509157
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_134",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -40.29987500000001,
+        2.992,
+        -2.2590423542509153,
+        -40.271875,
+        3.239,
+        -2.2310423542509157
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_135",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -40.73575,
+        2.992,
+        -3.014,
+        -40.70775,
+        3.239,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_136",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -40.29987500000001,
+        2.992,
+        -3.7689576457490843,
+        -40.271875,
+        3.239,
+        -3.7409576457490847
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_137",
+      "material": "Regen_Standpipe",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -39.428125,
+        2.992,
+        -3.7689576457490843,
+        -39.400124999999996,
+        3.239,
+        -3.7409576457490847
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_138",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -40.95,
+        38.6,
+        -3.45,
+        -40.05,
+        40.5,
+        -2.55
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_139",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -40.95,
+        40.05,
+        -3.0,
+        -40.05,
+        40.95,
+        2.5
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_140",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -40.5,
+        40.05,
+        2.05,
+        -20.6,
+        40.95,
+        2.95
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_141",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -21.05,
+        40.05,
+        -3.0,
+        -20.150000000000002,
+        40.95,
+        2.5
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_142",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -21.05,
+        24.0,
+        -3.45,
+        -20.150000000000002,
+        40.5,
+        -2.55
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_143",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -41.076,
+        39.924,
+        -3.576,
+        -39.924,
+        41.076,
+        -2.424
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_144",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -41.076,
+        39.924,
+        -3.576,
+        -39.924,
+        41.076,
+        -2.424
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_145",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -41.076,
+        39.924,
+        1.924,
+        -39.924,
+        41.076,
+        3.076
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_146",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -41.076,
+        39.924,
+        1.924,
+        -39.924,
+        41.076,
+        3.076
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_147",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -21.176000000000002,
+        39.924,
+        1.924,
+        -20.024,
+        41.076,
+        3.076
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_148",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -21.176000000000002,
+        39.924,
+        1.924,
+        -20.024,
+        41.076,
+        3.076
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_149",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -21.176000000000002,
+        39.924,
+        -3.576,
+        -20.024,
+        41.076,
+        -2.424
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_150",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -21.176000000000002,
+        39.924,
+        -3.576,
+        -20.024,
+        41.076,
+        -2.424
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_151",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -41.355,
+        38.6,
+        -3.855,
+        -39.645,
+        38.789,
+        -2.145
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_152",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -41.031,
+        38.789,
+        -3.531,
+        -39.969,
+        38.940200000000004,
+        -2.469
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_153",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -39.80075,
+        38.592,
+        -3.014,
+        -39.772749999999995,
+        38.797000000000004,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_154",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -40.157375,
+        38.592,
+        -2.396307380750749,
+        -40.129374999999996,
+        38.797000000000004,
+        -2.3683073807507493
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_155",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -40.870625000000004,
+        38.592,
+        -2.396307380750749,
+        -40.842625,
+        38.797000000000004,
+        -2.3683073807507493
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_156",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -41.227250000000005,
+        38.592,
+        -3.014,
+        -41.19925,
+        38.797000000000004,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_157",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -40.870625000000004,
+        38.592,
+        -3.6316926192492507,
+        -40.842625,
+        38.797000000000004,
+        -3.603692619249251
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_158",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -40.157375,
+        38.592,
+        -3.6316926192492507,
+        -40.129374999999996,
+        38.797000000000004,
+        -3.603692619249251
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_159",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -21.455000000000002,
+        24.0,
+        -3.855,
+        -19.745,
+        24.189,
+        -2.145
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_160",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -21.131,
+        24.189,
+        -3.531,
+        -20.069000000000003,
+        24.3402,
+        -2.469
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_161",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -19.900750000000002,
+        23.992,
+        -3.014,
+        -19.872750000000003,
+        24.197,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_162",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -20.257375,
+        23.992,
+        -2.396307380750749,
+        -20.229375,
+        24.197,
+        -2.3683073807507493
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_163",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -20.970625000000002,
+        23.992,
+        -2.396307380750749,
+        -20.942625000000003,
+        24.197,
+        -2.3683073807507493
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_164",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -21.32725,
+        23.992,
+        -3.014,
+        -21.29925,
+        24.197,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_165",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -20.970625000000002,
+        23.992,
+        -3.6316926192492507,
+        -20.942625000000003,
+        24.197,
+        -3.603692619249251
+      ]
+    },
+    {
+      "body_name": "U200_FCC_Ris_Body_166",
+      "material": "Cracked_Vapor_To_Frac",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -20.257375,
+        23.992,
+        -3.6316926192492507,
+        -20.229375,
+        24.197,
+        -3.603692619249251
+      ]
+    }
+  ]
+}

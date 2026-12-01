@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 278" width="100%" style="display:block;max-width:820px;margin:1px auto;background:#ffffff;">
+<rect x="1" y="1" width="818" height="276" fill="#ffffff" stroke="#0f2744" stroke-width="1.5"/>
+<rect x="4" y="4" width="812" height="270" fill="none" stroke="#64748b" stroke-width="0.6"/>
+<rect x="1" y="1" width="818" height="23" fill="#0f2744"/>
+<text x="11.0" y="16.2" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="700" fill="#ffffff" text-anchor="start">SB-PFD-08 | SB Ethylbenzene (AlCl3), Styrene &amp; HDA</text>
+<text x="809.0" y="16.0" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="600" fill="#bae6fd" text-anchor="end">2026 CT-2 Q2 | May 11 Annotated Petro Notes</text>
+<rect x="1" y="258" width="818" height="19" fill="#f1f5f9" stroke="#64748b" stroke-width="0.8"/>
+<text x="11.0" y="270.8" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#0f2744" text-anchor="start">Prof. SB Notebooks (SB_Petro_260511_Annot P8-10, Chirodeep P40-44)</text>
+<text x="809.0" y="270.8" font-family="Arial, Helvetica, sans-serif" font-size="7.6" font-weight="600" fill="#475569" text-anchor="end">JU ChE 3rd Yr | Pure ASME/ISA Vector CAD</text>
+<rect x="10" y="27" width="800" height="122" fill="#f8fafc" stroke="#94a3b8" rx="3"/>
+<text x="410.0" y="39.0" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" fill="#0f2744" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">A. ETHYLBENZENE (AlCl3 DEALKYLATOR RECOVERY) -&gt; STYRENE MONOMER</text>
+<path d="M 18.0,59.0 A 43.0,11.0 0 0,1 104.0,59.0 L 104.0,87.0 A 43.0,11.0 0 0,1 18.0,87.0 Z" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<line x1="15.0" y1="59.0" x2="107.0" y2="59.0" stroke="#1d4ed8" stroke-width="2.0"/>
+<line x1="21.0" y1="90.0" x2="19.0" y2="104.0" stroke="#334155" stroke-width="1.3"/>
+<line x1="101.0" y1="90.0" x2="103.0" y2="104.0" stroke="#334155" stroke-width="1.3"/>
+<rect x="21.0" y="63.0" width="80.0" height="20.0" fill="#ffedd5" stroke="#1d4ed8" stroke-width="0.7"/>
+<line x1="21.0" y1="77.5" x2="26.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="21.0" y1="72.0" x2="32.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="21.0" y1="66.5" x2="37.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="23.0" y1="63.0" x2="43.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="28.5" y1="63.0" x2="48.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="34.0" y1="63.0" x2="54.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="39.5" y1="63.0" x2="59.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="45.0" y1="63.0" x2="65.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="50.5" y1="63.0" x2="70.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="56.0" y1="63.0" x2="76.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="61.5" y1="63.0" x2="81.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="67.0" y1="63.0" x2="87.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="72.5" y1="63.0" x2="92.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="78.0" y1="63.0" x2="98.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="83.5" y1="63.0" x2="101.0" y2="80.5" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="89.0" y1="63.0" x2="101.0" y2="75.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="94.5" y1="63.0" x2="101.0" y2="69.5" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="100.0" y1="63.0" x2="101.0" y2="64.0" stroke="#fdba74" stroke-width="0.7"/>
+<rect x="30.0" y="61.4" width="62.0" height="23.2" rx="2" fill="#ffffff" fill-opacity="0.93"/>
+<text x="61.0" y="70.8" font-family="Arial, Helvetica, sans-serif" font-size="7.7" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Benz+C2H4</text><text x="61.0" y="80.2" font-family="Arial, Helvetica, sans-serif" font-size="7.7" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">AlCl3 Alkyl.</text>
+<circle cx="138.0" cy="76.0" r="12.0" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/><polyline points="129.4,79.0 135.1,71.0 140.9,81.0 146.6,73.0" fill="none" stroke="#c2410c" stroke-width="1.3"/><text x="138.0" y="98.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" font-weight="700" fill="#c2410c" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">40C Cool</text>
+<path d="M 172.0,59.0 A 51.0,11.0 0 0,1 274.0,59.0 L 274.0,87.0 A 51.0,11.0 0 0,1 172.0,87.0 Z" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+<line x1="169.0" y1="59.0" x2="277.0" y2="59.0" stroke="#b91c1c" stroke-width="2.0"/>
+<line x1="175.0" y1="90.0" x2="173.0" y2="104.0" stroke="#334155" stroke-width="1.3"/>
+<line x1="271.0" y1="90.0" x2="273.0" y2="104.0" stroke="#334155" stroke-width="1.3"/>
+<rect x="175.0" y="63.0" width="96.0" height="20.0" fill="#ffedd5" stroke="#b91c1c" stroke-width="0.7"/>
+<line x1="175.0" y1="77.5" x2="180.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="175.0" y1="72.0" x2="186.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="175.0" y1="66.5" x2="191.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="177.0" y1="63.0" x2="197.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="182.5" y1="63.0" x2="202.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="188.0" y1="63.0" x2="208.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="193.5" y1="63.0" x2="213.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="199.0" y1="63.0" x2="219.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="204.5" y1="63.0" x2="224.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="210.0" y1="63.0" x2="230.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="215.5" y1="63.0" x2="235.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="221.0" y1="63.0" x2="241.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="226.5" y1="63.0" x2="246.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="232.0" y1="63.0" x2="252.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="237.5" y1="63.0" x2="257.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="243.0" y1="63.0" x2="263.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="248.5" y1="63.0" x2="268.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="254.0" y1="63.0" x2="271.0" y2="80.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="259.5" y1="63.0" x2="271.0" y2="74.5" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="265.0" y1="63.0" x2="271.0" y2="69.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="270.5" y1="63.0" x2="271.0" y2="63.5" stroke="#fdba74" stroke-width="0.7"/>
+<rect x="185.2" y="56.6" width="75.5" height="32.8" rx="2" fill="#ffffff" fill-opacity="0.93"/>
+<text x="223.0" y="66.1" font-family="Arial, Helvetica, sans-serif" font-size="7.7" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Dealkylator</text><text x="223.0" y="75.5" font-family="Arial, Helvetica, sans-serif" font-size="7.7" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">200C Cracks</text><text x="223.0" y="84.9" font-family="Arial, Helvetica, sans-serif" font-size="7.7" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">PEB / Rec.AlCl3</text>
+<path d="M 296.0,61.0 A 46.0,13.0 0 0,1 388.0,61.0 L 388.0,91.0 A 46.0,13.0 0 0,1 296.0,91.0 Z" fill="#fff7ed" stroke="#c2410c" stroke-width="1.6"/>
+<line x1="296.0" y1="61.0" x2="388.0" y2="61.0" stroke="#64748b" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="296.0" y1="91.0" x2="388.0" y2="91.0" stroke="#64748b" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="298.0" y1="68.5" x2="365.9" y2="68.5" stroke="#64748b" stroke-width="1.0"/>
+<line x1="365.9" y1="68.5" x2="365.9" y2="72.5" stroke="#64748b" stroke-width="1.0"/>
+<line x1="318.1" y1="76.0" x2="386.0" y2="76.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="318.1" y1="76.0" x2="318.1" y2="80.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="298.0" y1="83.5" x2="365.9" y2="83.5" stroke="#64748b" stroke-width="1.0"/>
+<line x1="365.9" y1="83.5" x2="365.9" y2="87.5" stroke="#64748b" stroke-width="1.0"/>
+<rect x="308.8" y="64.2" width="66.5" height="23.6" rx="2" fill="#ffffff" fill-opacity="0.92"/>
+<text x="342.0" y="73.8" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#c2410c" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">50% NaOH &amp;</text><text x="342.0" y="83.4" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#c2410c" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Vac Still-&gt;EB</text>
+<path d="M 410.0,59.0 A 57.0,11.0 0 0,1 524.0,59.0 L 524.0,87.0 A 57.0,11.0 0 0,1 410.0,87.0 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+<line x1="407.0" y1="59.0" x2="527.0" y2="59.0" stroke="#b45309" stroke-width="2.0"/>
+<line x1="413.0" y1="90.0" x2="411.0" y2="104.0" stroke="#334155" stroke-width="1.3"/>
+<line x1="521.0" y1="90.0" x2="523.0" y2="104.0" stroke="#334155" stroke-width="1.3"/>
+<rect x="413.0" y="63.0" width="108.0" height="7.0" fill="#ffedd5" stroke="#b45309" stroke-width="0.7"/>
+<line x1="413.0" y1="64.5" x2="418.5" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="417.0" y1="63.0" x2="424.0" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="422.5" y1="63.0" x2="429.5" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="428.0" y1="63.0" x2="435.0" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="433.5" y1="63.0" x2="440.5" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="439.0" y1="63.0" x2="446.0" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="444.5" y1="63.0" x2="451.5" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="450.0" y1="63.0" x2="457.0" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="455.5" y1="63.0" x2="462.5" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="461.0" y1="63.0" x2="468.0" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="466.5" y1="63.0" x2="473.5" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="472.0" y1="63.0" x2="479.0" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="477.5" y1="63.0" x2="484.5" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="483.0" y1="63.0" x2="490.0" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="488.5" y1="63.0" x2="495.5" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="494.0" y1="63.0" x2="501.0" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="499.5" y1="63.0" x2="506.5" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="505.0" y1="63.0" x2="512.0" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="510.5" y1="63.0" x2="517.5" y2="70.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="516.0" y1="63.0" x2="521.0" y2="68.0" stroke="#fdba74" stroke-width="0.7"/>
+<rect x="413.0" y="76.0" width="108.0" height="7.0" fill="#ffedd5" stroke="#b45309" stroke-width="0.7"/>
+<line x1="413.0" y1="77.5" x2="418.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="417.0" y1="76.0" x2="424.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="422.5" y1="76.0" x2="429.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="428.0" y1="76.0" x2="435.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="433.5" y1="76.0" x2="440.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="439.0" y1="76.0" x2="446.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="444.5" y1="76.0" x2="451.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="450.0" y1="76.0" x2="457.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="455.5" y1="76.0" x2="462.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="461.0" y1="76.0" x2="468.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="466.5" y1="76.0" x2="473.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="472.0" y1="76.0" x2="479.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="477.5" y1="76.0" x2="484.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="483.0" y1="76.0" x2="490.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="488.5" y1="76.0" x2="495.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="494.0" y1="76.0" x2="501.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="499.5" y1="76.0" x2="506.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="505.0" y1="76.0" x2="512.0" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="510.5" y1="76.0" x2="517.5" y2="83.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="516.0" y1="76.0" x2="521.0" y2="81.0" stroke="#fdba74" stroke-width="0.7"/>
+<rect x="431.5" y="56.6" width="71.0" height="32.8" rx="2" fill="#ffffff" fill-opacity="0.93"/>
+<text x="467.0" y="66.1" font-family="Arial, Helvetica, sans-serif" font-size="7.7" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Styrene React.</text><text x="467.0" y="75.5" font-family="Arial, Helvetica, sans-serif" font-size="7.7" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Fe2O3/K2O+Stm</text><text x="467.0" y="84.9" font-family="Arial, Helvetica, sans-serif" font-size="7.7" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">600-650C Endo</text>
+<path d="M 559.6,56.0 L 626.4,56.0 A 13.6,20.0 0 0,1 626.4,96.0 L 559.6,96.0 A 13.6,20.0 0 0,1 559.6,56.0 Z" fill="#f8fafc" stroke="#0f2744" stroke-width="1.6"/>
+<line x1="559.6" y1="56.0" x2="559.6" y2="96.0" stroke="#64748b" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="626.4" y1="56.0" x2="626.4" y2="96.0" stroke="#64748b" stroke-width="0.6" stroke-dasharray="2,2"/>
+<rect x="566.7" y="96.0" width="8" height="6" fill="#334155"/>
+<rect x="613.7" y="96.0" width="8" height="6" fill="#334155"/>
+<text x="593.0" y="73.7" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Settler</text><text x="593.0" y="83.1" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Oil/H2O/Gas</text>
+<path d="M 664.0,61.0 A 59.0,13.0 0 0,1 782.0,61.0 L 782.0,91.0 A 59.0,13.0 0 0,1 664.0,91.0 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+<line x1="664.0" y1="61.0" x2="782.0" y2="61.0" stroke="#64748b" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="664.0" y1="91.0" x2="782.0" y2="91.0" stroke="#64748b" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="666.0" y1="67.0" x2="753.7" y2="67.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="753.7" y1="67.0" x2="753.7" y2="71.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="692.3" y1="73.0" x2="780.0" y2="73.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="692.3" y1="73.0" x2="692.3" y2="77.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="666.0" y1="79.0" x2="753.7" y2="79.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="753.7" y1="79.0" x2="753.7" y2="83.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="692.3" y1="85.0" x2="780.0" y2="85.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="692.3" y1="85.0" x2="692.3" y2="89.0" stroke="#64748b" stroke-width="1.0"/>
+<rect x="692.0" y="64.2" width="62.0" height="23.6" rx="2" fill="#ffffff" fill-opacity="0.92"/>
+<text x="723.0" y="73.8" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#15803d" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Vac Tower+S</text><text x="723.0" y="83.4" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#15803d" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">PURE STYRENE</text>
+<polyline points="104.0,76.0 126.0,76.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="126.0,76.0 119.3,78.5 119.3,73.5" fill="#0f2744"/>
+<polyline points="150.0,76.0 172.0,76.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="172.0,76.0 165.3,78.5 165.3,73.5" fill="#0f2744"/>
+<polyline points="274.0,76.0 296.0,76.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="296.0,76.0 289.3,78.5 289.3,73.5" fill="#0f2744"/>
+<polyline points="388.0,76.0 410.0,76.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="410.0,76.0 403.3,78.5 403.3,73.5" fill="#0f2744"/>
+<polyline points="524.0,76.0 546.0,76.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="546.0,76.0 539.3,78.5 539.3,73.5" fill="#0f2744"/>
+<polyline points="640.0,76.0 664.0,76.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="664.0,76.0 657.3,78.5 657.3,73.5" fill="#0f2744"/>
+<polyline points="223.0,104.0 223.0,120.0 61.0,120.0 61.0,104.0" fill="none" stroke="#b91c1c" stroke-width="1.5" stroke-linejoin="round"/><polygon points="61.0,104.0 63.5,110.7 58.5,110.7" fill="#b91c1c"/>
+<text x="142.0" y="132.0" font-family="Arial, Helvetica, sans-serif" font-size="7.6" font-weight="700" fill="#b91c1c" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Regen AlCl3 Recycle</text>
+<text x="536.0" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#0f2744" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Superheated Steam: Endo heat + drops p_EB + burns carbon!</text>
+<rect x="10" y="154" width="800" height="100" fill="#ffffff" stroke="#94a3b8" rx="3"/>
+<text x="410.0" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="700" fill="#0f2744" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">B. BENZENE BY TOLUENE HYDRODEALKYLATION (HDA, 600-650 C, 30-40 atm)</text>
+<rect x="22.0" y="180.0" width="5.0" height="46.0" fill="#e2e8f0" stroke="#b91c1c" stroke-width="1.1"/>
+<line x1="22.0" y1="222.0" x2="26.0" y2="226.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="22.0" y1="218.0" x2="27.0" y2="223.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="22.0" y1="214.0" x2="27.0" y2="219.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="22.0" y1="210.0" x2="27.0" y2="215.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="22.0" y1="206.0" x2="27.0" y2="211.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="22.0" y1="202.0" x2="27.0" y2="207.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="22.0" y1="198.0" x2="27.0" y2="203.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="22.0" y1="194.0" x2="27.0" y2="199.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="22.0" y1="190.0" x2="27.0" y2="195.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="22.0" y1="186.0" x2="27.0" y2="191.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="22.0" y1="182.0" x2="27.0" y2="187.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="24.0" y1="180.0" x2="27.0" y2="183.0" stroke="#94a3b8" stroke-width="0.7"/>
+<rect x="119.0" y="180.0" width="5.0" height="46.0" fill="#e2e8f0" stroke="#b91c1c" stroke-width="1.1"/>
+<line x1="119.0" y1="222.0" x2="123.0" y2="226.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="119.0" y1="218.0" x2="124.0" y2="223.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="119.0" y1="214.0" x2="124.0" y2="219.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="119.0" y1="210.0" x2="124.0" y2="215.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="119.0" y1="206.0" x2="124.0" y2="211.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="119.0" y1="202.0" x2="124.0" y2="207.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="119.0" y1="198.0" x2="124.0" y2="203.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="119.0" y1="194.0" x2="124.0" y2="199.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="119.0" y1="190.0" x2="124.0" y2="195.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="119.0" y1="186.0" x2="124.0" y2="191.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="119.0" y1="182.0" x2="124.0" y2="187.0" stroke="#94a3b8" stroke-width="0.7"/>
+<line x1="121.0" y1="180.0" x2="124.0" y2="183.0" stroke="#94a3b8" stroke-width="0.7"/>
+<rect x="27.0" y="180.0" width="92.0" height="46.0" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+<polygon points="47.5,180.0 98.5,180.0 87.3,167.0 58.7,167.0" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.2"/>
+<line x1="55.9" y1="167.0" x2="90.1" y2="167.0" stroke="#334155" stroke-width="2.0"/>
+<polyline points="31.0,214.0 115.0,214.0 31.0,201.5 115.0,189.0" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+<polygon points="50.6,226.0 58.6,226.0 54.6,217.0" fill="#f97316"/>
+<polygon points="87.4,226.0 95.4,226.0 91.4,217.0" fill="#f97316"/>
+<text x="73.0" y="236.0" font-family="Arial, Helvetica, sans-serif" font-size="7.9" font-weight="700" fill="#b91c1c" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Tol+H2 Preht</text>
+<text x="73.0" y="245.2" font-family="Arial, Helvetica, sans-serif" font-size="7.4" font-weight="700" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">600-650 C</text>
+<path d="M 158.0,187.0 A 81.0,11.0 0 0,1 320.0,187.0 L 320.0,217.0 A 81.0,11.0 0 0,1 158.0,217.0 Z" fill="#fff7ed" stroke="#c2410c" stroke-width="1.6"/>
+<line x1="155.0" y1="187.0" x2="323.0" y2="187.0" stroke="#c2410c" stroke-width="2.0"/>
+<line x1="161.0" y1="220.0" x2="159.0" y2="234.0" stroke="#334155" stroke-width="1.3"/>
+<line x1="317.0" y1="220.0" x2="319.0" y2="234.0" stroke="#334155" stroke-width="1.3"/>
+<rect x="161.0" y="191.0" width="156.0" height="22.0" fill="#ffedd5" stroke="#c2410c" stroke-width="0.7"/>
+<line x1="161.0" y1="207.5" x2="166.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="161.0" y1="202.0" x2="172.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="161.0" y1="196.5" x2="177.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="161.0" y1="191.0" x2="183.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="166.5" y1="191.0" x2="188.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="172.0" y1="191.0" x2="194.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="177.5" y1="191.0" x2="199.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="183.0" y1="191.0" x2="205.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="188.5" y1="191.0" x2="210.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="194.0" y1="191.0" x2="216.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="199.5" y1="191.0" x2="221.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="205.0" y1="191.0" x2="227.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="210.5" y1="191.0" x2="232.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="216.0" y1="191.0" x2="238.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="221.5" y1="191.0" x2="243.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="227.0" y1="191.0" x2="249.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="232.5" y1="191.0" x2="254.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="238.0" y1="191.0" x2="260.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="243.5" y1="191.0" x2="265.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="249.0" y1="191.0" x2="271.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="254.5" y1="191.0" x2="276.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="260.0" y1="191.0" x2="282.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="265.5" y1="191.0" x2="287.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="271.0" y1="191.0" x2="293.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="276.5" y1="191.0" x2="298.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="282.0" y1="191.0" x2="304.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="287.5" y1="191.0" x2="309.5" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="293.0" y1="191.0" x2="315.0" y2="213.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="298.5" y1="191.0" x2="317.0" y2="209.5" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="304.0" y1="191.0" x2="317.0" y2="204.0" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="309.5" y1="191.0" x2="317.0" y2="198.5" stroke="#fdba74" stroke-width="0.7"/>
+<line x1="315.0" y1="191.0" x2="317.0" y2="193.0" stroke="#fdba74" stroke-width="0.7"/>
+<rect x="176.5" y="190.4" width="125.0" height="23.2" rx="2" fill="#ffffff" fill-opacity="0.93"/>
+<text x="239.0" y="199.8" font-family="Arial, Helvetica, sans-serif" font-size="7.7" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">HDA Reactor (30-40 atm)</text><text x="239.0" y="209.2" font-family="Arial, Helvetica, sans-serif" font-size="7.7" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">C6H5CH3 + H2 -&gt; C6H6 + CH4</text>
+<path d="M 368.0,182.0 L 454.0,182.0 A 14.0,23.0 0 0,1 454.0,228.0 L 368.0,228.0 A 14.0,23.0 0 0,1 368.0,182.0 Z" fill="#ecfeff" stroke="#0e7490" stroke-width="1.6"/>
+<line x1="368.0" y1="182.0" x2="368.0" y2="228.0" stroke="#64748b" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="454.0" y1="182.0" x2="454.0" y2="228.0" stroke="#64748b" stroke-width="0.6" stroke-dasharray="2,2"/>
+<rect x="379.1" y="228.0" width="8" height="6" fill="#334155"/>
+<rect x="436.1" y="228.0" width="8" height="6" fill="#334155"/>
+<text x="411.0" y="202.7" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Flash Sep.</text><text x="411.0" y="212.1" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">-&gt; CH4 Out</text>
+<polygon points="492.0,188.0 540.0,194.1 540.0,215.9 492.0,222.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/><text x="516.0" y="207.5" font-family="Arial, Helvetica, sans-serif" font-size="7.6" font-weight="700" fill="#0f2744" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">H2 Rec</text>
+<path d="M 568.0,189.0 A 52.0,13.0 0 0,1 672.0,189.0 L 672.0,221.0 A 52.0,13.0 0 0,1 568.0,221.0 Z" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+<line x1="568.0" y1="189.0" x2="672.0" y2="189.0" stroke="#64748b" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="568.0" y1="221.0" x2="672.0" y2="221.0" stroke="#64748b" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="570.0" y1="195.4" x2="647.0" y2="195.4" stroke="#64748b" stroke-width="1.0"/>
+<line x1="647.0" y1="195.4" x2="647.0" y2="199.4" stroke="#64748b" stroke-width="1.0"/>
+<line x1="593.0" y1="201.8" x2="670.0" y2="201.8" stroke="#64748b" stroke-width="1.0"/>
+<line x1="593.0" y1="201.8" x2="593.0" y2="205.8" stroke="#64748b" stroke-width="1.0"/>
+<line x1="570.0" y1="208.2" x2="647.0" y2="208.2" stroke="#64748b" stroke-width="1.0"/>
+<line x1="647.0" y1="208.2" x2="647.0" y2="212.2" stroke="#64748b" stroke-width="1.0"/>
+<line x1="593.0" y1="214.6" x2="670.0" y2="214.6" stroke="#64748b" stroke-width="1.0"/>
+<line x1="593.0" y1="214.6" x2="593.0" y2="218.6" stroke="#64748b" stroke-width="1.0"/>
+<rect x="589.0" y="193.2" width="62.0" height="23.6" rx="2" fill="#ffffff" fill-opacity="0.92"/>
+<text x="620.0" y="202.8" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#15803d" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Clay Treat &amp;</text><text x="620.0" y="212.4" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#15803d" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Benzene Col.</text>
+<path d="M 694.0,189.0 A 51.0,13.0 0 0,1 796.0,189.0 L 796.0,221.0 A 51.0,13.0 0 0,1 694.0,221.0 Z" fill="#f8fafc" stroke="#0f2744" stroke-width="1.6"/>
+<line x1="694.0" y1="189.0" x2="796.0" y2="189.0" stroke="#64748b" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="694.0" y1="221.0" x2="796.0" y2="221.0" stroke="#64748b" stroke-width="0.7" stroke-dasharray="3,2"/>
+<line x1="696.0" y1="197.0" x2="771.5" y2="197.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="771.5" y1="197.0" x2="771.5" y2="201.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="718.5" y1="205.0" x2="794.0" y2="205.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="718.5" y1="205.0" x2="718.5" y2="209.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="696.0" y1="213.0" x2="771.5" y2="213.0" stroke="#64748b" stroke-width="1.0"/>
+<line x1="771.5" y1="213.0" x2="771.5" y2="217.0" stroke="#64748b" stroke-width="1.0"/>
+<rect x="711.8" y="193.2" width="66.5" height="23.6" rx="2" fill="#ffffff" fill-opacity="0.92"/>
+<text x="745.0" y="202.8" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#0f2744" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Toluene Col.</text><text x="745.0" y="212.4" font-family="Arial, Helvetica, sans-serif" font-size="7.8" font-weight="700" fill="#0f2744" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">Recycle Heavy</text>
+<polyline points="124.0,205.0 158.0,205.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="158.0,205.0 151.3,207.5 151.3,202.5" fill="#0f2744"/>
+<polyline points="320.0,205.0 354.0,205.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="354.0,205.0 347.3,207.5 347.3,202.5" fill="#0f2744"/>
+<polyline points="468.0,205.0 492.0,205.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="492.0,205.0 485.3,207.5 485.3,202.5" fill="#0f2744"/>
+<polyline points="540.0,205.0 568.0,205.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="568.0,205.0 561.3,207.5 561.3,202.5" fill="#0f2744"/>
+<polyline points="672.0,205.0 694.0,205.0" fill="none" stroke="#0f2744" stroke-width="1.4" stroke-linejoin="round"/><polygon points="694.0,205.0 687.3,207.5 687.3,202.5" fill="#0f2744"/>
+</svg>

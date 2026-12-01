@@ -1,0 +1,2257 @@
+{
+  "unit_id": "U300_Sohio_Cumene_ColdShot",
+  "stem": "U300_Sohio_Cumene_ColdShot_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U300_Sohio_Cumene_ColdShot_HalfCut.glb",
+  "bodies": 172,
+  "vertices": 27346,
+  "faces": 23568,
+  "nodes": 140,
+  "bbox": [
+    -23.1328182220459,
+    0.0,
+    -6.639999866485596,
+    -10.319999694824219,
+    26.507999420166016,
+    10.291999816894531
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U300_Sohio_C_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-401_Sohio_Fluid_Skirt",
+      "bbox": [
+        -22.685,
+        0.0,
+        -6.1850000000000005,
+        -16.315,
+        3.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_002",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-401_Sohio_Fluid_Skirt_CutEdgeR",
+      "bbox": [
+        -16.64,
+        0.0,
+        -3.14625,
+        -16.315,
+        3.0,
+        -2.85375
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_003",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-401_Sohio_Fluid_Skirt_CutEdgeL",
+      "bbox": [
+        -22.685,
+        0.0,
+        -3.14625,
+        -22.36,
+        3.0,
+        -2.85375
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_004",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_BaseRing",
+      "bbox": [
+        -23.14,
+        0.05,
+        -6.640000000000001,
+        -15.86,
+        0.31,
+        0.6400000000000006
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_005",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_BaseRing_Neck",
+      "bbox": [
+        -22.9515,
+        0.31,
+        -6.4515,
+        -16.0485,
+        0.518,
+        0.45150000000000023
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_006",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_Shell",
+      "bbox": [
+        -22.75,
+        3.0,
+        -6.25,
+        -16.25,
+        20.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-401_Sohio_Fluid_Shell_CutEdgeR",
+      "bbox": [
+        -16.42875,
+        3.0,
+        -3.0804375,
+        -16.25,
+        20.0,
+        -2.9195625
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_008",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-401_Sohio_Fluid_Shell_CutEdgeL",
+      "bbox": [
+        -22.75,
+        3.0,
+        -3.0804375,
+        -22.57125,
+        20.0,
+        -2.9195625
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_009",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_TopHead_T1",
+      "bbox": [
+        -22.75,
+        20.0,
+        -6.25,
+        -16.25,
+        20.270833333333332,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_010",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_TopHead_T2",
+      "bbox": [
+        -22.63925893543947,
+        20.270833333333332,
+        -6.1392589354394715,
+        -16.36074106456053,
+        20.541666666666668,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_011",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_TopHead_T3",
+      "bbox": [
+        -22.314582562299424,
+        20.541666666666668,
+        -5.814582562299426,
+        -16.685417437700576,
+        20.8125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_012",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_TopHead_T4",
+      "bbox": [
+        -21.79809703885628,
+        20.8125,
+        -5.29809703885628,
+        -17.20190296114372,
+        21.083333333333332,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_013",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_TopHead_T5",
+      "bbox": [
+        -21.125,
+        21.083333333333332,
+        -4.625,
+        -17.875,
+        21.354166666666668,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_014",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_TopHead_T6",
+      "bbox": [
+        -20.34116189658319,
+        21.354166666666668,
+        -3.841161896583192,
+        -18.65883810341681,
+        21.625,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_015",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_BotHead_T1",
+      "bbox": [
+        -22.75,
+        2.7291666666666665,
+        -6.25,
+        -16.25,
+        3.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_016",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_BotHead_T2",
+      "bbox": [
+        -22.63925893543947,
+        2.4583333333333335,
+        -6.1392589354394715,
+        -16.36074106456053,
+        2.7291666666666665,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_017",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_BotHead_T3",
+      "bbox": [
+        -22.314582562299424,
+        2.1875,
+        -5.814582562299426,
+        -16.685417437700576,
+        2.4583333333333335,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_018",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_BotHead_T4",
+      "bbox": [
+        -21.79809703885628,
+        1.9166666666666667,
+        -5.29809703885628,
+        -17.20190296114372,
+        2.1875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_019",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_BotHead_T5",
+      "bbox": [
+        -21.125,
+        1.6458333333333333,
+        -4.625,
+        -17.875,
+        1.9166666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_020",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-401_Sohio_Fluid_BotHead_T6",
+      "bbox": [
+        -20.34116189658319,
+        1.375,
+        -3.841161896583192,
+        -18.65883810341681,
+        1.6458333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_021",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_OvhdNozzle",
+      "bbox": [
+        -19.95,
+        21.475,
+        -3.45,
+        -19.05,
+        23.0875,
+        -2.55
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_PSV_Inlet",
+      "bbox": [
+        -21.106499999999997,
+        21.1375,
+        -3.6315,
+        -20.8185,
+        21.6495,
+        -3.3434999999999997
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_023",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_PSV_InletFlange",
+      "bbox": [
+        -21.2505,
+        21.1375,
+        -3.7754999999999996,
+        -20.6745,
+        21.2655,
+        -3.1995
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_024",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_PSV_InletFlange_Neck",
+      "bbox": [
+        -21.13242,
+        21.2655,
+        -3.6574199999999997,
+        -20.792579999999997,
+        21.3679,
+        -3.31758
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_025",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -20.738899999999997,
+        21.1295,
+        -3.5014999999999996,
+        -20.7109,
+        21.2735,
+        -3.4735
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_026",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -20.976499999999998,
+        21.1295,
+        -3.2638999999999996,
+        -20.9485,
+        21.2735,
+        -3.2359
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_027",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -21.2141,
+        21.1295,
+        -3.5014999999999996,
+        -21.1861,
+        21.2735,
+        -3.4735
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -20.976499999999998,
+        21.1295,
+        -3.7390999999999996,
+        -20.9485,
+        21.2735,
+        -3.7111
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_029",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-401_Sohio_Fluid_PSV_Body",
+      "bbox": [
+        -21.2217,
+        21.6495,
+        -3.7466999999999997,
+        -20.7033,
+        22.2255,
+        -3.2283
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_030",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-401_Sohio_Fluid_PSV_Bonnet",
+      "bbox": [
+        -21.164099999999998,
+        22.2255,
+        -3.6891,
+        -20.7609,
+        22.9295,
+        -3.2859
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_031",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-401_Sohio_Fluid_PSV_Outlet",
+      "bbox": [
+        -20.9625,
+        21.6783,
+        -3.6635,
+        -20.258499999999998,
+        22.030299999999997,
+        -3.3114999999999997
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_032",
+      "material": "CATALYST_ZEOLITE_TAN",
+      "subtag": "MoBiP_FluidBed",
+      "bbox": [
+        -22.35,
+        5.0,
+        -5.85,
+        -16.65,
+        14.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_033",
+      "material": "COPPER_COIL",
+      "subtag": "Sohio_SteamCoil_7.0",
+      "bbox": [
+        -21.3,
+        7.0,
+        -4.8,
+        -17.7,
+        7.25,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_034",
+      "material": "COPPER_COIL",
+      "subtag": "Sohio_SteamCoil_9.5",
+      "bbox": [
+        -21.3,
+        9.5,
+        -4.8,
+        -17.7,
+        9.75,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_035",
+      "material": "COPPER_COIL",
+      "subtag": "Sohio_SteamCoil_12.0",
+      "bbox": [
+        -21.3,
+        12.0,
+        -4.8,
+        -17.7,
+        12.25,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_036",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-401_SohioScrub_Skirt",
+      "bbox": [
+        -13.47,
+        0.0,
+        -4.47,
+        -10.53,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_037",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-401_SohioScrub_Skirt_CutEdgeR",
+      "bbox": [
+        -10.68,
+        0.0,
+        -3.0675,
+        -10.53,
+        2.5,
+        -2.9325
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_038",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-401_SohioScrub_Skirt_CutEdgeL",
+      "bbox": [
+        -13.47,
+        0.0,
+        -3.0675,
+        -13.32,
+        2.5,
+        -2.9325
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_039",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_BaseRing",
+      "bbox": [
+        -13.68,
+        0.05,
+        -4.68,
+        -10.32,
+        0.16999999999999998,
+        -1.3199999999999998
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_040",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_BaseRing_Neck",
+      "bbox": [
+        -13.593,
+        0.16999999999999998,
+        -4.593,
+        -10.407,
+        0.266,
+        -1.407
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_041",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_Shell",
+      "bbox": [
+        -13.5,
+        2.5,
+        -4.5,
+        -10.5,
+        23.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_042",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-401_SohioScrub_Shell_CutEdgeR",
+      "bbox": [
+        -10.5825,
+        2.5,
+        -3.037125,
+        -10.5,
+        23.5,
+        -2.962875
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_043",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-401_SohioScrub_Shell_CutEdgeL",
+      "bbox": [
+        -13.5,
+        2.5,
+        -3.037125,
+        -13.4175,
+        23.5,
+        -2.962875
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_044",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_TopHead_T1",
+      "bbox": [
+        -13.5,
+        23.5,
+        -4.5,
+        -10.5,
+        23.625,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_045",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_TopHead_T2",
+      "bbox": [
+        -13.448888739433603,
+        23.625,
+        -4.4488887394336025,
+        -10.551111260566397,
+        23.75,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_046",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_TopHead_T3",
+      "bbox": [
+        -13.299038105676658,
+        23.75,
+        -4.299038105676658,
+        -10.700961894323342,
+        23.875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_047",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_TopHead_T4",
+      "bbox": [
+        -13.060660171779821,
+        23.875,
+        -4.060660171779821,
+        -10.939339828220179,
+        24.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_048",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_TopHead_T5",
+      "bbox": [
+        -12.75,
+        24.0,
+        -3.75,
+        -11.25,
+        24.125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_049",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_TopHead_T6",
+      "bbox": [
+        -12.388228567653782,
+        24.125,
+        -3.388228567653781,
+        -11.611771432346218,
+        24.25,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_050",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_BotHead_T1",
+      "bbox": [
+        -13.5,
+        2.375,
+        -4.5,
+        -10.5,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_051",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_BotHead_T2",
+      "bbox": [
+        -13.448888739433603,
+        2.25,
+        -4.4488887394336025,
+        -10.551111260566397,
+        2.375,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_052",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_BotHead_T3",
+      "bbox": [
+        -13.299038105676658,
+        2.125,
+        -4.299038105676658,
+        -10.700961894323342,
+        2.25,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_053",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_BotHead_T4",
+      "bbox": [
+        -13.060660171779821,
+        2.0,
+        -4.060660171779821,
+        -10.939339828220179,
+        2.125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_054",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_BotHead_T5",
+      "bbox": [
+        -12.75,
+        1.875,
+        -3.75,
+        -11.25,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_055",
+      "material": "SS304_SATIN",
+      "subtag": "T-401_SohioScrub_BotHead_T6",
+      "bbox": [
+        -12.388228567653782,
+        1.75,
+        -3.388228567653781,
+        -11.611771432346218,
+        1.875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_056",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-401_SohioScrub_Tray_1",
+      "bbox": [
+        -13.346625,
+        5.02,
+        -4.3466249999999995,
+        -10.653375,
+        5.188,
+        -1.653375
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_Downcomer_1",
+      "bbox": [
+        -11.3196,
+        3.7599999999999993,
+        -3.6804,
+        -11.092799999999999,
+        5.02,
+        -2.8866
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_058",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-401_SohioScrub_Tray_2",
+      "bbox": [
+        -13.346625,
+        8.379999999999999,
+        -4.3466249999999995,
+        -10.653375,
+        8.547999999999998,
+        -1.653375
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_059",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_Downcomer_2",
+      "bbox": [
+        -12.907200000000001,
+        7.119999999999999,
+        -3.6804,
+        -12.6804,
+        8.379999999999999,
+        -2.8866
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_060",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-401_SohioScrub_Tray_3",
+      "bbox": [
+        -13.346625,
+        11.74,
+        -4.3466249999999995,
+        -10.653375,
+        11.908,
+        -1.653375
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_061",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_Downcomer_3",
+      "bbox": [
+        -11.3196,
+        10.48,
+        -3.6804,
+        -11.092799999999999,
+        11.74,
+        -2.8866
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_062",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-401_SohioScrub_Tray_4",
+      "bbox": [
+        -13.346625,
+        15.1,
+        -4.3466249999999995,
+        -10.653375,
+        15.267999999999999,
+        -1.653375
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_063",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_Downcomer_4",
+      "bbox": [
+        -12.907200000000001,
+        13.84,
+        -3.6804,
+        -12.6804,
+        15.1,
+        -2.8866
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_064",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-401_SohioScrub_Tray_5",
+      "bbox": [
+        -13.346625,
+        18.46,
+        -4.3466249999999995,
+        -10.653375,
+        18.628,
+        -1.653375
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_065",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_Downcomer_5",
+      "bbox": [
+        -11.3196,
+        17.2,
+        -3.6804,
+        -11.092799999999999,
+        18.46,
+        -2.8866
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_066",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-401_SohioScrub_Tray_6",
+      "bbox": [
+        -13.346625,
+        21.82,
+        -4.3466249999999995,
+        -10.653375,
+        21.988,
+        -1.653375
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_067",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_Downcomer_6",
+      "bbox": [
+        -12.907200000000001,
+        20.56,
+        -3.6804,
+        -12.6804,
+        21.82,
+        -2.8866
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_068",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "T-401_SohioScrub_BottomPool",
+      "bbox": [
+        -13.33245,
+        2.62,
+        -4.33245,
+        -10.66755,
+        4.18,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_069",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_OvhdNozzle",
+      "bbox": [
+        -12.36,
+        24.1,
+        -3.36,
+        -11.64,
+        25.05,
+        -2.64
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_070",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_PSV_Inlet",
+      "bbox": [
+        -12.7695,
+        24.025,
+        -3.3195,
+        -12.5805,
+        24.360999999999997,
+        -3.1305
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_071",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_PSV_InletFlange",
+      "bbox": [
+        -12.864,
+        24.025,
+        -3.414,
+        -12.486,
+        24.108999999999998,
+        -3.036
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_072",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_PSV_InletFlange_Neck",
+      "bbox": [
+        -12.78651,
+        24.108999999999998,
+        -3.33651,
+        -12.563490000000002,
+        24.176199999999998,
+        -3.11349
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_073",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -12.533075,
+        24.017,
+        -3.239,
+        -12.505075000000001,
+        24.116999999999997,
+        -3.2110000000000003
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_074",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -12.689,
+        24.017,
+        -3.083075,
+        -12.661000000000001,
+        24.116999999999997,
+        -3.0550750000000004
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_075",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -12.844925,
+        24.017,
+        -3.239,
+        -12.816925000000001,
+        24.116999999999997,
+        -3.2110000000000003
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_076",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -12.689,
+        24.017,
+        -3.3949249999999997,
+        -12.661000000000001,
+        24.116999999999997,
+        -3.366925
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_077",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-401_SohioScrub_PSV_Body",
+      "bbox": [
+        -12.8451,
+        24.360999999999997,
+        -3.3951000000000002,
+        -12.504900000000001,
+        24.738999999999997,
+        -3.0549
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_078",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-401_SohioScrub_PSV_Bonnet",
+      "bbox": [
+        -12.807300000000001,
+        24.738999999999997,
+        -3.3573,
+        -12.5427,
+        25.200999999999997,
+        -3.0927000000000002
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_079",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-401_SohioScrub_PSV_Outlet",
+      "bbox": [
+        -12.675,
+        24.3799,
+        -3.3405,
+        -12.213000000000001,
+        24.6109,
+        -3.1095
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_080",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-402_Cumene_ColdShot_Skirt",
+      "bbox": [
+        -17.068,
+        0.0,
+        6.932,
+        -13.932,
+        2.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_081",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-402_Cumene_ColdShot_Skirt_CutEdgeR",
+      "bbox": [
+        -14.092,
+        0.0,
+        8.428,
+        -13.932,
+        2.5,
+        8.572
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_082",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-402_Cumene_ColdShot_Skirt_CutEdgeL",
+      "bbox": [
+        -17.068,
+        0.0,
+        8.428,
+        -16.908,
+        2.5,
+        8.572
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_083",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_BaseRing",
+      "bbox": [
+        -17.292,
+        0.05,
+        6.708,
+        -13.708,
+        0.178,
+        10.292
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_084",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_BaseRing_Neck",
+      "bbox": [
+        -17.1992,
+        0.178,
+        6.8008,
+        -13.8008,
+        0.2804,
+        10.1992
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_085",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_Shell",
+      "bbox": [
+        -17.1,
+        2.5,
+        6.9,
+        -13.9,
+        18.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_086",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-402_Cumene_ColdShot_Shell_CutEdgeR",
+      "bbox": [
+        -13.988,
+        2.5,
+        8.4604,
+        -13.9,
+        18.5,
+        8.5396
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_087",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-402_Cumene_ColdShot_Shell_CutEdgeL",
+      "bbox": [
+        -17.1,
+        2.5,
+        8.4604,
+        -17.012,
+        18.5,
+        8.5396
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_088",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_TopHead_T1",
+      "bbox": [
+        -17.1,
+        18.5,
+        6.9,
+        -13.9,
+        18.633333333333333,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_089",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_TopHead_T2",
+      "bbox": [
+        -17.04548132206251,
+        18.633333333333333,
+        6.95451867793749,
+        -13.954518677937491,
+        18.766666666666666,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_090",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_TopHead_T3",
+      "bbox": [
+        -16.8856406460551,
+        18.766666666666666,
+        7.114359353944898,
+        -14.114359353944899,
+        18.9,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_091",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_TopHead_T4",
+      "bbox": [
+        -16.631370849898477,
+        18.9,
+        7.3686291501015235,
+        -14.368629150101524,
+        19.033333333333335,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_092",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_TopHead_T5",
+      "bbox": [
+        -16.3,
+        19.033333333333335,
+        7.699999999999999,
+        -14.7,
+        19.166666666666668,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_093",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_TopHead_T6",
+      "bbox": [
+        -15.914110472164033,
+        19.166666666666668,
+        8.085889527835967,
+        -15.085889527835967,
+        19.3,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_094",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_BotHead_T1",
+      "bbox": [
+        -17.1,
+        2.3666666666666667,
+        6.9,
+        -13.9,
+        2.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_095",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_BotHead_T2",
+      "bbox": [
+        -17.04548132206251,
+        2.2333333333333334,
+        6.95451867793749,
+        -13.954518677937491,
+        2.3666666666666667,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_096",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_BotHead_T3",
+      "bbox": [
+        -16.8856406460551,
+        2.1,
+        7.114359353944898,
+        -14.114359353944899,
+        2.2333333333333334,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_097",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_BotHead_T4",
+      "bbox": [
+        -16.631370849898477,
+        1.9666666666666668,
+        7.3686291501015235,
+        -14.368629150101524,
+        2.1,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_098",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_BotHead_T5",
+      "bbox": [
+        -16.3,
+        1.8333333333333333,
+        7.699999999999999,
+        -14.7,
+        1.9666666666666668,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_099",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-402_Cumene_ColdShot_BotHead_T6",
+      "bbox": [
+        -15.914110472164033,
+        1.7,
+        8.085889527835967,
+        -15.085889527835967,
+        1.8333333333333333,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_100",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_OvhdNozzle",
+      "bbox": [
+        -15.884,
+        19.150000000000002,
+        8.116,
+        -15.116,
+        20.1,
+        8.884
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_101",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_PSV_Inlet",
+      "bbox": [
+        -16.3208,
+        19.06,
+        8.1592,
+        -16.1192,
+        19.4184,
+        8.3608
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_102",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_PSV_InletFlange",
+      "bbox": [
+        -16.421599999999998,
+        19.06,
+        8.0584,
+        -16.0184,
+        19.1496,
+        8.461599999999999
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_103",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_PSV_InletFlange_Neck",
+      "bbox": [
+        -16.338943999999998,
+        19.1496,
+        8.141055999999999,
+        -16.101056,
+        19.22128,
+        8.378944
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_104",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -16.06768,
+        19.052,
+        8.246,
+        -16.03968,
+        19.1576,
+        8.274
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_105",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -16.233999999999998,
+        19.052,
+        8.412320000000001,
+        -16.206,
+        19.1576,
+        8.44032
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_106",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -16.400319999999997,
+        19.052,
+        8.246,
+        -16.37232,
+        19.1576,
+        8.274
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_107",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -16.233999999999998,
+        19.052,
+        8.07968,
+        -16.206,
+        19.1576,
+        8.107679999999998
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_108",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-402_Cumene_ColdShot_PSV_Body",
+      "bbox": [
+        -16.401439999999997,
+        19.4184,
+        8.07856,
+        -16.03856,
+        19.8216,
+        8.44144
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_109",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-402_Cumene_ColdShot_PSV_Bonnet",
+      "bbox": [
+        -16.36112,
+        19.8216,
+        8.118879999999999,
+        -16.078879999999998,
+        20.3144,
+        8.40112
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_110",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-402_Cumene_ColdShot_PSV_Outlet",
+      "bbox": [
+        -16.22,
+        19.43856,
+        8.1368,
+        -15.727199999999998,
+        19.68496,
+        8.3832
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_111",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "H3PO4_Bed_1",
+      "bbox": [
+        -16.88,
+        4.5,
+        7.12,
+        -14.120000000000001,
+        7.0,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_112",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "H3PO4_Bed_2",
+      "bbox": [
+        -16.88,
+        9.0,
+        7.12,
+        -14.120000000000001,
+        11.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_113",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "H3PO4_Bed_3",
+      "bbox": [
+        -16.88,
+        13.5,
+        7.12,
+        -14.120000000000001,
+        16.0,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_114",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -19.74,
+        21.8,
+        -3.24,
+        -19.26,
+        23.0875,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_115",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -19.5,
+        21.560000000000002,
+        -3.24,
+        -13.5,
+        22.04,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_116",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -13.74,
+        15.0,
+        -3.24,
+        -13.26,
+        21.8,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_117",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -19.8072,
+        21.4928,
+        -3.3072,
+        -19.1928,
+        22.107200000000002,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_118",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -19.8072,
+        21.4928,
+        -3.3072,
+        -19.1928,
+        22.107200000000002,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_119",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -13.8072,
+        21.4928,
+        -3.3072,
+        -13.1928,
+        22.107200000000002,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_120",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -13.8072,
+        21.4928,
+        -3.3072,
+        -13.1928,
+        22.107200000000002,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_121",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -19.956,
+        22.9867,
+        -3.456,
+        -19.044,
+        23.0875,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_122",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -19.7832,
+        22.90606,
+        -3.2832,
+        -19.2168,
+        22.9867,
+        -2.7168
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_123",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -19.133599999999998,
+        22.9787,
+        -3.014,
+        -19.1056,
+        23.095499999999998,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_124",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -19.3238,
+        22.9787,
+        -2.6845639364003993,
+        -19.2958,
+        23.095499999999998,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_125",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -19.7042,
+        22.9787,
+        -2.6845639364003993,
+        -19.6762,
+        23.095499999999998,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_126",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -19.8944,
+        22.9787,
+        -3.014,
+        -19.866400000000002,
+        23.095499999999998,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_127",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -19.7042,
+        22.9787,
+        -3.3434360635996003,
+        -19.6762,
+        23.095499999999998,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_128",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -19.3238,
+        22.9787,
+        -3.3434360635996003,
+        -19.2958,
+        23.095499999999998,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_129",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -13.956,
+        15.0,
+        -3.456,
+        -13.044,
+        15.1008,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_130",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -13.7832,
+        15.1008,
+        -3.2832,
+        -13.2168,
+        15.18144,
+        -2.7168
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_131",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -13.1336,
+        14.992,
+        -3.014,
+        -13.1056,
+        15.108799999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_132",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -13.323799999999999,
+        14.992,
+        -2.6845639364003993,
+        -13.2958,
+        15.108799999999999,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_133",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -13.704199999999998,
+        14.992,
+        -2.6845639364003993,
+        -13.6762,
+        15.108799999999999,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_134",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -13.8944,
+        14.992,
+        -3.014,
+        -13.8664,
+        15.108799999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_135",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -13.7042,
+        14.992,
+        -3.3434360635996003,
+        -13.676200000000001,
+        15.108799999999999,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_136",
+      "material": "Sohio_To_Scrub",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -13.323799999999999,
+        14.992,
+        -3.3434360635996003,
+        -13.2958,
+        15.108799999999999,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_137",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -12.2,
+        25.05,
+        -3.2,
+        -11.8,
+        26.5,
+        -2.8
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_138",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -12.38,
+        25.05,
+        -3.38,
+        -11.62,
+        25.134,
+        -2.62
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_139",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -12.236,
+        25.134,
+        -3.2359999999999998,
+        -11.764,
+        25.2012,
+        -2.7640000000000002
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_140",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -11.697,
+        25.042,
+        -3.014,
+        -11.669,
+        25.142,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_141",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -11.8555,
+        25.042,
+        -2.7394699470003325,
+        -11.8275,
+        25.142,
+        -2.711469947000333
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_142",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -12.1725,
+        25.042,
+        -2.7394699470003325,
+        -12.1445,
+        25.142,
+        -2.711469947000333
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_143",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -12.331,
+        25.042,
+        -3.014,
+        -12.303,
+        25.142,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_144",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -12.1725,
+        25.042,
+        -3.2885300529996666,
+        -12.1445,
+        25.142,
+        -3.260530052999667
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_145",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -11.8555,
+        25.042,
+        -3.288530052999667,
+        -11.8275,
+        25.142,
+        -3.2605300529996675
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_146",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -12.38,
+        26.416,
+        -3.38,
+        -11.62,
+        26.5,
+        -2.62
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_147",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -12.236,
+        26.3488,
+        -3.2359999999999998,
+        -11.764,
+        26.416,
+        -2.7640000000000002
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_148",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -11.697,
+        26.408,
+        -3.014,
+        -11.669,
+        26.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_149",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -11.8555,
+        26.408,
+        -2.7394699470003325,
+        -11.8275,
+        26.508,
+        -2.711469947000333
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_150",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -12.1725,
+        26.408,
+        -2.7394699470003325,
+        -12.1445,
+        26.508,
+        -2.711469947000333
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_151",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -12.331,
+        26.408,
+        -3.014,
+        -12.303,
+        26.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_152",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -12.1725,
+        26.408,
+        -3.2885300529996666,
+        -12.1445,
+        26.508,
+        -3.260530052999667
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_153",
+      "material": "BL_OUT_ACN",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -11.8555,
+        26.408,
+        -3.288530052999667,
+        -11.8275,
+        26.508,
+        -3.2605300529996675
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_154",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -13.9,
+        2.9,
+        8.3,
+        -11.0,
+        3.3000000000000003,
+        8.7
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_155",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -11.2,
+        3.1,
+        8.3,
+        -10.8,
+        3.2,
+        8.7
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_156",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.256,
+        2.8440000000000003,
+        8.244,
+        -10.744,
+        3.356,
+        8.756
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_157",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -11.256,
+        2.8440000000000003,
+        8.244,
+        -10.744,
+        3.356,
+        8.756
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_158",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -13.942,
+        2.72,
+        8.12,
+        -13.858,
+        3.48,
+        8.88
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_159",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -13.948,
+        3.088,
+        8.805,
+        -13.852,
+        3.112,
+        8.829
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_160",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -13.948,
+        3.362530052999667,
+        8.6465,
+        -13.852,
+        3.386530052999667,
+        8.6705
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_161",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -13.948,
+        3.3625300529996673,
+        8.3295,
+        -13.852,
+        3.3865300529996674,
+        8.3535
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_162",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -13.948,
+        3.088,
+        8.171,
+        -13.852,
+        3.112,
+        8.195
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_163",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -13.948,
+        2.8134699470003333,
+        8.3295,
+        -13.852,
+        2.8374699470003333,
+        8.3535
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_164",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -13.948,
+        2.8134699470003333,
+        8.6465,
+        -13.852,
+        2.8374699470003333,
+        8.6705
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_165",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -11.38,
+        3.116,
+        8.12,
+        -10.62,
+        3.2,
+        8.88
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_166",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -11.236,
+        3.0488,
+        8.264,
+        -10.764,
+        3.116,
+        8.736
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_167",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -10.697,
+        3.108,
+        8.486,
+        -10.669,
+        3.208,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_168",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -10.8555,
+        3.108,
+        8.760530052999668,
+        -10.8275,
+        3.208,
+        8.788530052999667
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_169",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -11.1725,
+        3.108,
+        8.760530052999668,
+        -11.1445,
+        3.208,
+        8.788530052999667
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_170",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -11.331,
+        3.108,
+        8.486,
+        -11.303,
+        3.208,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_171",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -11.1725,
+        3.108,
+        8.211469947000333,
+        -11.1445,
+        3.208,
+        8.239469947000332
+      ]
+    },
+    {
+      "body_name": "U300_Sohio_C_Body_172",
+      "material": "BL_OUT_Cumene",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -10.8555,
+        3.108,
+        8.211469947000333,
+        -10.8275,
+        3.208,
+        8.239469947000332
+      ]
+    }
+  ]
+}

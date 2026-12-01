@@ -1,0 +1,1087 @@
+{
+  "unit_id": "U700_Interconnecting_Piping",
+  "stem": "U700_Interconnecting_Piping_Shared",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U700_Interconnecting_Piping_Shared.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U700_Interconnecting_Piping_Shared.glb",
+  "bodies": 82,
+  "vertices": 13912,
+  "faces": 13256,
+  "nodes": 34,
+  "bbox": [
+    -47.056400299072266,
+    3.0439999103546143,
+    -3.4560000896453857,
+    13.645999908447266,
+    19.281600952148438,
+    8.918000221252441
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U700_Interco_Body_001",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -47.0,
+        3.26,
+        -3.24,
+        -44.0,
+        3.74,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_002",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -47.0504,
+        3.044,
+        -3.456,
+        -46.9496,
+        3.956,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_003",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -47.056400000000004,
+        3.488,
+        -2.6316,
+        -46.943599999999996,
+        3.512,
+        -2.6076
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_004",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -47.056400000000004,
+        3.8174360635996005,
+        -2.8218,
+        -46.943599999999996,
+        3.8414360635996005,
+        -2.7978
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_005",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -47.056400000000004,
+        3.8174360635996005,
+        -3.2022,
+        -46.943599999999996,
+        3.8414360635996005,
+        -3.1782
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_006",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -47.056400000000004,
+        3.488,
+        -3.3924,
+        -46.943599999999996,
+        3.512,
+        -3.3684
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_007",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -47.056400000000004,
+        3.1585639364003995,
+        -3.2022,
+        -46.943599999999996,
+        3.1825639364003995,
+        -3.1782
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_008",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -47.056400000000004,
+        3.1585639364003995,
+        -2.8218,
+        -46.943599999999996,
+        3.1825639364003995,
+        -2.7978
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_009",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -44.0504,
+        3.044,
+        -3.456,
+        -43.9496,
+        3.956,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_010",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -44.056400000000004,
+        3.488,
+        -2.6316,
+        -43.943599999999996,
+        3.512,
+        -2.6076
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_011",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -44.056400000000004,
+        3.8174360635996005,
+        -2.8218,
+        -43.943599999999996,
+        3.8414360635996005,
+        -2.7978
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_012",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -44.056400000000004,
+        3.8174360635996005,
+        -3.2022,
+        -43.943599999999996,
+        3.8414360635996005,
+        -3.1782
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_013",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -44.056400000000004,
+        3.488,
+        -3.3924,
+        -43.943599999999996,
+        3.512,
+        -3.3684
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_014",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -44.056400000000004,
+        3.1585639364003995,
+        -3.2022,
+        -43.943599999999996,
+        3.1825639364003995,
+        -3.1782
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_015",
+      "material": "Cane_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -44.056400000000004,
+        3.1585639364003995,
+        -2.8218,
+        -43.943599999999996,
+        3.1825639364003995,
+        -2.7978
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_016",
+      "material": "RESIN_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -38.22,
+        15.6,
+        8.28,
+        -37.78,
+        17.2,
+        8.72
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_017",
+      "material": "RESIN_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -38.22,
+        16.98,
+        2.0,
+        -37.78,
+        17.419999999999998,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_018",
+      "material": "RESIN_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -38.0,
+        16.98,
+        1.78,
+        -25.9,
+        17.419999999999998,
+        2.22
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_019",
+      "material": "RESIN_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -26.119999999999997,
+        16.98,
+        -3.0,
+        -25.68,
+        17.419999999999998,
+        2.0
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_020",
+      "material": "RESIN_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -26.119999999999997,
+        10.5,
+        -3.22,
+        -25.68,
+        17.2,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_021",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -38.2816,
+        16.9184,
+        8.2184,
+        -37.7184,
+        17.4816,
+        8.7816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_022",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -38.2816,
+        16.9184,
+        8.2184,
+        -37.7184,
+        17.4816,
+        8.7816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_023",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -38.2816,
+        16.9184,
+        1.7184,
+        -37.7184,
+        17.4816,
+        2.2816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_024",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -38.2816,
+        16.9184,
+        1.7184,
+        -37.7184,
+        17.4816,
+        2.2816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_025",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -26.1816,
+        16.9184,
+        1.7184,
+        -25.618399999999998,
+        17.4816,
+        2.2816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_026",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -26.1816,
+        16.9184,
+        1.7184,
+        -25.618399999999998,
+        17.4816,
+        2.2816
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_027",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -26.1816,
+        16.9184,
+        -3.2816,
+        -25.618399999999998,
+        17.4816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_028",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -26.1816,
+        16.9184,
+        -3.2816,
+        -25.618399999999998,
+        17.4816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_029",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -38.418,
+        15.6,
+        8.082,
+        -37.582,
+        15.6924,
+        8.918
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_030",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -38.2596,
+        15.6924,
+        8.2404,
+        -37.7404,
+        15.766319999999999,
+        8.7596
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_031",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -37.6653,
+        15.592,
+        8.486,
+        -37.637299999999996,
+        15.700399999999998,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_032",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -37.839650000000006,
+        15.592,
+        8.787983058299634,
+        -37.81165,
+        15.700399999999998,
+        8.815983058299633
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_033",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -38.18835,
+        15.592,
+        8.787983058299634,
+        -38.160349999999994,
+        15.700399999999998,
+        8.815983058299633
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_034",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -38.362700000000004,
+        15.592,
+        8.486,
+        -38.3347,
+        15.700399999999998,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_035",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -38.18835,
+        15.592,
+        8.184016941700367,
+        -38.160349999999994,
+        15.700399999999998,
+        8.212016941700366
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_036",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -37.839650000000006,
+        15.592,
+        8.184016941700367,
+        -37.81165,
+        15.700399999999998,
+        8.212016941700366
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_037",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -26.317999999999998,
+        10.5,
+        -3.418,
+        -25.482,
+        10.5924,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_038",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -26.159599999999998,
+        10.5924,
+        -3.2596,
+        -25.6404,
+        10.666319999999999,
+        -2.7404
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_039",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -25.565299999999997,
+        10.492,
+        -3.014,
+        -25.5373,
+        10.600399999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_040",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -25.739649999999997,
+        10.492,
+        -2.712016941700366,
+        -25.71165,
+        10.600399999999999,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_041",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -26.08835,
+        10.492,
+        -2.712016941700366,
+        -26.06035,
+        10.600399999999999,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_042",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -26.2627,
+        10.492,
+        -3.014,
+        -26.2347,
+        10.600399999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_043",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -26.08835,
+        10.492,
+        -3.3159830582996337,
+        -26.06035,
+        10.600399999999999,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_044",
+      "material": "Molasses_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -25.739649999999997,
+        10.492,
+        -3.3159830582996337,
+        -25.71165,
+        10.600399999999999,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_045",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -23.72,
+        16.5,
+        -3.22,
+        -23.28,
+        19.0,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_046",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -23.5,
+        18.78,
+        -3.22,
+        -4.0,
+        19.22,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_047",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -4.22,
+        14.0,
+        -3.22,
+        -3.78,
+        19.0,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_048",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -23.7816,
+        18.7184,
+        -3.2816,
+        -23.2184,
+        19.2816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_049",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -23.7816,
+        18.7184,
+        -3.2816,
+        -23.2184,
+        19.2816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_050",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -4.2816,
+        18.7184,
+        -3.2816,
+        -3.7184,
+        19.2816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_051",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -4.2816,
+        18.7184,
+        -3.2816,
+        -3.7184,
+        19.2816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_052",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -23.918,
+        16.5,
+        -3.418,
+        -23.082,
+        16.5924,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_053",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -23.7596,
+        16.5924,
+        -3.2596,
+        -23.2404,
+        16.666320000000002,
+        -2.7404
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_054",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -23.1653,
+        16.492,
+        -3.014,
+        -23.1373,
+        16.6004,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_055",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -23.33965,
+        16.492,
+        -2.712016941700366,
+        -23.31165,
+        16.6004,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_056",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -23.68835,
+        16.492,
+        -2.712016941700366,
+        -23.66035,
+        16.6004,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_057",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -23.8627,
+        16.492,
+        -3.014,
+        -23.8347,
+        16.6004,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_058",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -23.68835,
+        16.492,
+        -3.3159830582996337,
+        -23.66035,
+        16.6004,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_059",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -23.33965,
+        16.492,
+        -3.3159830582996337,
+        -23.31165,
+        16.6004,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_060",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -4.418,
+        14.0,
+        -3.418,
+        -3.582,
+        14.0924,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_061",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -4.2596,
+        14.0924,
+        -3.2596,
+        -3.7404,
+        14.166319999999999,
+        -2.7404
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_062",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -3.6653,
+        13.992,
+        -3.014,
+        -3.6373,
+        14.100399999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_063",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -3.83965,
+        13.992,
+        -2.712016941700366,
+        -3.81165,
+        14.100399999999999,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_064",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -4.18835,
+        13.992,
+        -2.712016941700366,
+        -4.160349999999999,
+        14.100399999999999,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_065",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -4.3627,
+        13.992,
+        -3.014,
+        -4.3347,
+        14.100399999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_066",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -4.188350000000001,
+        13.992,
+        -3.3159830582996337,
+        -4.16035,
+        14.100399999999999,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_067",
+      "material": "Beer_To_BeerStill",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -3.83965,
+        13.992,
+        -3.3159830582996337,
+        -3.81165,
+        14.100399999999999,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_068",
+      "material": "RESIN_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        11.5,
+        9.82,
+        -3.18,
+        13.6,
+        10.18,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_069",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        11.46,
+        9.658,
+        -3.342,
+        11.54,
+        10.342,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_070",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        11.454,
+        9.988,
+        -2.7267,
+        11.546,
+        10.012,
+        -2.7027
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_071",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        11.454,
+        10.2350770476997,
+        -2.86935,
+        11.546,
+        10.259077047699702,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_072",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        11.454,
+        10.2350770476997,
+        -3.1546499999999997,
+        11.546,
+        10.259077047699702,
+        -3.1306499999999997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_073",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        11.454,
+        9.988,
+        -3.2973,
+        11.546,
+        10.012,
+        -3.2733
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_074",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        11.454,
+        9.740922952300298,
+        -3.15465,
+        11.546,
+        9.7649229523003,
+        -3.13065
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_075",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        11.454,
+        9.740922952300298,
+        -2.86935,
+        11.546,
+        9.7649229523003,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_076",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        13.56,
+        9.658,
+        -3.342,
+        13.639999999999999,
+        10.342,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_077",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        13.554,
+        9.988,
+        -2.7267,
+        13.645999999999999,
+        10.012,
+        -2.7027
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_078",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        13.554,
+        10.2350770476997,
+        -2.86935,
+        13.645999999999999,
+        10.259077047699702,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_079",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        13.554,
+        10.2350770476997,
+        -3.1546499999999997,
+        13.645999999999999,
+        10.259077047699702,
+        -3.1306499999999997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_080",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        13.554,
+        9.988,
+        -3.2973,
+        13.645999999999999,
+        10.012,
+        -3.2733
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_081",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        13.554,
+        9.740922952300298,
+        -3.15465,
+        13.645999999999999,
+        9.7649229523003,
+        -3.13065
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_082",
+      "material": "TallOil_Feed_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        13.554,
+        9.740922952300298,
+        -2.86935,
+        13.645999999999999,
+        9.7649229523003,
+        -2.84535
+      ]
+    }
+  ]
+}

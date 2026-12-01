@@ -1,0 +1,1776 @@
+{
+  "unit_id": "U500_Merox_1_5_Minalk_DIP",
+  "stem": "U500_Merox_1_5_Minalk_DIP_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U500_Merox_1_5_Minalk_DIP_HalfCut.glb",
+  "bodies": 135,
+  "vertices": 20750,
+  "faces": 17384,
+  "nodes": 109,
+  "bbox": [
+    24.424999237060547,
+    0.0,
+    -4.343999862670898,
+    35.974998474121094,
+    17.780000686645508,
+    9.25
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U500_Merox_1_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-203_Merox_Ext_Skirt",
+      "bbox": [
+        26.824,
+        0.0,
+        -4.176,
+        29.176,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_002",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-203_Merox_Ext_Skirt_CutEdgeR",
+      "bbox": [
+        29.056,
+        0.0,
+        -3.054,
+        29.176,
+        2.0,
+        -2.946
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_003",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-203_Merox_Ext_Skirt_CutEdgeL",
+      "bbox": [
+        26.824,
+        0.0,
+        -3.054,
+        26.944,
+        2.0,
+        -2.946
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_004",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_BaseRing",
+      "bbox": [
+        26.656,
+        0.05,
+        -4.344,
+        29.344,
+        0.16999999999999998,
+        -1.656
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_005",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_BaseRing_Neck",
+      "bbox": [
+        26.7256,
+        0.16999999999999998,
+        -4.2744,
+        29.2744,
+        0.266,
+        -1.7256
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_006",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_Shell",
+      "bbox": [
+        26.8,
+        2.0,
+        -4.2,
+        29.2,
+        14.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-203_Merox_Ext_Shell_CutEdgeR",
+      "bbox": [
+        29.12,
+        2.0,
+        -3.036,
+        29.2,
+        14.0,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_008",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-203_Merox_Ext_Shell_CutEdgeL",
+      "bbox": [
+        26.8,
+        2.0,
+        -3.036,
+        26.88,
+        14.0,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_009",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_TopHead_T1",
+      "bbox": [
+        26.8,
+        14.0,
+        -4.2,
+        29.2,
+        14.1,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_010",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_TopHead_T2",
+      "bbox": [
+        26.840889008453118,
+        14.1,
+        -4.159110991546882,
+        29.159110991546882,
+        14.2,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_011",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_TopHead_T3",
+      "bbox": [
+        26.960769515458672,
+        14.2,
+        -4.039230484541326,
+        29.039230484541328,
+        14.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_012",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_TopHead_T4",
+      "bbox": [
+        27.151471862576145,
+        14.3,
+        -3.848528137423857,
+        28.848528137423855,
+        14.4,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_013",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_TopHead_T5",
+      "bbox": [
+        27.4,
+        14.4,
+        -3.6,
+        28.6,
+        14.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_014",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_TopHead_T6",
+      "bbox": [
+        27.689417145876973,
+        14.5,
+        -3.310582854123025,
+        28.310582854123027,
+        14.6,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_015",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_BotHead_T1",
+      "bbox": [
+        26.8,
+        1.9,
+        -4.2,
+        29.2,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_016",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_BotHead_T2",
+      "bbox": [
+        26.840889008453118,
+        1.8,
+        -4.159110991546882,
+        29.159110991546882,
+        1.9,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_017",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_BotHead_T3",
+      "bbox": [
+        26.960769515458672,
+        1.7,
+        -4.039230484541326,
+        29.039230484541328,
+        1.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_018",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_BotHead_T4",
+      "bbox": [
+        27.151471862576145,
+        1.6,
+        -3.848528137423857,
+        28.848528137423855,
+        1.7,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_019",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_BotHead_T5",
+      "bbox": [
+        27.4,
+        1.5,
+        -3.6,
+        28.6,
+        1.6,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_020",
+      "material": "SS304_SATIN",
+      "subtag": "T-203_Merox_Ext_BotHead_T6",
+      "bbox": [
+        27.689417145876973,
+        1.4,
+        -3.310582854123025,
+        28.310582854123027,
+        1.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_021",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-203_Merox_Ext_Tray_1",
+      "bbox": [
+        26.936,
+        3.44,
+        -4.064,
+        29.064,
+        3.56,
+        -1.9360000000000002
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_Downcomer_1",
+      "bbox": [
+        28.527199999999997,
+        2.3599999999999994,
+        -3.5376,
+        28.7272,
+        3.44,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_023",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-203_Merox_Ext_Tray_2",
+      "bbox": [
+        26.936,
+        6.640000000000001,
+        -4.064,
+        29.064,
+        6.760000000000001,
+        -1.9360000000000002
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_024",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_Downcomer_2",
+      "bbox": [
+        27.2728,
+        5.5600000000000005,
+        -3.5376,
+        27.472800000000003,
+        6.640000000000001,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_025",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-203_Merox_Ext_Tray_3",
+      "bbox": [
+        26.936,
+        9.84,
+        -4.064,
+        29.064,
+        9.959999999999999,
+        -1.9360000000000002
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_026",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_Downcomer_3",
+      "bbox": [
+        28.527199999999997,
+        8.76,
+        -3.5376,
+        28.7272,
+        9.84,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_027",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-203_Merox_Ext_Tray_4",
+      "bbox": [
+        26.936,
+        13.040000000000001,
+        -4.064,
+        29.064,
+        13.16,
+        -1.9360000000000002
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_Downcomer_4",
+      "bbox": [
+        27.2728,
+        11.96,
+        -3.5376,
+        27.472800000000003,
+        13.040000000000001,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_029",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "T-203_Merox_Ext_BottomPool",
+      "bbox": [
+        26.9472,
+        2.12,
+        -4.0527999999999995,
+        29.0528,
+        2.96,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_OvhdNozzle",
+      "bbox": [
+        27.712,
+        14.45,
+        -3.288,
+        28.288,
+        15.4,
+        -2.712
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_031",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_PSV_Inlet",
+      "bbox": [
+        27.3844,
+        14.42,
+        -3.2556000000000003,
+        27.535600000000002,
+        14.6888,
+        -3.1044
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_PSV_InletFlange",
+      "bbox": [
+        27.3088,
+        14.42,
+        -3.3312,
+        27.6112,
+        14.4872,
+        -3.0288000000000004
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_PSV_InletFlange_Neck",
+      "bbox": [
+        27.370792,
+        14.4872,
+        -3.2692080000000003,
+        27.549208,
+        14.54096,
+        -3.090792
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        27.572644,
+        14.412,
+        -3.1920960000000003,
+        27.596836,
+        14.495199999999999,
+        -3.167904
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        27.447904,
+        14.412,
+        -3.067356,
+        27.472096,
+        14.495199999999999,
+        -3.043164
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        27.323164000000002,
+        14.412,
+        -3.1920960000000003,
+        27.347356,
+        14.495199999999999,
+        -3.167904
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_037",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        27.447904,
+        14.412,
+        -3.3168360000000003,
+        27.472096,
+        14.495199999999999,
+        -3.292644
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_038",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-203_Merox_Ext_PSV_Body",
+      "bbox": [
+        27.32392,
+        14.6888,
+        -3.3160800000000004,
+        27.59608,
+        14.9912,
+        -3.04392
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_039",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-203_Merox_Ext_PSV_Bonnet",
+      "bbox": [
+        27.35416,
+        14.9912,
+        -3.2858400000000003,
+        27.56584,
+        15.3608,
+        -3.07416
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_040",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-203_Merox_Ext_PSV_Outlet",
+      "bbox": [
+        27.46,
+        14.70392,
+        -3.2724,
+        27.8296,
+        14.88872,
+        -3.0876
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_041",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-204_Merox_Oxd_Skirt",
+      "bbox": [
+        31.324,
+        0.0,
+        -4.176,
+        33.676,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_042",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-204_Merox_Oxd_Skirt_CutEdgeR",
+      "bbox": [
+        33.556,
+        0.0,
+        -3.054,
+        33.676,
+        2.0,
+        -2.946
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_043",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-204_Merox_Oxd_Skirt_CutEdgeL",
+      "bbox": [
+        31.324,
+        0.0,
+        -3.054,
+        31.444,
+        2.0,
+        -2.946
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_044",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_BaseRing",
+      "bbox": [
+        31.156,
+        0.05,
+        -4.344,
+        33.844,
+        0.16999999999999998,
+        -1.656
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_045",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_BaseRing_Neck",
+      "bbox": [
+        31.2256,
+        0.16999999999999998,
+        -4.2744,
+        33.7744,
+        0.266,
+        -1.7256
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_046",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_Shell",
+      "bbox": [
+        31.3,
+        2.0,
+        -4.2,
+        33.7,
+        16.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_047",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-204_Merox_Oxd_Shell_CutEdgeR",
+      "bbox": [
+        33.62,
+        2.0,
+        -3.036,
+        33.7,
+        16.0,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_048",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "T-204_Merox_Oxd_Shell_CutEdgeL",
+      "bbox": [
+        31.3,
+        2.0,
+        -3.036,
+        31.38,
+        16.0,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_049",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_TopHead_T1",
+      "bbox": [
+        31.3,
+        16.0,
+        -4.2,
+        33.7,
+        16.1,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_050",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_TopHead_T2",
+      "bbox": [
+        31.340889008453118,
+        16.1,
+        -4.159110991546882,
+        33.65911099154688,
+        16.2,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_051",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_TopHead_T3",
+      "bbox": [
+        31.460769515458672,
+        16.2,
+        -4.039230484541326,
+        33.53923048454133,
+        16.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_052",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_TopHead_T4",
+      "bbox": [
+        31.651471862576145,
+        16.3,
+        -3.848528137423857,
+        33.348528137423855,
+        16.4,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_053",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_TopHead_T5",
+      "bbox": [
+        31.9,
+        16.4,
+        -3.6,
+        33.1,
+        16.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_054",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_TopHead_T6",
+      "bbox": [
+        32.18941714587697,
+        16.5,
+        -3.310582854123025,
+        32.81058285412303,
+        16.6,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_055",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_BotHead_T1",
+      "bbox": [
+        31.3,
+        1.9,
+        -4.2,
+        33.7,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_056",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_BotHead_T2",
+      "bbox": [
+        31.340889008453118,
+        1.8,
+        -4.159110991546882,
+        33.65911099154688,
+        1.9,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_057",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_BotHead_T3",
+      "bbox": [
+        31.460769515458672,
+        1.7,
+        -4.039230484541326,
+        33.53923048454133,
+        1.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_058",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_BotHead_T4",
+      "bbox": [
+        31.651471862576145,
+        1.6,
+        -3.848528137423857,
+        33.348528137423855,
+        1.7,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_059",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_BotHead_T5",
+      "bbox": [
+        31.9,
+        1.5,
+        -3.6,
+        33.1,
+        1.6,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_060",
+      "material": "PRODUCT_GREEN",
+      "subtag": "T-204_Merox_Oxd_BotHead_T6",
+      "bbox": [
+        32.18941714587697,
+        1.4,
+        -3.310582854123025,
+        32.81058285412303,
+        1.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_061",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "T-204_Merox_Oxd_BottomPool",
+      "bbox": [
+        31.4472,
+        2.12,
+        -4.0527999999999995,
+        33.5528,
+        3.12,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_062",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_OvhdNozzle",
+      "bbox": [
+        32.212,
+        16.450000000000003,
+        -3.288,
+        32.788,
+        17.400000000000002,
+        -2.712
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_063",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_PSV_Inlet",
+      "bbox": [
+        31.8844,
+        16.42,
+        -3.2556000000000003,
+        32.0356,
+        16.6888,
+        -3.1044
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_064",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_PSV_InletFlange",
+      "bbox": [
+        31.8088,
+        16.42,
+        -3.3312,
+        32.111200000000004,
+        16.4872,
+        -3.0288000000000004
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_065",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_PSV_InletFlange_Neck",
+      "bbox": [
+        31.870792,
+        16.4872,
+        -3.2692080000000003,
+        32.049208,
+        16.540960000000002,
+        -3.090792
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_066",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        32.072644000000004,
+        16.412000000000003,
+        -3.1920960000000003,
+        32.096836,
+        16.4952,
+        -3.167904
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_067",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        31.947904,
+        16.412000000000003,
+        -3.067356,
+        31.972096,
+        16.4952,
+        -3.043164
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_068",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        31.823164000000002,
+        16.412000000000003,
+        -3.1920960000000003,
+        31.847356,
+        16.4952,
+        -3.167904
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_069",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        31.947904,
+        16.412000000000003,
+        -3.3168360000000003,
+        31.972096,
+        16.4952,
+        -3.292644
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_070",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-204_Merox_Oxd_PSV_Body",
+      "bbox": [
+        31.82392,
+        16.6888,
+        -3.3160800000000004,
+        32.09608,
+        16.991200000000003,
+        -3.04392
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_071",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-204_Merox_Oxd_PSV_Bonnet",
+      "bbox": [
+        31.85416,
+        16.991200000000003,
+        -3.2858400000000003,
+        32.06584,
+        17.3608,
+        -3.07416
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_072",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-204_Merox_Oxd_PSV_Outlet",
+      "bbox": [
+        31.96,
+        16.70392,
+        -3.2724,
+        32.3296,
+        16.888720000000003,
+        -3.0876
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_073",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-201_Merox_DIP_Saddle",
+      "bbox": [
+        26.96,
+        0.0,
+        7.27,
+        28.04,
+        3.025,
+        9.25
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_074",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-201_Merox_DIP_Saddle",
+      "bbox": [
+        32.36,
+        0.0,
+        7.27,
+        33.44,
+        3.025,
+        9.25
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_075",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_Shell",
+      "bbox": [
+        25.7,
+        2.5,
+        7.0,
+        34.7,
+        5.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_076",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "V-201_Merox_DIP_Shell_CutEdgeTop",
+      "bbox": [
+        25.7,
+        5.395,
+        8.45275,
+        34.7,
+        5.5,
+        8.54725
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_077",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "V-201_Merox_DIP_Shell_CutEdgeBot",
+      "bbox": [
+        25.7,
+        2.5,
+        8.45275,
+        34.7,
+        2.605,
+        8.54725
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_078",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_LeftHead_T1",
+      "bbox": [
+        25.4875,
+        2.5,
+        7.0,
+        25.7,
+        5.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_079",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_LeftHead_T2",
+      "bbox": [
+        25.275,
+        2.5511112605663975,
+        7.0511112605663975,
+        25.4875,
+        5.4488887394336025,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_080",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_LeftHead_T3",
+      "bbox": [
+        25.0625,
+        2.700961894323342,
+        7.200961894323342,
+        25.275,
+        5.299038105676658,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_081",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_LeftHead_T4",
+      "bbox": [
+        24.849999999999998,
+        2.9393398282201786,
+        7.439339828220179,
+        25.0625,
+        5.060660171779821,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_082",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_LeftHead_T5",
+      "bbox": [
+        24.6375,
+        3.25,
+        7.75,
+        24.849999999999998,
+        4.75,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_083",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_LeftHead_T6",
+      "bbox": [
+        24.425,
+        3.611771432346219,
+        8.111771432346218,
+        24.6375,
+        4.3882285676537816,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_084",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_RightHead_T1",
+      "bbox": [
+        34.7,
+        2.5,
+        7.0,
+        34.9125,
+        5.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_085",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_RightHead_T2",
+      "bbox": [
+        34.9125,
+        2.5511112605663975,
+        7.0511112605663975,
+        35.125,
+        5.4488887394336025,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_086",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_RightHead_T3",
+      "bbox": [
+        35.125,
+        2.700961894323342,
+        7.200961894323342,
+        35.337500000000006,
+        5.299038105676658,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_087",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_RightHead_T4",
+      "bbox": [
+        35.337500000000006,
+        2.9393398282201786,
+        7.439339828220179,
+        35.550000000000004,
+        5.060660171779821,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_088",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_RightHead_T5",
+      "bbox": [
+        35.550000000000004,
+        3.25,
+        7.75,
+        35.7625,
+        4.75,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_089",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-201_Merox_DIP_RightHead_T6",
+      "bbox": [
+        35.7625,
+        3.611771432346219,
+        8.111771432346218,
+        35.975,
+        4.3882285676537816,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_090",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "V-201_Merox_DIP_HeavyPhase",
+      "bbox": [
+        25.849999999999998,
+        2.6887,
+        7.2166,
+        34.550000000000004,
+        5.2555000000000005,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_091",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-201_Merox_DIP_TopNozzle",
+      "bbox": [
+        29.87,
+        5.275,
+        7.99,
+        30.529999999999998,
+        6.2,
+        8.65
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_092",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        28.0,
+        15.200000000000001,
+        -3.2,
+        31.3,
+        15.6,
+        -2.8
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_093",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        31.1,
+        12.0,
+        -3.2,
+        31.5,
+        15.4,
+        -2.8
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_094",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        31.044,
+        15.144,
+        -3.2560000000000002,
+        31.556,
+        15.656,
+        -2.7439999999999998
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_095",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        31.044,
+        15.144,
+        -3.2560000000000002,
+        31.556,
+        15.656,
+        -2.7439999999999998
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_096",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        27.958,
+        15.02,
+        -3.38,
+        28.042,
+        15.780000000000001,
+        -2.62
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_097",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        27.951999999999998,
+        15.388,
+        -2.695,
+        28.048000000000002,
+        15.412,
+        -2.671
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_098",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        27.951999999999998,
+        15.662530052999667,
+        -2.8535,
+        28.048000000000002,
+        15.686530052999668,
+        -2.8295
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_099",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        27.951999999999998,
+        15.662530052999667,
+        -3.1705,
+        28.048000000000002,
+        15.686530052999668,
+        -3.1465
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_100",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        27.951999999999998,
+        15.388,
+        -3.329,
+        28.048000000000002,
+        15.412,
+        -3.305
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_101",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        27.951999999999998,
+        15.113469947000333,
+        -3.1705,
+        28.048000000000002,
+        15.137469947000334,
+        -3.1465
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_102",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        27.951999999999998,
+        15.113469947000333,
+        -2.8535,
+        28.048000000000002,
+        15.137469947000334,
+        -2.8295
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_103",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        30.92,
+        12.0,
+        -3.38,
+        31.68,
+        12.084,
+        -2.62
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_104",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        31.064,
+        12.084,
+        -3.2359999999999998,
+        31.536,
+        12.1512,
+        -2.7640000000000002
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_105",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        31.603,
+        11.992,
+        -3.014,
+        31.631,
+        12.091999999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_106",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        31.4445,
+        11.992,
+        -2.7394699470003325,
+        31.4725,
+        12.091999999999999,
+        -2.711469947000333
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_107",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        31.1275,
+        11.992,
+        -2.7394699470003325,
+        31.1555,
+        12.091999999999999,
+        -2.711469947000333
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_108",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        30.969,
+        11.992,
+        -3.014,
+        30.997,
+        12.091999999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_109",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        31.1275,
+        11.992,
+        -3.2885300529996666,
+        31.1555,
+        12.091999999999999,
+        -3.260530052999667
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_110",
+      "material": "Merox1_To_2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        31.4445,
+        11.992,
+        -3.288530052999667,
+        31.4725,
+        12.091999999999999,
+        -3.2605300529996675
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_111",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        32.3,
+        17.200000000000003,
+        -3.0,
+        32.7,
+        17.6,
+        8.3
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_112",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        30.2,
+        17.200000000000003,
+        8.100000000000001,
+        32.5,
+        17.6,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_113",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        30.0,
+        17.200000000000003,
+        8.3,
+        30.4,
+        17.6,
+        8.32
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_114",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        30.0,
+        6.2,
+        8.120000000000001,
+        30.4,
+        17.400000000000002,
+        8.52
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_115",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        32.244,
+        17.144000000000002,
+        8.044,
+        32.756,
+        17.656000000000002,
+        8.556000000000001
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_116",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        32.244,
+        17.144000000000002,
+        8.044,
+        32.756,
+        17.656000000000002,
+        8.556000000000001
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_117",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        29.944,
+        17.144000000000002,
+        8.044,
+        30.456,
+        17.656000000000002,
+        8.556000000000001
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_118",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        29.944,
+        17.144000000000002,
+        8.044,
+        30.456,
+        17.656000000000002,
+        8.556000000000001
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_119",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        29.944,
+        17.144000000000002,
+        8.064,
+        30.456,
+        17.656000000000002,
+        8.576
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_120",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        29.944,
+        17.144000000000002,
+        8.064,
+        30.456,
+        17.656000000000002,
+        8.576
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_121",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        32.12,
+        17.020000000000003,
+        -3.042,
+        32.88,
+        17.78,
+        -2.958
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_122",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        32.805,
+        17.388,
+        -3.0479999999999996,
+        32.829,
+        17.412000000000003,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_123",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        32.646499999999996,
+        17.662530052999667,
+        -3.0479999999999996,
+        32.6705,
+        17.686530052999668,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_124",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        32.3295,
+        17.662530052999667,
+        -3.0479999999999996,
+        32.353500000000004,
+        17.686530052999668,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_125",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        32.171,
+        17.388,
+        -3.0479999999999996,
+        32.195,
+        17.412000000000003,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_126",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        32.329499999999996,
+        17.113469947000336,
+        -3.0479999999999996,
+        32.3535,
+        17.137469947000337,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_127",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        32.646499999999996,
+        17.113469947000336,
+        -3.0479999999999996,
+        32.6705,
+        17.137469947000337,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_128",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        29.82,
+        6.2,
+        7.94,
+        30.58,
+        6.284,
+        8.700000000000001
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_129",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        29.964,
+        6.284,
+        8.084,
+        30.436,
+        6.3511999999999995,
+        8.556000000000001
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_130",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        30.503,
+        6.192,
+        8.306000000000001,
+        30.531,
+        6.292,
+        8.334
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_131",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        30.3445,
+        6.192,
+        8.580530052999668,
+        30.3725,
+        6.292,
+        8.608530052999667
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_132",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        30.0275,
+        6.192,
+        8.580530052999668,
+        30.0555,
+        6.292,
+        8.608530052999667
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_133",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        29.869,
+        6.192,
+        8.306000000000001,
+        29.897,
+        6.292,
+        8.334
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_134",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        30.0275,
+        6.192,
+        8.031469947000334,
+        30.0555,
+        6.292,
+        8.059469947000332
+      ]
+    },
+    {
+      "body_name": "U500_Merox_1_Body_135",
+      "material": "Merox2_To_DIP",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        30.3445,
+        6.192,
+        8.031469947000334,
+        30.3725,
+        6.292,
+        8.059469947000332
+      ]
+    }
+  ]
+}

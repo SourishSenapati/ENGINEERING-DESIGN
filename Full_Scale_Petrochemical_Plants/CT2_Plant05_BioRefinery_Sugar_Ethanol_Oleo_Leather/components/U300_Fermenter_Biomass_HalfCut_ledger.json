@@ -1,0 +1,1048 @@
+{
+  "unit_id": "U300_Fermenter_Biomass",
+  "stem": "U300_Fermenter_Biomass_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_HalfCut.glb",
+  "bodies": 79,
+  "vertices": 11858,
+  "faces": 9612,
+  "nodes": 70,
+  "bbox": [
+    -26.139999389648438,
+    0.0,
+    -5.639999866485596,
+    -13.932000160217285,
+    18.84000015258789,
+    -1.4320000410079956
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U300_Ferment_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-501_Fermenter_Legs",
+      "bbox": [
+        -25.804,
+        0.0,
+        -5.304,
+        -21.196,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_002",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-501_Fermenter_Legs_CutEdgeR",
+      "bbox": [
+        -21.436,
+        0.0,
+        -3.108,
+        -21.196,
+        2.5,
+        -2.892
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_003",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-501_Fermenter_Legs_CutEdgeL",
+      "bbox": [
+        -25.804,
+        0.0,
+        -3.108,
+        -25.564,
+        2.5,
+        -2.892
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_004",
+      "material": "SS304_SATIN",
+      "subtag": "R-501_Fermenter_Jacket",
+      "bbox": [
+        -26.14,
+        3.1,
+        -5.64,
+        -20.86,
+        14.4,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_005",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-501_Fermenter_Jacket_CutEdgeR",
+      "bbox": [
+        -21.06,
+        3.1,
+        -3.09,
+        -20.86,
+        14.4,
+        -2.91
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_006",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-501_Fermenter_Jacket_CutEdgeL",
+      "bbox": [
+        -26.14,
+        3.1,
+        -3.09,
+        -25.94,
+        14.4,
+        -2.91
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_007",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_Vessel",
+      "bbox": [
+        -25.9,
+        2.5,
+        -5.4,
+        -21.1,
+        15.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_008",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-501_Fermenter_Vessel_CutEdgeR",
+      "bbox": [
+        -21.256,
+        2.5,
+        -3.0702000000000003,
+        -21.1,
+        15.0,
+        -2.9297999999999997
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_009",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-501_Fermenter_Vessel_CutEdgeL",
+      "bbox": [
+        -25.9,
+        2.5,
+        -3.0702000000000003,
+        -25.744,
+        15.0,
+        -2.9297999999999997
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_010",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_TopHead_T1",
+      "bbox": [
+        -25.9,
+        15.0,
+        -5.4,
+        -21.1,
+        15.2,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_011",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_TopHead_T2",
+      "bbox": [
+        -25.818221983093764,
+        15.2,
+        -5.318221983093764,
+        -21.181778016906236,
+        15.4,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_012",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_TopHead_T3",
+      "bbox": [
+        -25.578460969082652,
+        15.4,
+        -5.078460969082653,
+        -21.421539030917348,
+        15.6,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_013",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_TopHead_T4",
+      "bbox": [
+        -25.197056274847714,
+        15.6,
+        -4.697056274847714,
+        -21.802943725152286,
+        15.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_014",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_TopHead_T5",
+      "bbox": [
+        -24.7,
+        15.8,
+        -4.2,
+        -22.3,
+        16.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_015",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_TopHead_T6",
+      "bbox": [
+        -24.12116570824605,
+        16.0,
+        -3.6211657082460498,
+        -22.87883429175395,
+        16.2,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_016",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_BotHead_T1",
+      "bbox": [
+        -25.9,
+        2.3,
+        -5.4,
+        -21.1,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_017",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_BotHead_T2",
+      "bbox": [
+        -25.818221983093764,
+        2.1,
+        -5.318221983093764,
+        -21.181778016906236,
+        2.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_018",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_BotHead_T3",
+      "bbox": [
+        -25.578460969082652,
+        1.9,
+        -5.078460969082653,
+        -21.421539030917348,
+        2.1,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_019",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_BotHead_T4",
+      "bbox": [
+        -25.197056274847714,
+        1.7000000000000002,
+        -4.697056274847714,
+        -21.802943725152286,
+        1.9,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_020",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_BotHead_T5",
+      "bbox": [
+        -24.7,
+        1.5,
+        -4.2,
+        -22.3,
+        1.7000000000000002,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_021",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-501_Fermenter_BotHead_T6",
+      "bbox": [
+        -24.12116570824605,
+        1.3,
+        -3.6211657082460498,
+        -22.87883429175395,
+        1.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_022",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-501_Fermenter_Shaft",
+      "bbox": [
+        -23.70196,
+        2.9,
+        -3.20196,
+        -23.29804,
+        17.099999999999998,
+        -2.79804
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_023",
+      "material": "MOTOR_IEC_BLUE",
+      "subtag": "R-501_Fermenter_DriveMotor",
+      "bbox": [
+        -24.22,
+        17.0,
+        -3.7199999999999998,
+        -22.78,
+        18.84,
+        -2.2800000000000002
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_024",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-501_Fermenter_ImpellerDisc_1",
+      "bbox": [
+        -24.75664,
+        6.0,
+        -4.25664,
+        -22.24336,
+        6.12,
+        -1.74336
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_025",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-501_Fermenter_BladesX_1",
+      "bbox": [
+        -24.93616,
+        5.88,
+        -3.05,
+        -22.06384,
+        6.22,
+        -2.95
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_026",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-501_Fermenter_ImpellerDisc_2",
+      "bbox": [
+        -24.75664,
+        10.0,
+        -4.25664,
+        -22.24336,
+        10.12,
+        -1.74336
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_027",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-501_Fermenter_BladesX_2",
+      "bbox": [
+        -24.93616,
+        9.88,
+        -3.05,
+        -22.06384,
+        10.22,
+        -2.95
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_028",
+      "material": "RESIN_AMBER",
+      "subtag": "R-501_Fermenter_FluidBatch",
+      "bbox": [
+        -25.58692,
+        2.65,
+        -5.08692,
+        -21.41308,
+        8.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_029",
+      "material": "PTFE_TEFLON_WHITE",
+      "subtag": "HEPA_02um_Filter",
+      "bbox": [
+        -25.150000000000002,
+        16.5,
+        -4.35,
+        -24.45,
+        18.2,
+        -3.65
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_030",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-502_BiomassPretreat_Skirt",
+      "bbox": [
+        -16.872,
+        0.0,
+        -4.372,
+        -14.128,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_031",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-502_BiomassPretreat_Skirt_CutEdgeR",
+      "bbox": [
+        -14.268,
+        0.0,
+        -3.063,
+        -14.128,
+        2.0,
+        -2.937
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_032",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-502_BiomassPretreat_Skirt_CutEdgeL",
+      "bbox": [
+        -16.872,
+        0.0,
+        -3.063,
+        -16.732,
+        2.0,
+        -2.937
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_BaseRing",
+      "bbox": [
+        -17.068,
+        0.05,
+        -4.568,
+        -13.932,
+        0.16999999999999998,
+        -1.432
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_BaseRing_Neck",
+      "bbox": [
+        -16.9868,
+        0.16999999999999998,
+        -4.4868,
+        -14.0132,
+        0.266,
+        -1.5132
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_035",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_Shell",
+      "bbox": [
+        -16.9,
+        2.0,
+        -4.4,
+        -14.1,
+        12.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_036",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-502_BiomassPretreat_Shell_CutEdgeR",
+      "bbox": [
+        -14.18,
+        2.0,
+        -3.036,
+        -14.1,
+        12.5,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_037",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-502_BiomassPretreat_Shell_CutEdgeL",
+      "bbox": [
+        -16.9,
+        2.0,
+        -3.036,
+        -16.82,
+        12.5,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_038",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_TopHead_T1",
+      "bbox": [
+        -16.9,
+        12.5,
+        -4.4,
+        -14.1,
+        12.616666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_039",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_TopHead_T2",
+      "bbox": [
+        -16.852296156804695,
+        12.616666666666667,
+        -4.352296156804695,
+        -14.147703843195304,
+        12.733333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_040",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_TopHead_T3",
+      "bbox": [
+        -16.712435565298215,
+        12.733333333333333,
+        -4.212435565298215,
+        -14.287564434701785,
+        12.85,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_041",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_TopHead_T4",
+      "bbox": [
+        -16.489949493661168,
+        12.85,
+        -3.9899494936611664,
+        -14.510050506338834,
+        12.966666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_042",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_TopHead_T5",
+      "bbox": [
+        -16.2,
+        12.966666666666667,
+        -3.7,
+        -14.8,
+        13.083333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_043",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_TopHead_T6",
+      "bbox": [
+        -15.86234666314353,
+        13.083333333333334,
+        -3.362346663143529,
+        -15.13765333685647,
+        13.2,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_044",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_BotHead_T1",
+      "bbox": [
+        -16.9,
+        1.8833333333333333,
+        -4.4,
+        -14.1,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_045",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_BotHead_T2",
+      "bbox": [
+        -16.852296156804695,
+        1.7666666666666666,
+        -4.352296156804695,
+        -14.147703843195304,
+        1.8833333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_046",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_BotHead_T3",
+      "bbox": [
+        -16.712435565298215,
+        1.65,
+        -4.212435565298215,
+        -14.287564434701785,
+        1.7666666666666666,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_047",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_BotHead_T4",
+      "bbox": [
+        -16.489949493661168,
+        1.5333333333333334,
+        -3.9899494936611664,
+        -14.510050506338834,
+        1.65,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_048",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_BotHead_T5",
+      "bbox": [
+        -16.2,
+        1.4166666666666665,
+        -3.7,
+        -14.8,
+        1.5333333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_049",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-502_BiomassPretreat_BotHead_T6",
+      "bbox": [
+        -15.86234666314353,
+        1.3,
+        -3.362346663143529,
+        -15.13765333685647,
+        1.4166666666666665,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_050",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_OvhdNozzle",
+      "bbox": [
+        -15.836,
+        13.049999999999999,
+        -3.336,
+        -15.164,
+        14.0,
+        -2.664
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_051",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_PSV_Inlet",
+      "bbox": [
+        -16.2182,
+        12.99,
+        -3.2982,
+        -16.0418,
+        13.3036,
+        -3.1218
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_052",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_PSV_InletFlange",
+      "bbox": [
+        -16.3064,
+        12.99,
+        -3.3864,
+        -15.9536,
+        13.0684,
+        -3.0336
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_053",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_PSV_InletFlange_Neck",
+      "bbox": [
+        -16.234075999999998,
+        13.0684,
+        -3.314076,
+        -16.025924,
+        13.131120000000001,
+        -3.105924
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_054",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -15.998469999999998,
+        12.982000000000001,
+        -3.2239999999999998,
+        -15.970469999999999,
+        13.0764,
+        -3.196
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_055",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -16.144,
+        12.982000000000001,
+        -3.07847,
+        -16.116,
+        13.0764,
+        -3.0504700000000002
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_056",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -16.28953,
+        12.982000000000001,
+        -3.2239999999999998,
+        -16.26153,
+        13.0764,
+        -3.196
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -16.144,
+        12.982000000000001,
+        -3.3695299999999997,
+        -16.116,
+        13.0764,
+        -3.34153
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_058",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-502_BiomassPretreat_PSV_Body",
+      "bbox": [
+        -16.28876,
+        13.3036,
+        -3.36876,
+        -15.97124,
+        13.6564,
+        -3.05124
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_059",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-502_BiomassPretreat_PSV_Bonnet",
+      "bbox": [
+        -16.25348,
+        13.6564,
+        -3.3334799999999998,
+        -16.00652,
+        14.0876,
+        -3.08652
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_060",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-502_BiomassPretreat_PSV_Outlet",
+      "bbox": [
+        -16.13,
+        13.321240000000001,
+        -3.3178,
+        -15.698799999999999,
+        13.53684,
+        -3.1022
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_061",
+      "material": "RESIN_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -20.86,
+        13.8,
+        -3.2,
+        -15.5,
+        14.2,
+        -2.8
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_062",
+      "material": "RESIN_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -21.06,
+        11.0,
+        -3.2,
+        -20.66,
+        14.0,
+        -2.8
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_063",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -21.116,
+        13.744,
+        -3.2560000000000002,
+        -20.604,
+        14.256,
+        -2.7439999999999998
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_064",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -21.116,
+        13.744,
+        -3.2560000000000002,
+        -20.604,
+        14.256,
+        -2.7439999999999998
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_065",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -15.542,
+        13.62,
+        -3.38,
+        -15.458,
+        14.38,
+        -2.62
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_066",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -15.548,
+        13.988,
+        -2.695,
+        -15.452,
+        14.012,
+        -2.671
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_067",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -15.548,
+        14.262530052999667,
+        -2.8535,
+        -15.452,
+        14.286530052999668,
+        -2.8295
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_068",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -15.548,
+        14.262530052999667,
+        -3.1705,
+        -15.452,
+        14.286530052999668,
+        -3.1465
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_069",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -15.548,
+        13.988,
+        -3.329,
+        -15.452,
+        14.012,
+        -3.305
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_070",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -15.548,
+        13.713469947000332,
+        -3.1705,
+        -15.452,
+        13.737469947000333,
+        -3.1465
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_071",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -15.548,
+        13.713469947000332,
+        -2.8535,
+        -15.452,
+        13.737469947000333,
+        -2.8295
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_072",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -21.24,
+        11.0,
+        -3.38,
+        -20.48,
+        11.084,
+        -2.62
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_073",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -21.096,
+        11.084,
+        -3.2359999999999998,
+        -20.624,
+        11.1512,
+        -2.7640000000000002
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_074",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -20.557,
+        10.992,
+        -3.014,
+        -20.529,
+        11.091999999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_075",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -20.7155,
+        10.992,
+        -2.7394699470003325,
+        -20.6875,
+        11.091999999999999,
+        -2.711469947000333
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_076",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -21.0325,
+        10.992,
+        -2.7394699470003325,
+        -21.0045,
+        11.091999999999999,
+        -2.711469947000333
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_077",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -21.191,
+        10.992,
+        -3.014,
+        -21.163,
+        11.091999999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_078",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -21.0325,
+        10.992,
+        -3.2885300529996666,
+        -21.0045,
+        11.091999999999999,
+        -3.260530052999667
+      ]
+    },
+    {
+      "body_name": "U300_Ferment_Body_079",
+      "material": "Hydrolyzate_To_Fermenter",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -20.7155,
+        10.992,
+        -3.288530052999667,
+        -20.6875,
+        11.091999999999999,
+        -3.2605300529996675
+      ]
+    }
+  ]
+}

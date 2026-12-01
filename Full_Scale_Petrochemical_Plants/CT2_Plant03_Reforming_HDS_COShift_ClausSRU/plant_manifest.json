@@ -1,0 +1,595 @@
+{
+  "slug": "CT2_Plant03_Reforming_HDS_COShift_ClausSRU",
+  "title": "Plant 03 (1:1 m): Hydrotreating, 4-Stage Reformer (F1-R4), Isomerization, CO Shift & Claus",
+  "exam_part": "Part I (SR-C05, SR-C07) & Part II (SB-C10..SB-C14)",
+  "elapsed_sec": 750.05,
+  "scale_meta": {
+    "scale": "1:1 meters",
+    "operator_height_m": 1.75,
+    "grid_step_m": 5.0
+  },
+  "modes": {
+    "Complete": {
+      "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.SLDASM",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.glb",
+      "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.obj",
+      "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.mtl",
+      "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_Complete.stl",
+      "sldasm_bytes": 2267053,
+      "step_bytes": 10927434,
+      "glb_bytes": 5107148,
+      "obj_bytes": 11684137,
+      "stl_bytes": 9567384,
+      "bodies": 1081,
+      "vertices": 201346,
+      "faces": 191346
+    },
+    "HalfCut": {
+      "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.SLDASM",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.glb",
+      "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.obj",
+      "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.mtl",
+      "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU_HalfCut.stl",
+      "sldasm_bytes": 2782149,
+      "step_bytes": 25862375,
+      "glb_bytes": 4690612,
+      "obj_bytes": 10440101,
+      "stl_bytes": 8094284,
+      "bodies": 1213,
+      "vertices": 185224,
+      "faces": 161884
+    }
+  },
+  "units_meta": [
+    {
+      "id": "U200_HDT_HDS_Amine",
+      "name": "Naphtha HDS (R-301), V-301 & Amine Scrubber",
+      "pfd": "SR-PFD-10 / SB-PFD-04 / DWG-07",
+      "conditions": "OD 3.2 x 18 m | 250-450 C | Co-Mo (S) + Ni-Mo (N)",
+      "halfcut_inside": "Dual Co-Mo & Ni-Mo catalyst beds, HP H2 Separator & MEA Scrubber trays",
+      "keywords": "C-S hydrogenolysis -> H2S + amine loop to Claus; HDS targets S vs HDT targets S/N/O/olefins"
+    },
+    {
+      "id": "U300_CatReformer_F1_R4",
+      "name": "4-Stage Reformer (R1 2.4m -> R4 3.8m)",
+      "pfd": "SR-PFD-15 / DWG-07",
+      "conditions": "490-525 C | 0.5-0.8% Pt/Al2O3 | Interstage Reheaters F1..F4",
+      "halfcut_inside": "4 progressively wider radial-flow Pt beds alternating with 4 fired heaters",
+      "keywords": "Endothermic naphthene dehydrogenation demands 4 heaters; H2 recycle suppresses coking"
+    },
+    {
+      "id": "U400_Isomerization_AlCl3",
+      "name": "Naphtha Isomerization & AlCl3 Recovery",
+      "pfd": "SB-PFD-03 / 2026 CO2-II",
+      "conditions": "150-200 C | 15-20 bar | H2 + HCl promoter -> RON 88",
+      "halfcut_inside": "Isom bed + AlCl3/HCl overhead stripper & recycle loop",
+      "keywords": "H2 stops hydrocracking/coking; AlCl3 recovered overhead + HCl recycled"
+    },
+    {
+      "id": "U500_SteamRef_HTS_LTS",
+      "name": "Steam Reformer + 2-Stage CO Shift (HTS/LTS)",
+      "pfd": "SB-PFD-06 Panel A / DWG-13",
+      "conditions": "HTS FeO (350-550 C) -> LTS Cu/ZnO (150-250 C) <0.3% CO",
+      "halfcut_inside": "Exposed HTS fast-kinetics iron bed and LTS equilibrium-cooled copper/zinc bed",
+      "keywords": "CO+H2O <-> CO2+H2 (-41 kJ/mol): high T fast kinetics (HTS), low T high eq conv (LTS)"
+    },
+    {
+      "id": "U600_Claus_3Stage_SRU",
+      "name": "3-Stage Claus SRU & Liquid Sulfur Condensers",
+      "pfd": "SB-PFD-06 Panel B / DWG-13",
+      "conditions": "Thermal 1200 C + 3 Al2O3 Beds (89.5% -> 96.0% -> 97.9%)",
+      "halfcut_inside": "Thermal furnace, 3 Al2O3 catalytic beds & bright yellow liquid sulfur condensers",
+      "keywords": "Multi-stage cooling removes liquid S product driving exothermic equilibrium right via Le Chatelier"
+    }
+  ],
+  "flow_paths": [
+    {
+      "name": "Sour Naphtha -> HDS -> F1..R4 -> Isomerization",
+      "color": "#10b981",
+      "pts": [
+        [
+          -40.5,
+          19.0,
+          -3.0
+        ],
+        [
+          -33.5,
+          17.0,
+          -3.0
+        ],
+        [
+          -25.5,
+          7.5,
+          -3.0
+        ],
+        [
+          -18.5,
+          7.5,
+          8.0
+        ],
+        [
+          -4.5,
+          19.8,
+          8.0
+        ],
+        [
+          3.5,
+          16.5,
+          -3.0
+        ],
+        [
+          9.0,
+          12.0,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "name": "Acid Gas (H2S) -> Claus 3-Stage Sulfur Recovery",
+      "color": "#eab308",
+      "pts": [
+        [
+          -33.5,
+          23.2,
+          -3.0
+        ],
+        [
+          -33.5,
+          24.0,
+          -11.0
+        ],
+        [
+          32.5,
+          24.0,
+          -11.0
+        ],
+        [
+          32.5,
+          10.0,
+          -3.0
+        ],
+        [
+          37.5,
+          13.5,
+          -3.0
+        ],
+        [
+          42.5,
+          13.5,
+          -3.0
+        ],
+        [
+          47.5,
+          13.5,
+          -3.0
+        ]
+      ]
+    }
+  ],
+  "labels_3d": [
+    {
+      "kind": "equipment",
+      "unit_id": "U100_Structural_PipeRack",
+      "tag": "1:1 REF",
+      "title": "Operator 1.75m + 10m Rod",
+      "dims": "True 1:1 Meter Scale",
+      "cond": "Reference",
+      "pos": [
+        -47.2,
+        10.5,
+        14.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_HDT_HDS_Amine",
+      "tag": "R-301 / V-301",
+      "title": "HDT Reactor & HP H2 Sep",
+      "dims": "OD 3.2 x 18 m",
+      "cond": "Co-Mo / Ni-Mo",
+      "pos": [
+        -40.5,
+        20.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_HDT_HDS_Amine",
+      "tag": "T-301",
+      "title": "MEA Amine Scrubber",
+      "dims": "OD 2.4 x 22 m",
+      "cond": "H2S -> Claus",
+      "pos": [
+        -33.5,
+        23.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U300_CatReformer_F1_R4",
+      "tag": "F-301..304",
+      "title": "4 Interstage Reheaters",
+      "dims": "4.6 x 4.4 x 9.5 m",
+      "cond": "Endothermic Reheat",
+      "pos": [
+        -15.0,
+        11.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U300_CatReformer_F1_R4",
+      "tag": "R-302..305",
+      "title": "4-Stage Reformer R1..R4",
+      "dims": "OD 2.4 < 2.8 < 3.2 < 3.8 m",
+      "cond": "490-525 C | Pt/Al2O3",
+      "pos": [
+        -11.5,
+        20.5,
+        8.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U400_Isomerization_AlCl3",
+      "tag": "R-305",
+      "title": "Isomerization Reactor",
+      "dims": "OD 2.8 x 15 m",
+      "cond": "150-200 C | H2",
+      "pos": [
+        3.5,
+        16.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U400_Isomerization_AlCl3",
+      "tag": "T-302",
+      "title": "AlCl3 Rec. & HCl Stripper",
+      "dims": "OD 2.2 x 20 m",
+      "cond": "RON 65 -> 88",
+      "pos": [
+        9.0,
+        21.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_SteamRef_HTS_LTS",
+      "tag": "F-305",
+      "title": "Steam Reformer Box",
+      "dims": "6.4 x 5.6 x 14 m",
+      "cond": "CH4 + H2O -> Syngas",
+      "pos": [
+        14.5,
+        16.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_SteamRef_HTS_LTS",
+      "tag": "R-306 / R-307",
+      "title": "HTS (FeO) & LTS (Cu/ZnO)",
+      "dims": "OD 3.2-3.4 x 12 m",
+      "cond": "450 -> 200 C Shift",
+      "pos": [
+        23.8,
+        15.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U600_Claus_3Stage_SRU",
+      "tag": "F-306",
+      "title": "Claus Thermal Furnace",
+      "dims": "4.4 x 4.4 x 9.5 m",
+      "cond": "1200 C | 65% S",
+      "pos": [
+        32.5,
+        11.8,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U600_Claus_3Stage_SRU",
+      "tag": "R-308..310 / E-301..3",
+      "title": "3-Stage Al2O3 Beds + Condensers",
+      "dims": "OD 2.2 x 11 m + Cond.",
+      "cond": "97.9% S Recovery",
+      "pos": [
+        42.5,
+        14.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U200_HDT_HDS_Amine",
+      "tag": "CoMo + NiMo",
+      "title": "Dual S/N Catalyst Beds",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        -40.5,
+        12.0,
+        -2.5
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U300_CatReformer_F1_R4",
+      "tag": "STEPPED R1..R4",
+      "title": "Diameter Steps Up R1->R4",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        -11.5,
+        11.0,
+        8.0
+      ]
+    },
+    {
+      "kind": "stream",
+      "unit_id": "U600_Claus_3Stage_SRU",
+      "tag": "STREAM",
+      "title": "H2S Acid Gas Overhead -> Claus",
+      "dims": "",
+      "cond": "",
+      "pos": [
+        0.0,
+        25.0,
+        -11.0
+      ]
+    }
+  ],
+  "connectivity_audit": {
+    "slug": "CT2_Plant03_Reforming_HDS_COShift_ClausSRU",
+    "equipment_count": 23,
+    "pipe_count": 27,
+    "connected_equipment_count": 23,
+    "orphan_count": 0,
+    "orphans": [],
+    "errors": [],
+    "passed": true
+  },
+  "unit_records": {
+    "U100_Structural_PipeRack_Shared": {
+      "unit_id": "U100_Structural_PipeRack",
+      "stem": "U100_Structural_PipeRack_Shared",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U100_Structural_PipeRack_Shared.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U100_Structural_PipeRack_Shared.glb",
+      "bodies": 75,
+      "vertices": 7368,
+      "faces": 6244,
+      "nodes": 47,
+      "bbox": [
+        -53.0,
+        -0.5,
+        -22.5,
+        53.0,
+        24.0,
+        18.5
+      ]
+    },
+    "U700_Interconnecting_Piping_Shared": {
+      "unit_id": "U700_Interconnecting_Piping",
+      "stem": "U700_Interconnecting_Piping_Shared",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U700_Interconnecting_Piping_Shared.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U700_Interconnecting_Piping_Shared.glb",
+      "bodies": 103,
+      "vertices": 17316,
+      "faces": 16492,
+      "nodes": 43,
+      "bbox": [
+        -47.056400299072266,
+        6.119999885559082,
+        -11.255999565124512,
+        32.880001068115234,
+        24.256000518798828,
+        8.04800033569336
+      ]
+    },
+    "U200_HDT_HDS_Amine_Complete": {
+      "unit_id": "U200_HDT_HDS_Amine",
+      "stem": "U200_HDT_HDS_Amine_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_Complete.glb",
+      "bodies": 120,
+      "vertices": 24618,
+      "faces": 23506,
+      "nodes": 88,
+      "bbox": [
+        -42.29199981689453,
+        0.0,
+        -4.791999816894531,
+        -32.15599822998047,
+        22.899999618530273,
+        9.699999809265137
+      ]
+    },
+    "U200_HDT_HDS_Amine_HalfCut": {
+      "unit_id": "U200_HDT_HDS_Amine",
+      "stem": "U200_HDT_HDS_Amine_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_HalfCut.glb",
+      "bodies": 144,
+      "vertices": 22106,
+      "faces": 18664,
+      "nodes": 112,
+      "bbox": [
+        -42.29199981689453,
+        0.0,
+        -4.791999816894531,
+        -32.15599822998047,
+        22.899999618530273,
+        9.100000381469727
+      ]
+    },
+    "U300_CatReformer_F1_R4_Complete": {
+      "unit_id": "U300_CatReformer_F1_R4",
+      "stem": "U300_CatReformer_F1_R4_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_Complete.glb",
+      "bodies": 287,
+      "vertices": 52353,
+      "faces": 49828,
+      "nodes": 189,
+      "bbox": [
+        -27.799999237060547,
+        0.0,
+        -5.199999809265137,
+        -2.200000047683716,
+        20.154600143432617,
+        10.128000259399414
+      ]
+    },
+    "U300_CatReformer_F1_R4_HalfCut": {
+      "unit_id": "U300_CatReformer_F1_R4",
+      "stem": "U300_CatReformer_F1_R4_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U300_CatReformer_F1_R4_HalfCut.glb",
+      "bodies": 315,
+      "vertices": 47492,
+      "faces": 41748,
+      "nodes": 217,
+      "bbox": [
+        -27.799999237060547,
+        0.0,
+        -5.199999809265137,
+        -2.200000047683716,
+        20.154600143432617,
+        10.128000259399414
+      ]
+    },
+    "U400_Isomerization_AlCl3_Complete": {
+      "unit_id": "U400_Isomerization_AlCl3",
+      "stem": "U400_Isomerization_AlCl3_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_Complete.glb",
+      "bodies": 119,
+      "vertices": 23424,
+      "faces": 22372,
+      "nodes": 87,
+      "bbox": [
+        1.9320000410079956,
+        0.0,
+        -4.567999839782715,
+        12.045999526977539,
+        21.17919921875,
+        -1.4320000410079956
+      ]
+    },
+    "U400_Isomerization_AlCl3_HalfCut": {
+      "unit_id": "U400_Isomerization_AlCl3",
+      "stem": "U400_Isomerization_AlCl3_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U400_Isomerization_AlCl3_HalfCut.glb",
+      "bodies": 131,
+      "vertices": 20932,
+      "faces": 18308,
+      "nodes": 99,
+      "bbox": [
+        1.9320000410079956,
+        0.0,
+        -4.567999839782715,
+        12.045999526977539,
+        21.17919921875,
+        -1.4320000410079956
+      ]
+    },
+    "U500_SteamRef_HTS_LTS_Complete": {
+      "unit_id": "U500_SteamRef_HTS_LTS",
+      "stem": "U500_SteamRef_HTS_LTS_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_Complete.glb",
+      "bodies": 107,
+      "vertices": 21074,
+      "faces": 20120,
+      "nodes": 84,
+      "bbox": [
+        11.300000190734863,
+        0.0,
+        -5.800000190734863,
+        28.40399932861328,
+        14.529999732971191,
+        6.880000114440918
+      ]
+    },
+    "U500_SteamRef_HTS_LTS_HalfCut": {
+      "unit_id": "U500_SteamRef_HTS_LTS",
+      "stem": "U500_SteamRef_HTS_LTS_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U500_SteamRef_HTS_LTS_HalfCut.glb",
+      "bodies": 120,
+      "vertices": 18612,
+      "faces": 16068,
+      "nodes": 97,
+      "bbox": [
+        11.300000190734863,
+        0.0,
+        -5.800000190734863,
+        28.40399932861328,
+        14.529999732971191,
+        6.880000114440918
+      ]
+    },
+    "U600_Claus_3Stage_SRU_Complete": {
+      "unit_id": "U600_Claus_3Stage_SRU",
+      "stem": "U600_Claus_3Stage_SRU_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_Complete.glb",
+      "bodies": 270,
+      "vertices": 55193,
+      "faces": 52784,
+      "nodes": 161,
+      "bbox": [
+        30.299999237060547,
+        0.0,
+        -5.199999809265137,
+        51.04600143432617,
+        13.730400085449219,
+        7.949999809265137
+      ]
+    },
+    "U600_Claus_3Stage_SRU_HalfCut": {
+      "unit_id": "U600_Claus_3Stage_SRU",
+      "stem": "U600_Claus_3Stage_SRU_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_HalfCut.glb",
+      "bodies": 325,
+      "vertices": 51398,
+      "faces": 44360,
+      "nodes": 216,
+      "bbox": [
+        30.299999237060547,
+        0.0,
+        -5.199999809265137,
+        51.04600143432617,
+        13.730400085449219,
+        7.474999904632568
+      ]
+    }
+  }
+}

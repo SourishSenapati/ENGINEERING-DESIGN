@@ -1,0 +1,3440 @@
+{
+  "unit_id": "U600_Naphtha_Stabilizer",
+  "stem": "U600_Naphtha_Stabilizer_Complete",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_Complete.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_Complete.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_Complete.glb",
+  "bodies": 263,
+  "vertices": 50345,
+  "faces": 48056,
+  "nodes": 198,
+  "bbox": [
+    27.065000534057617,
+    0.0,
+    -4.843999862670898,
+    42.54600143432617,
+    31.404800415039062,
+    9.100000381469727
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U600_Naphtha_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-104_GPSep_Saddle",
+      "bbox": [
+        28.84,
+        0.0,
+        7.098,
+        29.56,
+        3.785,
+        8.55
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_002",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-104_GPSep_Saddle",
+      "bbox": [
+        32.44,
+        0.0,
+        7.098,
+        33.16,
+        3.785,
+        8.55
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_003",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-104_GPSep_Shell",
+      "bbox": [
+        28.0,
+        3.4,
+        6.9,
+        34.0,
+        5.6,
+        9.1
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_004",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-104_GPSep_LeftHead",
+      "bbox": [
+        27.065,
+        3.4,
+        6.9,
+        28.0,
+        5.6,
+        9.1
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_005",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-104_GPSep_RightHead",
+      "bbox": [
+        34.0,
+        3.4,
+        6.9,
+        34.935,
+        5.6,
+        9.1
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_006",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-104_GPSep_TopNozzle",
+      "bbox": [
+        30.758,
+        5.4350000000000005,
+        7.626,
+        31.242,
+        6.3,
+        8.110000000000001
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_007",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-103_PrimAbs_Skirt",
+      "bbox": [
+        29.52,
+        0.0,
+        -4.48,
+        31.48,
+        2.5,
+        -2.52
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_008",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_BaseRing",
+      "bbox": [
+        29.38,
+        0.05,
+        -4.62,
+        31.62,
+        0.16999999999999998,
+        -2.38
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_009",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_BaseRing_Neck",
+      "bbox": [
+        29.438,
+        0.16999999999999998,
+        -4.562,
+        31.562,
+        0.266,
+        -2.4379999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_010",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_BaseRing_Bolts_01",
+      "bbox": [
+        31.529,
+        0.042,
+        -3.514,
+        31.557,
+        0.178,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_011",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_BaseRing_Bolts_02",
+      "bbox": [
+        31.22351237277757,
+        0.042,
+        -2.7764876272224304,
+        31.25151237277757,
+        0.178,
+        -2.748487627222431
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_012",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_BaseRing_Bolts_03",
+      "bbox": [
+        30.486,
+        0.042,
+        -2.4709999999999996,
+        30.514,
+        0.178,
+        -2.443
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_013",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_BaseRing_Bolts_04",
+      "bbox": [
+        29.74848762722243,
+        0.042,
+        -2.7764876272224304,
+        29.77648762722243,
+        0.178,
+        -2.748487627222431
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_014",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_BaseRing_Bolts_05",
+      "bbox": [
+        29.443,
+        0.042,
+        -3.514,
+        29.471,
+        0.178,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_015",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_BaseRing_Bolts_06",
+      "bbox": [
+        29.74848762722243,
+        0.042,
+        -4.25151237277757,
+        29.77648762722243,
+        0.178,
+        -4.223512372777569
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_016",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_BaseRing_Bolts_07",
+      "bbox": [
+        30.486,
+        0.042,
+        -4.557,
+        30.514,
+        0.178,
+        -4.529
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_017",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_BaseRing_Bolts_08",
+      "bbox": [
+        31.22351237277757,
+        0.042,
+        -4.25151237277757,
+        31.25151237277757,
+        0.178,
+        -4.223512372777569
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_018",
+      "material": "SS304_SATIN",
+      "subtag": "T-103_PrimAbs_Shell",
+      "bbox": [
+        29.5,
+        2.5,
+        -4.5,
+        31.5,
+        21.5,
+        -2.5
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_019",
+      "material": "SS304_SATIN",
+      "subtag": "T-103_PrimAbs_TopHead",
+      "bbox": [
+        29.5,
+        21.5,
+        -4.5,
+        31.5,
+        22.0,
+        -2.5
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_020",
+      "material": "SS304_SATIN",
+      "subtag": "T-103_PrimAbs_BotHead",
+      "bbox": [
+        29.5,
+        2.0,
+        -4.5,
+        31.5,
+        2.5,
+        -2.5
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_021",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-103_PrimAbs_Tray_1",
+      "bbox": [
+        29.626,
+        4.779999999999999,
+        -4.374,
+        31.374,
+        4.9319999999999995,
+        -2.626
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_Downcomer_1",
+      "bbox": [
+        30.9152,
+        3.411999999999999,
+        -3.9416,
+        31.1152,
+        4.779999999999999,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_023",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-103_PrimAbs_Tray_2",
+      "bbox": [
+        29.626,
+        8.58,
+        -4.374,
+        31.374,
+        8.732,
+        -2.626
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_024",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_Downcomer_2",
+      "bbox": [
+        29.8848,
+        7.212,
+        -3.9416,
+        30.0848,
+        8.58,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_025",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-103_PrimAbs_Tray_3",
+      "bbox": [
+        29.626,
+        12.379999999999999,
+        -4.374,
+        31.374,
+        12.531999999999998,
+        -2.626
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_026",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_Downcomer_3",
+      "bbox": [
+        30.9152,
+        11.011999999999999,
+        -3.9416,
+        31.1152,
+        12.379999999999999,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_027",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-103_PrimAbs_Tray_4",
+      "bbox": [
+        29.626,
+        16.18,
+        -4.374,
+        31.374,
+        16.332,
+        -2.626
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_Downcomer_4",
+      "bbox": [
+        29.8848,
+        14.812,
+        -3.9416,
+        30.0848,
+        16.18,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_029",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-103_PrimAbs_Tray_5",
+      "bbox": [
+        29.626,
+        19.98,
+        -4.374,
+        31.374,
+        20.132,
+        -2.626
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_Downcomer_5",
+      "bbox": [
+        30.9152,
+        18.612000000000002,
+        -3.9416,
+        31.1152,
+        19.98,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_031",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_OvhdNozzle",
+      "bbox": [
+        30.26,
+        21.85,
+        -3.74,
+        30.74,
+        22.8,
+        -3.26
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_PSV_Inlet",
+      "bbox": [
+        29.978,
+        21.85,
+        -3.722,
+        30.122,
+        22.106,
+        -3.578
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_PSV_InletFlange",
+      "bbox": [
+        29.906000000000002,
+        21.85,
+        -3.794,
+        30.194,
+        21.914,
+        -3.506
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_PSV_InletFlange_Neck",
+      "bbox": [
+        29.965040000000002,
+        21.914,
+        -3.73496,
+        30.13496,
+        21.965200000000003,
+        -3.5650399999999998
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        30.15728,
+        21.842000000000002,
+        -3.66152,
+        30.180320000000002,
+        21.922,
+        -3.63848
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        30.03848,
+        21.842000000000002,
+        -3.54272,
+        30.06152,
+        21.922,
+        -3.51968
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_037",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        29.91968,
+        21.842000000000002,
+        -3.66152,
+        29.94272,
+        21.922,
+        -3.63848
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_038",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        30.03848,
+        21.842000000000002,
+        -3.7803199999999997,
+        30.06152,
+        21.922,
+        -3.7572799999999997
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_039",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-103_PrimAbs_PSV_Body",
+      "bbox": [
+        29.9204,
+        22.106,
+        -3.7796,
+        30.1796,
+        22.394000000000002,
+        -3.5204
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_040",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-103_PrimAbs_PSV_Bonnet",
+      "bbox": [
+        29.9492,
+        22.394000000000002,
+        -3.7508,
+        30.1508,
+        22.746000000000002,
+        -3.5492
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_041",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-103_PrimAbs_PSV_Outlet",
+      "bbox": [
+        30.05,
+        22.1204,
+        -3.738,
+        30.402,
+        22.296400000000002,
+        -3.562
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_042",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-104_Stripper_Skirt",
+      "bbox": [
+        33.922,
+        0.0,
+        -4.578,
+        36.078,
+        2.5,
+        -2.4219999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_043",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_BaseRing",
+      "bbox": [
+        33.768,
+        0.05,
+        -4.732,
+        36.232,
+        0.16999999999999998,
+        -2.268
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_044",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_BaseRing_Neck",
+      "bbox": [
+        33.8318,
+        0.16999999999999998,
+        -4.668200000000001,
+        36.1682,
+        0.266,
+        -2.3318
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_045",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_BaseRing_Bolts_01",
+      "bbox": [
+        36.1333,
+        0.042,
+        -3.514,
+        36.161300000000004,
+        0.178,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_046",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_BaseRing_Bolts_02",
+      "bbox": [
+        35.797263610055325,
+        0.042,
+        -2.7027363899446737,
+        35.82526361005533,
+        0.178,
+        -2.674736389944674
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_047",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_BaseRing_Bolts_03",
+      "bbox": [
+        34.986,
+        0.042,
+        -2.3666999999999994,
+        35.014,
+        0.178,
+        -2.3387
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_048",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_BaseRing_Bolts_04",
+      "bbox": [
+        34.17473638994467,
+        0.042,
+        -2.7027363899446737,
+        34.202736389944675,
+        0.178,
+        -2.674736389944674
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_049",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_BaseRing_Bolts_05",
+      "bbox": [
+        33.838699999999996,
+        0.042,
+        -3.514,
+        33.8667,
+        0.178,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_050",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_BaseRing_Bolts_06",
+      "bbox": [
+        34.17473638994467,
+        0.042,
+        -4.325263610055326,
+        34.202736389944675,
+        0.178,
+        -4.297263610055325
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_051",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_BaseRing_Bolts_07",
+      "bbox": [
+        34.986,
+        0.042,
+        -4.661300000000001,
+        35.014,
+        0.178,
+        -4.6333
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_052",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_BaseRing_Bolts_08",
+      "bbox": [
+        35.797263610055325,
+        0.042,
+        -4.325263610055327,
+        35.82526361005533,
+        0.178,
+        -4.297263610055326
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_053",
+      "material": "SS304_SATIN",
+      "subtag": "T-104_Stripper_Shell",
+      "bbox": [
+        33.9,
+        2.5,
+        -4.6,
+        36.1,
+        25.5,
+        -2.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_054",
+      "material": "SS304_SATIN",
+      "subtag": "T-104_Stripper_TopHead",
+      "bbox": [
+        33.9,
+        25.5,
+        -4.6,
+        36.1,
+        26.05,
+        -2.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_055",
+      "material": "SS304_SATIN",
+      "subtag": "T-104_Stripper_BotHead",
+      "bbox": [
+        33.9,
+        1.95,
+        -4.6,
+        36.1,
+        2.5,
+        -2.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_056",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-104_Stripper_Tray_1",
+      "bbox": [
+        34.031,
+        5.26,
+        -4.469,
+        35.969,
+        5.444,
+        -2.531
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_Downcomer_1",
+      "bbox": [
+        35.471199999999996,
+        3.88,
+        -3.9896,
+        35.6712,
+        5.26,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_058",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-104_Stripper_Tray_2",
+      "bbox": [
+        34.031,
+        8.940000000000001,
+        -4.469,
+        35.969,
+        9.124,
+        -2.531
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_059",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_Downcomer_2",
+      "bbox": [
+        34.3288,
+        7.560000000000001,
+        -3.9896,
+        34.528800000000004,
+        8.940000000000001,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_060",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-104_Stripper_Tray_3",
+      "bbox": [
+        34.031,
+        12.620000000000001,
+        -4.469,
+        35.969,
+        12.804,
+        -2.531
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_061",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_Downcomer_3",
+      "bbox": [
+        35.471199999999996,
+        11.24,
+        -3.9896,
+        35.6712,
+        12.620000000000001,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_062",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-104_Stripper_Tray_4",
+      "bbox": [
+        34.031,
+        16.3,
+        -4.469,
+        35.969,
+        16.484,
+        -2.531
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_063",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_Downcomer_4",
+      "bbox": [
+        34.3288,
+        14.92,
+        -3.9896,
+        34.528800000000004,
+        16.3,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_064",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-104_Stripper_Tray_5",
+      "bbox": [
+        34.031,
+        19.980000000000004,
+        -4.469,
+        35.969,
+        20.164000000000005,
+        -2.531
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_065",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_Downcomer_5",
+      "bbox": [
+        35.471199999999996,
+        18.600000000000005,
+        -3.9896,
+        35.6712,
+        19.980000000000004,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_066",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-104_Stripper_Tray_6",
+      "bbox": [
+        34.031,
+        23.660000000000004,
+        -4.469,
+        35.969,
+        23.844000000000005,
+        -2.531
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_067",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_Downcomer_6",
+      "bbox": [
+        34.3288,
+        22.280000000000005,
+        -3.9896,
+        34.528800000000004,
+        23.660000000000004,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_068",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_OvhdNozzle",
+      "bbox": [
+        34.736,
+        25.900000000000002,
+        -3.7640000000000002,
+        35.264,
+        26.85,
+        -3.2359999999999998
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_069",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_PSV_Inlet",
+      "bbox": [
+        34.433,
+        25.885,
+        -3.737,
+        34.577000000000005,
+        26.141000000000002,
+        -3.593
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_070",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_PSV_InletFlange",
+      "bbox": [
+        34.361000000000004,
+        25.885,
+        -3.809,
+        34.649,
+        25.949,
+        -3.521
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_071",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_PSV_InletFlange_Neck",
+      "bbox": [
+        34.42004,
+        25.949,
+        -3.74996,
+        34.589960000000005,
+        26.000200000000003,
+        -3.58004
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_072",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        34.612280000000005,
+        25.877000000000002,
+        -3.67652,
+        34.63532,
+        25.957,
+        -3.65348
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_073",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        34.493480000000005,
+        25.877000000000002,
+        -3.55772,
+        34.51652,
+        25.957,
+        -3.5346800000000003
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_074",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        34.374680000000005,
+        25.877000000000002,
+        -3.67652,
+        34.39772,
+        25.957,
+        -3.65348
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_075",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        34.493480000000005,
+        25.877000000000002,
+        -3.79532,
+        34.51652,
+        25.957,
+        -3.77228
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_076",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-104_Stripper_PSV_Body",
+      "bbox": [
+        34.3754,
+        26.141000000000002,
+        -3.7946,
+        34.634600000000006,
+        26.429000000000002,
+        -3.5354
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_077",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-104_Stripper_PSV_Bonnet",
+      "bbox": [
+        34.4042,
+        26.429000000000002,
+        -3.7658,
+        34.6058,
+        26.781000000000002,
+        -3.5642
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_078",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-104_Stripper_PSV_Outlet",
+      "bbox": [
+        34.505,
+        26.1554,
+        -3.753,
+        34.857,
+        26.331400000000002,
+        -3.577
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_079",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-105_Debutaniser_Skirt",
+      "bbox": [
+        38.623999999999995,
+        0.0,
+        -4.676,
+        40.976,
+        2.5,
+        -2.324
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_080",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_BaseRing",
+      "bbox": [
+        38.455999999999996,
+        0.05,
+        -4.844,
+        41.144,
+        0.16999999999999998,
+        -2.1559999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_081",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_BaseRing_Neck",
+      "bbox": [
+        38.5256,
+        0.16999999999999998,
+        -4.7744,
+        41.0744,
+        0.266,
+        -2.2256
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_082",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_BaseRing_Bolts_01",
+      "bbox": [
+        41.0376,
+        0.042,
+        -3.514,
+        41.0656,
+        0.178,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_083",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_BaseRing_Bolts_02",
+      "bbox": [
+        40.671014847333076,
+        0.042,
+        -2.628985152666917,
+        40.69901484733308,
+        0.178,
+        -2.6009851526669174
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_084",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_BaseRing_Bolts_03",
+      "bbox": [
+        39.785999999999994,
+        0.042,
+        -2.2624,
+        39.814,
+        0.178,
+        -2.2344000000000004
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_085",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_BaseRing_Bolts_04",
+      "bbox": [
+        38.90098515266691,
+        0.042,
+        -2.628985152666917,
+        38.92898515266692,
+        0.178,
+        -2.6009851526669174
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_086",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_BaseRing_Bolts_05",
+      "bbox": [
+        38.53439999999999,
+        0.042,
+        -3.514,
+        38.5624,
+        0.178,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_087",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_BaseRing_Bolts_06",
+      "bbox": [
+        38.90098515266691,
+        0.042,
+        -4.399014847333083,
+        38.92898515266692,
+        0.178,
+        -4.3710148473330825
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_088",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_BaseRing_Bolts_07",
+      "bbox": [
+        39.785999999999994,
+        0.042,
+        -4.7656,
+        39.814,
+        0.178,
+        -4.7376
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_089",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_BaseRing_Bolts_08",
+      "bbox": [
+        40.671014847333076,
+        0.042,
+        -4.399014847333083,
+        40.69901484733308,
+        0.178,
+        -4.3710148473330825
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_090",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-105_Debutaniser_Shell",
+      "bbox": [
+        38.599999999999994,
+        2.5,
+        -4.7,
+        41.0,
+        29.5,
+        -2.3
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_091",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-105_Debutaniser_TopHead",
+      "bbox": [
+        38.599999999999994,
+        29.5,
+        -4.7,
+        41.0,
+        30.1,
+        -2.3
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_092",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-105_Debutaniser_BotHead",
+      "bbox": [
+        38.599999999999994,
+        1.9,
+        -4.7,
+        41.0,
+        2.5,
+        -2.3
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_093",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-105_Debutaniser_Tray_1",
+      "bbox": [
+        38.736,
+        5.74,
+        -4.564,
+        40.864,
+        5.956,
+        -2.436
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_094",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_Downcomer_1",
+      "bbox": [
+        40.3272,
+        4.351428571428571,
+        -4.0376,
+        40.5272,
+        5.74,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_095",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-105_Debutaniser_Tray_2",
+      "bbox": [
+        38.736,
+        9.34,
+        -4.564,
+        40.864,
+        9.556,
+        -2.436
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_096",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_Downcomer_2",
+      "bbox": [
+        39.072799999999994,
+        7.951428571428571,
+        -4.0376,
+        39.2728,
+        9.34,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_097",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-105_Debutaniser_Tray_3",
+      "bbox": [
+        38.736,
+        12.940000000000001,
+        -4.564,
+        40.864,
+        13.156,
+        -2.436
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_098",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_Downcomer_3",
+      "bbox": [
+        40.3272,
+        11.551428571428573,
+        -4.0376,
+        40.5272,
+        12.940000000000001,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_099",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-105_Debutaniser_Tray_4",
+      "bbox": [
+        38.736,
+        16.54,
+        -4.564,
+        40.864,
+        16.756,
+        -2.436
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_100",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_Downcomer_4",
+      "bbox": [
+        39.072799999999994,
+        15.151428571428571,
+        -4.0376,
+        39.2728,
+        16.54,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_101",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-105_Debutaniser_Tray_5",
+      "bbox": [
+        38.736,
+        20.14,
+        -4.564,
+        40.864,
+        20.356,
+        -2.436
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_102",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_Downcomer_5",
+      "bbox": [
+        40.3272,
+        18.751428571428573,
+        -4.0376,
+        40.5272,
+        20.14,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_103",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-105_Debutaniser_Tray_6",
+      "bbox": [
+        38.736,
+        23.740000000000002,
+        -4.564,
+        40.864,
+        23.956000000000003,
+        -2.436
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_104",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_Downcomer_6",
+      "bbox": [
+        39.072799999999994,
+        22.351428571428574,
+        -4.0376,
+        39.2728,
+        23.740000000000002,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_105",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-105_Debutaniser_Tray_7",
+      "bbox": [
+        38.736,
+        27.340000000000003,
+        -4.564,
+        40.864,
+        27.556000000000004,
+        -2.436
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_106",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_Downcomer_7",
+      "bbox": [
+        40.3272,
+        25.951428571428576,
+        -4.0376,
+        40.5272,
+        27.340000000000003,
+        -3.4
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_107",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_OvhdNozzle",
+      "bbox": [
+        39.512,
+        29.950000000000003,
+        -3.788,
+        40.087999999999994,
+        30.900000000000002,
+        -3.212
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_108",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_PSV_Inlet",
+      "bbox": [
+        39.1844,
+        29.92,
+        -3.7556000000000003,
+        39.3356,
+        30.1888,
+        -3.6044
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_109",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_PSV_InletFlange",
+      "bbox": [
+        39.108799999999995,
+        29.92,
+        -3.8312,
+        39.4112,
+        29.9872,
+        -3.5288000000000004
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_110",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_PSV_InletFlange_Neck",
+      "bbox": [
+        39.170792,
+        29.9872,
+        -3.7692080000000003,
+        39.349208,
+        30.040960000000002,
+        -3.590792
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_111",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        39.372644,
+        29.912000000000003,
+        -3.6920960000000003,
+        39.396836,
+        29.9952,
+        -3.667904
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_112",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        39.247904,
+        29.912000000000003,
+        -3.567356,
+        39.272096,
+        29.9952,
+        -3.543164
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_113",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        39.123163999999996,
+        29.912000000000003,
+        -3.6920960000000003,
+        39.147355999999995,
+        29.9952,
+        -3.667904
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_114",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        39.247904,
+        29.912000000000003,
+        -3.8168360000000003,
+        39.272096,
+        29.9952,
+        -3.792644
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_115",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-105_Debutaniser_PSV_Body",
+      "bbox": [
+        39.12392,
+        30.1888,
+        -3.8160800000000004,
+        39.39608,
+        30.491200000000003,
+        -3.54392
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_116",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-105_Debutaniser_PSV_Bonnet",
+      "bbox": [
+        39.15416,
+        30.491200000000003,
+        -3.7858400000000003,
+        39.36584,
+        30.8608,
+        -3.57416
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_117",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-105_Debutaniser_PSV_Outlet",
+      "bbox": [
+        39.26,
+        30.20392,
+        -3.7724,
+        39.629599999999996,
+        30.388720000000003,
+        -3.5876
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_118",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-106_Depropaniser_Skirt",
+      "bbox": [
+        36.02,
+        0.0,
+        6.52,
+        37.98,
+        2.5,
+        8.48
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_119",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_BaseRing",
+      "bbox": [
+        35.88,
+        0.05,
+        6.38,
+        38.12,
+        0.16999999999999998,
+        8.620000000000001
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_120",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_BaseRing_Neck",
+      "bbox": [
+        35.938,
+        0.16999999999999998,
+        6.438,
+        38.062,
+        0.266,
+        8.562
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_121",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_BaseRing_Bolts_01",
+      "bbox": [
+        38.028999999999996,
+        0.042,
+        7.486,
+        38.057,
+        0.178,
+        7.514
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_122",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_BaseRing_Bolts_02",
+      "bbox": [
+        37.72351237277756,
+        0.042,
+        8.22351237277757,
+        37.75151237277757,
+        0.178,
+        8.251512372777569
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_123",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_BaseRing_Bolts_03",
+      "bbox": [
+        36.986,
+        0.042,
+        8.529,
+        37.014,
+        0.178,
+        8.556999999999999
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_124",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_BaseRing_Bolts_04",
+      "bbox": [
+        36.24848762722243,
+        0.042,
+        8.22351237277757,
+        36.27648762722244,
+        0.178,
+        8.251512372777569
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_125",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_BaseRing_Bolts_05",
+      "bbox": [
+        35.943,
+        0.042,
+        7.486,
+        35.971000000000004,
+        0.178,
+        7.514
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_126",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_BaseRing_Bolts_06",
+      "bbox": [
+        36.24848762722243,
+        0.042,
+        6.74848762722243,
+        36.27648762722244,
+        0.178,
+        6.776487627222431
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_127",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_BaseRing_Bolts_07",
+      "bbox": [
+        36.986,
+        0.042,
+        6.443,
+        37.014,
+        0.178,
+        6.471
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_128",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_BaseRing_Bolts_08",
+      "bbox": [
+        37.72351237277756,
+        0.042,
+        6.74848762722243,
+        37.75151237277757,
+        0.178,
+        6.776487627222431
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_129",
+      "material": "SS304_SATIN",
+      "subtag": "T-106_Depropaniser_Shell",
+      "bbox": [
+        36.0,
+        2.5,
+        6.5,
+        38.0,
+        27.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_130",
+      "material": "SS304_SATIN",
+      "subtag": "T-106_Depropaniser_TopHead",
+      "bbox": [
+        36.0,
+        27.5,
+        6.5,
+        38.0,
+        28.0,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_131",
+      "material": "SS304_SATIN",
+      "subtag": "T-106_Depropaniser_BotHead",
+      "bbox": [
+        36.0,
+        2.0,
+        6.5,
+        38.0,
+        2.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_132",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-106_Depropaniser_Tray_1",
+      "bbox": [
+        36.126,
+        5.5,
+        6.626,
+        37.874,
+        5.7,
+        8.374
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_133",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_Downcomer_1",
+      "bbox": [
+        37.4152,
+        4.0,
+        7.0584,
+        37.6152,
+        5.5,
+        7.6
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_134",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-106_Depropaniser_Tray_2",
+      "bbox": [
+        36.126,
+        9.5,
+        6.626,
+        37.874,
+        9.7,
+        8.374
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_135",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_Downcomer_2",
+      "bbox": [
+        36.3848,
+        8.0,
+        7.0584,
+        36.5848,
+        9.5,
+        7.6
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_136",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-106_Depropaniser_Tray_3",
+      "bbox": [
+        36.126,
+        13.5,
+        6.626,
+        37.874,
+        13.7,
+        8.374
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_137",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_Downcomer_3",
+      "bbox": [
+        37.4152,
+        12.0,
+        7.0584,
+        37.6152,
+        13.5,
+        7.6
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_138",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-106_Depropaniser_Tray_4",
+      "bbox": [
+        36.126,
+        17.5,
+        6.626,
+        37.874,
+        17.7,
+        8.374
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_139",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_Downcomer_4",
+      "bbox": [
+        36.3848,
+        16.0,
+        7.0584,
+        36.5848,
+        17.5,
+        7.6
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_140",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-106_Depropaniser_Tray_5",
+      "bbox": [
+        36.126,
+        21.5,
+        6.626,
+        37.874,
+        21.7,
+        8.374
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_141",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_Downcomer_5",
+      "bbox": [
+        37.4152,
+        20.0,
+        7.0584,
+        37.6152,
+        21.5,
+        7.6
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_142",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-106_Depropaniser_Tray_6",
+      "bbox": [
+        36.126,
+        25.5,
+        6.626,
+        37.874,
+        25.7,
+        8.374
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_143",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_Downcomer_6",
+      "bbox": [
+        36.3848,
+        24.0,
+        7.0584,
+        36.5848,
+        25.5,
+        7.6
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_144",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_OvhdNozzle",
+      "bbox": [
+        36.76,
+        27.85,
+        7.26,
+        37.24,
+        28.8,
+        7.74
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_145",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_PSV_Inlet",
+      "bbox": [
+        36.477999999999994,
+        27.85,
+        7.278,
+        36.622,
+        28.106,
+        7.422
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_146",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_PSV_InletFlange",
+      "bbox": [
+        36.406,
+        27.85,
+        7.2059999999999995,
+        36.693999999999996,
+        27.914,
+        7.494
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_147",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_PSV_InletFlange_Neck",
+      "bbox": [
+        36.465039999999995,
+        27.914,
+        7.26504,
+        36.63496,
+        27.965200000000003,
+        7.434959999999999
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_148",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        36.65728,
+        27.842000000000002,
+        7.33848,
+        36.680319999999995,
+        27.922,
+        7.36152
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_149",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        36.53848,
+        27.842000000000002,
+        7.45728,
+        36.561519999999994,
+        27.922,
+        7.48032
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_150",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        36.41968,
+        27.842000000000002,
+        7.33848,
+        36.442719999999994,
+        27.922,
+        7.36152
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_151",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        36.53848,
+        27.842000000000002,
+        7.219679999999999,
+        36.561519999999994,
+        27.922,
+        7.242719999999999
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_152",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-106_Depropaniser_PSV_Body",
+      "bbox": [
+        36.420399999999994,
+        28.106,
+        7.2204,
+        36.6796,
+        28.394000000000002,
+        7.4796
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_153",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-106_Depropaniser_PSV_Bonnet",
+      "bbox": [
+        36.4492,
+        28.394000000000002,
+        7.2492,
+        36.6508,
+        28.746000000000002,
+        7.450799999999999
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_154",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-106_Depropaniser_PSV_Outlet",
+      "bbox": [
+        36.55,
+        28.1204,
+        7.262,
+        36.901999999999994,
+        28.296400000000002,
+        7.438
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_155",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        30.84,
+        6.3,
+        7.708,
+        31.16,
+        12.0,
+        8.028
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_156",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        30.5,
+        11.84,
+        7.708,
+        31.0,
+        12.16,
+        8.028
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_157",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        30.34,
+        11.84,
+        -2.5,
+        30.66,
+        12.16,
+        7.868
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_158",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        30.7952,
+        11.7952,
+        7.663200000000001,
+        31.2048,
+        12.2048,
+        8.0728
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_159",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        30.7952,
+        11.7952,
+        7.663200000000001,
+        31.2048,
+        12.2048,
+        8.0728
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_160",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        30.2952,
+        11.7952,
+        7.663200000000001,
+        30.7048,
+        12.2048,
+        8.0728
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_161",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        30.2952,
+        11.7952,
+        7.663200000000001,
+        30.7048,
+        12.2048,
+        8.0728
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_162",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        30.696,
+        6.3,
+        7.564,
+        31.304,
+        6.38,
+        8.172
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_163",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        30.8112,
+        6.38,
+        7.679200000000001,
+        31.1888,
+        6.444,
+        8.0568
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_164",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        31.2396,
+        6.292,
+        7.854,
+        31.267599999999998,
+        6.388,
+        7.882000000000001
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_165",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        31.1128,
+        6.292,
+        8.073624042399734,
+        31.1408,
+        6.388,
+        8.101624042399733
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_166",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        30.8592,
+        6.292,
+        8.073624042399734,
+        30.8872,
+        6.388,
+        8.101624042399733
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_167",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        30.732400000000002,
+        6.292,
+        7.854,
+        30.7604,
+        6.388,
+        7.882000000000001
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_168",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        30.8592,
+        6.292,
+        7.634375957600266,
+        30.8872,
+        6.388,
+        7.662375957600267
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_169",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        31.1128,
+        6.292,
+        7.634375957600266,
+        31.1408,
+        6.388,
+        7.662375957600267
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_170",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        30.196,
+        11.696,
+        -2.54,
+        30.804,
+        12.304,
+        -2.46
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_171",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        30.7416,
+        11.988,
+        -2.546,
+        30.7656,
+        12.012,
+        -2.454
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_172",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        30.6148,
+        12.207624042399733,
+        -2.546,
+        30.6388,
+        12.231624042399734,
+        -2.454
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_173",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        30.3612,
+        12.207624042399733,
+        -2.546,
+        30.3852,
+        12.231624042399734,
+        -2.454
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_174",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        30.2344,
+        11.988,
+        -2.546,
+        30.2584,
+        12.012,
+        -2.454
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_175",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        30.3612,
+        11.768375957600266,
+        -2.546,
+        30.3852,
+        11.792375957600267,
+        -2.454
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_176",
+      "material": "GP_To_PA",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        30.6148,
+        11.768375957600266,
+        -2.546,
+        30.6388,
+        11.792375957600267,
+        -2.454
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_177",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        30.34,
+        22.8,
+        -3.66,
+        30.66,
+        23.2,
+        -3.34
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_178",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        30.5,
+        23.04,
+        -3.66,
+        33.9,
+        23.36,
+        -3.34
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_179",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        33.74,
+        15.0,
+        -3.66,
+        34.059999999999995,
+        23.2,
+        -3.34
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_180",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        30.2952,
+        22.9952,
+        -3.7048,
+        30.7048,
+        23.404799999999998,
+        -3.2952
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_181",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        30.2952,
+        22.9952,
+        -3.7048,
+        30.7048,
+        23.404799999999998,
+        -3.2952
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_182",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        33.6952,
+        22.9952,
+        -3.7048,
+        34.1048,
+        23.404799999999998,
+        -3.2952
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_183",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        33.6952,
+        22.9952,
+        -3.7048,
+        34.1048,
+        23.404799999999998,
+        -3.2952
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_184",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        30.196,
+        22.8,
+        -3.804,
+        30.804,
+        22.88,
+        -3.196
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_185",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        30.3112,
+        22.88,
+        -3.6888,
+        30.6888,
+        22.944,
+        -3.3112
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_186",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        30.7396,
+        22.792,
+        -3.514,
+        30.767599999999998,
+        22.887999999999998,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_187",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        30.6128,
+        22.792,
+        -3.2943759576002662,
+        30.6408,
+        22.887999999999998,
+        -3.2663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_188",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        30.3592,
+        22.792,
+        -3.2943759576002662,
+        30.3872,
+        22.887999999999998,
+        -3.2663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_189",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        30.232400000000002,
+        22.792,
+        -3.514,
+        30.2604,
+        22.887999999999998,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_190",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        30.3592,
+        22.792,
+        -3.7336240423997333,
+        30.3872,
+        22.887999999999998,
+        -3.7056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_191",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        30.6128,
+        22.792,
+        -3.7336240423997333,
+        30.6408,
+        22.887999999999998,
+        -3.7056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_192",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        33.596,
+        15.0,
+        -3.804,
+        34.204,
+        15.08,
+        -3.196
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_193",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        33.7112,
+        15.08,
+        -3.6888,
+        34.0888,
+        15.144,
+        -3.3112
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_194",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        34.139599999999994,
+        14.992,
+        -3.514,
+        34.1676,
+        15.088,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_195",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        34.0128,
+        14.992,
+        -3.2943759576002662,
+        34.040800000000004,
+        15.088,
+        -3.2663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_196",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        33.75919999999999,
+        14.992,
+        -3.2943759576002662,
+        33.7872,
+        15.088,
+        -3.2663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_197",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        33.6324,
+        14.992,
+        -3.514,
+        33.6604,
+        15.088,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_198",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        33.75919999999999,
+        14.992,
+        -3.7336240423997333,
+        33.7872,
+        15.088,
+        -3.7056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_199",
+      "material": "PA_To_Stripper",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        34.0128,
+        14.992,
+        -3.7336240423997333,
+        34.040800000000004,
+        15.088,
+        -3.7056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_200",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        34.84,
+        26.85,
+        -3.66,
+        35.16,
+        27.2,
+        -3.34
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_201",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        35.0,
+        27.04,
+        -3.66,
+        38.599999999999994,
+        27.36,
+        -3.34
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_202",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        38.44,
+        17.5,
+        -3.66,
+        38.75999999999999,
+        27.2,
+        -3.34
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_203",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        34.7952,
+        26.9952,
+        -3.7048,
+        35.2048,
+        27.404799999999998,
+        -3.2952
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_204",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        34.7952,
+        26.9952,
+        -3.7048,
+        35.2048,
+        27.404799999999998,
+        -3.2952
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_205",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        38.395199999999996,
+        26.9952,
+        -3.7048,
+        38.80479999999999,
+        27.404799999999998,
+        -3.2952
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_206",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        38.395199999999996,
+        26.9952,
+        -3.7048,
+        38.80479999999999,
+        27.404799999999998,
+        -3.2952
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_207",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        34.696,
+        26.85,
+        -3.804,
+        35.304,
+        26.93,
+        -3.196
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_208",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        34.8112,
+        26.93,
+        -3.6888,
+        35.1888,
+        26.994,
+        -3.3112
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_209",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        35.239599999999996,
+        26.842000000000002,
+        -3.514,
+        35.2676,
+        26.938,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_210",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        35.1128,
+        26.842000000000002,
+        -3.2943759576002662,
+        35.140800000000006,
+        26.938,
+        -3.2663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_211",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        34.859199999999994,
+        26.842000000000002,
+        -3.2943759576002662,
+        34.8872,
+        26.938,
+        -3.2663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_212",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        34.7324,
+        26.842000000000002,
+        -3.514,
+        34.760400000000004,
+        26.938,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_213",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        34.859199999999994,
+        26.842000000000002,
+        -3.7336240423997333,
+        34.8872,
+        26.938,
+        -3.7056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_214",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        35.1128,
+        26.842000000000002,
+        -3.7336240423997333,
+        35.140800000000006,
+        26.938,
+        -3.7056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_215",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        38.29599999999999,
+        17.5,
+        -3.804,
+        38.903999999999996,
+        17.58,
+        -3.196
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_216",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        38.411199999999994,
+        17.58,
+        -3.6888,
+        38.788799999999995,
+        17.644,
+        -3.3112
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_217",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        38.83959999999999,
+        17.492,
+        -3.514,
+        38.867599999999996,
+        17.587999999999997,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_218",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        38.712799999999994,
+        17.492,
+        -3.2943759576002662,
+        38.7408,
+        17.587999999999997,
+        -3.2663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_219",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        38.45919999999999,
+        17.492,
+        -3.2943759576002662,
+        38.487199999999994,
+        17.587999999999997,
+        -3.2663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_220",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        38.33239999999999,
+        17.492,
+        -3.514,
+        38.3604,
+        17.587999999999997,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_221",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        38.45919999999999,
+        17.492,
+        -3.7336240423997333,
+        38.487199999999994,
+        17.587999999999997,
+        -3.7056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_222",
+      "material": "Stripper_To_Debutaniser",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        38.712799999999994,
+        17.492,
+        -3.7336240423997333,
+        38.7408,
+        17.587999999999997,
+        -3.7056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_223",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        39.64,
+        30.900000000000002,
+        -3.66,
+        39.959999999999994,
+        31.2,
+        -3.34
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_224",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        39.64,
+        31.04,
+        -3.5,
+        39.959999999999994,
+        31.36,
+        6.5
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_225",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        37.0,
+        31.04,
+        6.34,
+        39.8,
+        31.36,
+        6.66
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_226",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        36.84,
+        18.0,
+        6.34,
+        37.16,
+        31.2,
+        6.66
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_227",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        39.5952,
+        30.9952,
+        -3.7048,
+        40.004799999999996,
+        31.404799999999998,
+        -3.2952
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_228",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        39.5952,
+        30.9952,
+        -3.7048,
+        40.004799999999996,
+        31.404799999999998,
+        -3.2952
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_229",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        39.5952,
+        30.9952,
+        6.2952,
+        40.004799999999996,
+        31.404799999999998,
+        6.7048
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_230",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        39.5952,
+        30.9952,
+        6.2952,
+        40.004799999999996,
+        31.404799999999998,
+        6.7048
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_231",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        36.7952,
+        30.9952,
+        6.2952,
+        37.2048,
+        31.404799999999998,
+        6.7048
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_232",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        36.7952,
+        30.9952,
+        6.2952,
+        37.2048,
+        31.404799999999998,
+        6.7048
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_233",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        39.495999999999995,
+        30.900000000000002,
+        -3.804,
+        40.104,
+        30.98,
+        -3.196
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_234",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        39.6112,
+        30.98,
+        -3.6888,
+        39.9888,
+        31.044,
+        -3.3112
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_235",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        40.03959999999999,
+        30.892000000000003,
+        -3.514,
+        40.0676,
+        30.988,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_236",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        39.9128,
+        30.892000000000003,
+        -3.2943759576002662,
+        39.9408,
+        30.988,
+        -3.2663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_237",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        39.65919999999999,
+        30.892000000000003,
+        -3.2943759576002662,
+        39.6872,
+        30.988,
+        -3.2663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_238",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        39.532399999999996,
+        30.892000000000003,
+        -3.514,
+        39.5604,
+        30.988,
+        -3.486
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_239",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        39.65919999999999,
+        30.892000000000003,
+        -3.7336240423997333,
+        39.6872,
+        30.988,
+        -3.7056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_240",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        39.9128,
+        30.892000000000003,
+        -3.7336240423997333,
+        39.9408,
+        30.988,
+        -3.7056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_241",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        36.696,
+        18.0,
+        6.196,
+        37.304,
+        18.08,
+        6.804
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_242",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        36.8112,
+        18.08,
+        6.3112,
+        37.1888,
+        18.144,
+        6.6888
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_243",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        37.239599999999996,
+        17.992,
+        6.486,
+        37.2676,
+        18.087999999999997,
+        6.514
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_244",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        37.1128,
+        17.992,
+        6.705624042399734,
+        37.140800000000006,
+        18.087999999999997,
+        6.733624042399734
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_245",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        36.859199999999994,
+        17.992,
+        6.705624042399734,
+        36.8872,
+        18.087999999999997,
+        6.733624042399734
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_246",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        36.7324,
+        17.992,
+        6.486,
+        36.760400000000004,
+        18.087999999999997,
+        6.514
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_247",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        36.859199999999994,
+        17.992,
+        6.266375957600266,
+        36.8872,
+        18.087999999999997,
+        6.294375957600266
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_248",
+      "material": "Debutaniser_To_Deprop",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        37.1128,
+        17.992,
+        6.266375957600266,
+        37.140800000000006,
+        18.087999999999997,
+        6.294375957600266
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_249",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        36.85,
+        28.8,
+        7.35,
+        37.15,
+        29.0,
+        7.65
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_250",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        37.0,
+        28.85,
+        7.35,
+        42.5,
+        29.15,
+        7.65
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_251",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        36.808,
+        28.808,
+        7.308,
+        37.192,
+        29.192,
+        7.692
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_252",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        36.808,
+        28.808,
+        7.308,
+        37.192,
+        29.192,
+        7.692
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_253",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        36.715,
+        28.8,
+        7.215,
+        37.285,
+        28.88,
+        7.785
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_254",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        36.823,
+        28.88,
+        7.323,
+        37.177,
+        28.944,
+        7.677
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_255",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        37.223749999999995,
+        28.792,
+        7.486,
+        37.25175,
+        28.887999999999998,
+        7.514
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_256",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        36.986,
+        28.792,
+        7.72375,
+        37.014,
+        28.887999999999998,
+        7.75175
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_257",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        36.74825,
+        28.792,
+        7.486,
+        36.776250000000005,
+        28.887999999999998,
+        7.514
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_258",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        36.986,
+        28.792,
+        7.24825,
+        37.014,
+        28.887999999999998,
+        7.27625
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_259",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        42.46,
+        28.715,
+        7.215,
+        42.54,
+        29.285,
+        7.785
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_260",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        42.454,
+        28.988,
+        7.725750000000001,
+        42.546,
+        29.012,
+        7.74975
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_261",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        42.454,
+        29.225749999999998,
+        7.488,
+        42.546,
+        29.24975,
+        7.512
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_262",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        42.454,
+        28.988,
+        7.25025,
+        42.546,
+        29.012,
+        7.274249999999999
+      ]
+    },
+    {
+      "body_name": "U600_Naphtha_Body_263",
+      "material": "BL_OUT_LPG_Gas",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        42.454,
+        28.75025,
+        7.488,
+        42.546,
+        28.774250000000002,
+        7.512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "slug": "CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather",
+  "title": "Plant 05 (1:1 m): Sugar Mill, Fermenters, Ethanol Decanter, Soap/Glycerine & Leather",
+  "exam_part": "Part I (SR-C10..C12, SR-C22..C23) & Part II (SB-C21)",
+  "elapsed_sec": 518.26,
+  "scale_meta": {
+    "scale": "1:1 meters",
+    "operator_height_m": 1.75,
+    "grid_step_m": 5.0
+  },
+  "modes": {
+    "Complete": {
+      "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.SLDASM",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.glb",
+      "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.obj",
+      "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.mtl",
+      "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_Complete.stl",
+      "sldasm_bytes": 1503727,
+      "step_bytes": 7145563,
+      "glb_bytes": 3451236,
+      "obj_bytes": 7304418,
+      "stl_bytes": 6069484,
+      "bodies": 696,
+      "vertices": 127980,
+      "faces": 121388
+    },
+    "HalfCut": {
+      "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.SLDASM",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.glb",
+      "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.obj",
+      "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.mtl",
+      "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather_HalfCut.stl",
+      "sldasm_bytes": 1850868,
+      "step_bytes": 16943135,
+      "glb_bytes": 3172616,
+      "obj_bytes": 6518167,
+      "stl_bytes": 5118284,
+      "bodies": 785,
+      "vertices": 117724,
+      "faces": 102364
+    }
+  },
+  "units_meta": [
+    {
+      "id": "U200_SugarMill_4Roll_Evap",
+      "name": "M-501 4-Roll Mill & E-501 Evaporator",
+      "pfd": "SB-PFD-12 Panel A / DWG-15",
+      "conditions": "Decreasing nip gap (4 stands) + imbibition | MEE 57 C",
+      "halfcut_inside": "Exposed 4 grooved crushing roll pairs + evaporator trays",
+      "keywords": "Decreasing nip gap maintains hydraulic juice velocity gradient maximizing sucrose extraction"
+    },
+    {
+      "id": "U300_Fermenter_Biomass",
+      "name": "R-501 Sterile SS316L Fermenter & R-502 Biomass",
+      "pfd": "SR-PFD-18 / SR-PFD-20 / DWG-09",
+      "conditions": "OD 4.8 x 16 m | 30-32 C, pH 4.5, 0.2 um HEPA | Steam Exp 160-260 C",
+      "halfcut_inside": "Jacketed SS316L fermenter w/ 2 Rushton turbines & biomass pretreatment digester",
+      "keywords": "SS316L beats Cu enzyme poisoning; physical/chemical/physicochemical/biological pretreatments"
+    },
+    {
+      "id": "U400_Ethanol_BeerStill_Decanter",
+      "name": "T-501 Beer Still, T-502 & V-501 Decanter",
+      "pfd": "SB-PFD-12 Panel B / SR-PFD-20 / DWG-15",
+      "conditions": "Breaks 95.6% EtOH-H2O azeotrope | 64.9 C ternary overhead",
+      "halfcut_inside": "Beer Still (Slops bottoms), Fusel Rectifier & Decanter phase separation weir",
+      "keywords": "Invertase/Zymase reactions; amino-acid fusel oil co-product; Decanter splits benzene layer"
+    },
+    {
+      "id": "U500_SoapFlash_GlycerineResins",
+      "name": "T-503 Colgate (OD 1.8x25m), FA Flash & Resins",
+      "pfd": "SR-PFD-19 / DWG-09",
+      "conditions": "250 C, 45 atm ZnO hydrolyzer -> FA Flash -> Cation/Anion Resins",
+      "halfcut_inside": "Fat splitter -> Overhead FA Flash Tank + sequential Cation (H+)/Anion (OH-) beds",
+      "keywords": "Overhead FA flash removes H2O/air preventing thermal darkening; resins stop MEE salt fouling"
+    },
+    {
+      "id": "U600_Leather_Tanning_Drum",
+      "name": "D-501 Rotating Chrome/Veg Tanning Drum",
+      "pfd": "SR-PFD-20 Panel B (Fig 25.6)",
+      "conditions": "OD 3.8 x 4.2 m | Ca(OH)2 -> NH4Cl bate -> Cr2(SO4)3 or Bark",
+      "halfcut_inside": "Exposed rotating tanning drum internals showing internal pegs & liquor bath",
+      "keywords": "Beamhouse -> Pickling -> Veg (sole) / Chrome Cr2(SO4)3 (soft upper) -> Finishing; Corfam"
+    }
+  ],
+  "flow_paths": [
+    {
+      "name": "Cane Mill -> Fermenter -> Beer Still -> Decanter",
+      "color": "#10b981",
+      "pts": [
+        [
+          -38.0,
+          3.5,
+          -3.0
+        ],
+        [
+          -38.0,
+          15.6,
+          8.5
+        ],
+        [
+          -23.5,
+          16.5,
+          -3.0
+        ],
+        [
+          -4.0,
+          14.0,
+          -3.0
+        ],
+        [
+          -4.0,
+          24.8,
+          -3.0
+        ],
+        [
+          3.5,
+          22.5,
+          -3.0
+        ],
+        [
+          -0.2,
+          5.7,
+          8.5
+        ]
+      ]
+    },
+    {
+      "name": "Colgate 45 atm -> FA Flash & Sweet-Water Resins",
+      "color": "#f43f5e",
+      "pts": [
+        [
+          14.5,
+          26.0,
+          -3.0
+        ],
+        [
+          21.0,
+          14.5,
+          -3.0
+        ],
+        [
+          14.5,
+          8.0,
+          8.5
+        ],
+        [
+          21.0,
+          8.0,
+          8.5
+        ]
+      ]
+    }
+  ],
+  "labels_3d": [
+    {
+      "kind": "equipment",
+      "unit_id": "U100_Structural_PipeRack",
+      "tag": "1:1 REF",
+      "title": "Operator 1.75m + 10m Rod",
+      "dims": "True 1:1 Meter Scale",
+      "cond": "Reference",
+      "pos": [
+        -47.2,
+        10.5,
+        14.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_SugarMill_4Roll_Evap",
+      "tag": "M-501",
+      "title": "4-Roll Sugarcane Mill",
+      "dims": "12 x 5 x 6.5 m",
+      "cond": "Decreasing Nip Gap",
+      "pos": [
+        -38.0,
+        8.2,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_SugarMill_4Roll_Evap",
+      "tag": "E-501",
+      "title": "Multi-Effect Evaporator",
+      "dims": "OD 3.2 x 14 m",
+      "cond": "57 C Vacuum MEE",
+      "pos": [
+        -38.0,
+        16.0,
+        8.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U300_Fermenter_Biomass",
+      "tag": "R-501",
+      "title": "Sterile SS316L Fermenter",
+      "dims": "OD 4.8 x 16 m + HEPA",
+      "cond": "30-32 C | pH 4.5",
+      "pos": [
+        -23.5,
+        20.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U300_Fermenter_Biomass",
+      "tag": "R-502",
+      "title": "Biomass Pretreatment",
+      "dims": "OD 2.8 x 13 m",
+      "cond": "Steam Exp 160-260 C",
+      "pos": [
+        -15.5,
+        14.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U400_Ethanol_BeerStill_Decanter",
+      "tag": "T-501 / T-502",
+      "title": "Beer Still & Fusel Rectifier",
+      "dims": "OD 3.0x24m & OD 2.6x22m",
+      "cond": "95.6% Azeotrope",
+      "pos": [
+        -0.2,
+        25.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U400_Ethanol_BeerStill_Decanter",
+      "tag": "V-501",
+      "title": "Ternary Benzene Decanter",
+      "dims": "OD 2.8 x 8.0 m",
+      "cond": "64.9 C Benzene Split",
+      "pos": [
+        -0.2,
+        7.2,
+        8.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_SoapFlash_GlycerineResins",
+      "tag": "T-503",
+      "title": "Colgate Fat Hydrolyzer",
+      "dims": "OD 1.8 x 25 m (Slender)",
+      "cond": "250 C | 45 atm ZnO",
+      "pos": [
+        14.5,
+        26.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_SoapFlash_GlycerineResins",
+      "tag": "V-502",
+      "title": "Overhead FA Flash Tank",
+      "dims": "OD 2.4 x 10 m",
+      "cond": "Removes H2O/Air",
+      "pos": [
+        21.0,
+        16.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_SoapFlash_GlycerineResins",
+      "tag": "C-501 / C-502",
+      "title": "Cation & Anion Resins",
+      "dims": "OD 1.8 x 7.5 m",
+      "cond": "Stops MEE Fouling",
+      "pos": [
+        17.8,
+        9.5,
+        8.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U600_Leather_Tanning_Drum",
+      "tag": "D-501",
+      "title": "Rotating Tanning Drum",
+      "dims": "OD 3.8 x 4.2 m",
+      "cond": "Ca(OH)2 -> Cr2(SO4)3",
+      "pos": [
+        32.5,
+        8.2,
+        -3.0
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U200_SugarMill_4Roll_Evap",
+      "tag": "4 GROOVED ROLLS",
+      "title": "Narrowing Nip Gap Across 4 Stands",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        -38.0,
+        3.8,
+        -2.5
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U400_Ethanol_BeerStill_Decanter",
+      "tag": "WEIR SPLIT",
+      "title": "Benzene / H2O-EtOH Interface",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        -0.2,
+        4.5,
+        8.5
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U600_Leather_Tanning_Drum",
+      "tag": "PEGS + LIQUOR",
+      "title": "Rotating Drum Internal Agitation Pegs",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        32.5,
+        4.2,
+        -2.5
+      ]
+    }
+  ],
+  "connectivity_audit": {
+    "slug": "CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather",
+    "equipment_count": 12,
+    "pipe_count": 16,
+    "connected_equipment_count": 12,
+    "orphan_count": 0,
+    "orphans": [],
+    "errors": [],
+    "passed": true
+  },
+  "unit_records": {
+    "U100_Structural_PipeRack_Shared": {
+      "unit_id": "U100_Structural_PipeRack",
+      "stem": "U100_Structural_PipeRack_Shared",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U100_Structural_PipeRack_Shared.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U100_Structural_PipeRack_Shared.glb",
+      "bodies": 75,
+      "vertices": 7368,
+      "faces": 6244,
+      "nodes": 47,
+      "bbox": [
+        -53.0,
+        -0.5,
+        -22.5,
+        53.0,
+        24.0,
+        18.5
+      ]
+    },
+    "U700_Interconnecting_Piping_Shared": {
+      "unit_id": "U700_Interconnecting_Piping",
+      "stem": "U700_Interconnecting_Piping_Shared",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U700_Interconnecting_Piping_Shared.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U700_Interconnecting_Piping_Shared.glb",
+      "bodies": 82,
+      "vertices": 13912,
+      "faces": 13256,
+      "nodes": 34,
+      "bbox": [
+        -47.056400299072266,
+        3.0439999103546143,
+        -3.4560000896453857,
+        13.645999908447266,
+        19.281600952148438,
+        8.918000221252441
+      ]
+    },
+    "U200_SugarMill_4Roll_Evap_Complete": {
+      "unit_id": "U200_SugarMill_4Roll_Evap",
+      "stem": "U200_SugarMill_4Roll_Evap_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_Complete.glb",
+      "bodies": 68,
+      "vertices": 11862,
+      "faces": 11248,
+      "nodes": 56,
+      "bbox": [
+        -44.0,
+        0.0,
+        -5.5,
+        -32.0,
+        15.814399719238281,
+        10.291999816894531
+      ]
+    },
+    "U200_SugarMill_4Roll_Evap_HalfCut": {
+      "unit_id": "U200_SugarMill_4Roll_Evap",
+      "stem": "U200_SugarMill_4Roll_Evap_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U200_SugarMill_4Roll_Evap_HalfCut.glb",
+      "bodies": 75,
+      "vertices": 10646,
+      "faces": 9228,
+      "nodes": 63,
+      "bbox": [
+        -44.0,
+        0.0,
+        -5.5,
+        -32.0,
+        15.814399719238281,
+        10.291999816894531
+      ]
+    },
+    "U300_Fermenter_Biomass_Complete": {
+      "unit_id": "U300_Fermenter_Biomass",
+      "stem": "U300_Fermenter_Biomass_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_Complete.glb",
+      "bodies": 57,
+      "vertices": 13380,
+      "faces": 12864,
+      "nodes": 48,
+      "bbox": [
+        -26.132617950439453,
+        0.0,
+        -5.639999866485596,
+        -13.932000160217285,
+        18.84000015258789,
+        -0.36000001430511475
+      ]
+    },
+    "U300_Fermenter_Biomass_HalfCut": {
+      "unit_id": "U300_Fermenter_Biomass",
+      "stem": "U300_Fermenter_Biomass_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U300_Fermenter_Biomass_HalfCut.glb",
+      "bodies": 79,
+      "vertices": 11858,
+      "faces": 9612,
+      "nodes": 70,
+      "bbox": [
+        -26.139999389648438,
+        0.0,
+        -5.639999866485596,
+        -13.932000160217285,
+        18.84000015258789,
+        -1.4320000410079956
+      ]
+    },
+    "U400_Ethanol_BeerStill_Decanter_Complete": {
+      "unit_id": "U400_Ethanol_BeerStill_Decanter",
+      "stem": "U400_Ethanol_BeerStill_Decanter_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_Complete.glb",
+      "bodies": 163,
+      "vertices": 30459,
+      "faces": 28968,
+      "nodes": 115,
+      "bbox": [
+        -5.693999767303467,
+        0.0,
+        -4.679999828338623,
+        4.989999771118164,
+        25.081600189208984,
+        9.899999618530273
+      ]
+    },
+    "U400_Ethanol_BeerStill_Decanter_HalfCut": {
+      "unit_id": "U400_Ethanol_BeerStill_Decanter",
+      "stem": "U400_Ethanol_BeerStill_Decanter_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U400_Ethanol_BeerStill_Decanter_HalfCut.glb",
+      "bodies": 187,
+      "vertices": 27946,
+      "faces": 24124,
+      "nodes": 139,
+      "bbox": [
+        -5.693999767303467,
+        0.0,
+        -4.679999828338623,
+        4.989999771118164,
+        25.081600189208984,
+        9.199999809265137
+      ]
+    },
+    "U500_SoapFlash_GlycerineResins_Complete": {
+      "unit_id": "U500_SoapFlash_GlycerineResins",
+      "stem": "U500_SoapFlash_GlycerineResins_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_Complete.glb",
+      "bodies": 204,
+      "vertices": 41809,
+      "faces": 40048,
+      "nodes": 155,
+      "bbox": [
+        13.491999626159668,
+        0.0,
+        -4.343999862670898,
+        26.04599952697754,
+        26.23040008544922,
+        9.508000373840332
+      ]
+    },
+    "U500_SoapFlash_GlycerineResins_HalfCut": {
+      "unit_id": "U500_SoapFlash_GlycerineResins",
+      "stem": "U500_SoapFlash_GlycerineResins_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U500_SoapFlash_GlycerineResins_HalfCut.glb",
+      "bodies": 228,
+      "vertices": 36828,
+      "faces": 31920,
+      "nodes": 179,
+      "bbox": [
+        13.491999626159668,
+        0.0,
+        -4.343999862670898,
+        26.04599952697754,
+        26.23040008544922,
+        9.508000373840332
+      ]
+    },
+    "U600_Leather_Tanning_Drum_Complete": {
+      "unit_id": "U600_Leather_Tanning_Drum",
+      "stem": "U600_Leather_Tanning_Drum_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_Complete.glb",
+      "bodies": 47,
+      "vertices": 9190,
+      "faces": 8760,
+      "nodes": 27,
+      "bbox": [
+        27.95400047302246,
+        0.0,
+        -4.900000095367432,
+        40.54600143432617,
+        7.104000091552734,
+        -1.100000023841858
+      ]
+    },
+    "U600_Leather_Tanning_Drum_HalfCut": {
+      "unit_id": "U600_Leather_Tanning_Drum",
+      "stem": "U600_Leather_Tanning_Drum_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_HalfCut.glb",
+      "bodies": 59,
+      "vertices": 9166,
+      "faces": 7980,
+      "nodes": 39,
+      "bbox": [
+        27.95400047302246,
+        0.0,
+        -4.900000095367432,
+        40.54600143432617,
+        7.104000091552734,
+        -2.049999952316284
+      ]
+    }
+  }
+}

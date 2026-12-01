@@ -1,0 +1,788 @@
+{
+  "unit_id": "U600_Leather_Tanning_Drum",
+  "stem": "U600_Leather_Tanning_Drum_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant05_BioRefinery_Sugar_Ethanol_Oleo_Leather\\components\\U600_Leather_Tanning_Drum_HalfCut.glb",
+  "bodies": 59,
+  "vertices": 9166,
+  "faces": 7980,
+  "nodes": 39,
+  "bbox": [
+    27.95400047302246,
+    0.0,
+    -4.900000095367432,
+    40.54600143432617,
+    7.104000091552734,
+    -2.049999952316284
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U600_Leather_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "D-501_TanningDrum_Saddle",
+      "bbox": [
+        30.919999999999998,
+        0.0,
+        -4.558,
+        31.56,
+        2.9650000000000003,
+        -2.05
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_002",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "D-501_TanningDrum_Saddle",
+      "bbox": [
+        33.44,
+        0.0,
+        -4.558,
+        34.08,
+        2.9650000000000003,
+        -2.05
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_003",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_Shell",
+      "bbox": [
+        30.4,
+        2.3000000000000003,
+        -4.9,
+        34.6,
+        6.1,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_004",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "D-501_TanningDrum_Shell_CutEdgeTop",
+      "bbox": [
+        30.4,
+        5.9670000000000005,
+        -3.05985,
+        34.6,
+        6.1,
+        -2.94015
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_005",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "D-501_TanningDrum_Shell_CutEdgeBot",
+      "bbox": [
+        30.4,
+        2.3000000000000003,
+        -3.05985,
+        34.6,
+        2.4330000000000003,
+        -2.94015
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_006",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_LeftHead_T1",
+      "bbox": [
+        30.13083333333333,
+        2.3000000000000003,
+        -4.9,
+        30.4,
+        6.1,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_007",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_LeftHead_T2",
+      "bbox": [
+        29.861666666666665,
+        2.3647409300507705,
+        -4.835259069949229,
+        30.13083333333333,
+        6.03525906994923,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_008",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_LeftHead_T3",
+      "bbox": [
+        29.592499999999998,
+        2.554551732809567,
+        -4.645448267190433,
+        29.861666666666665,
+        5.8454482671904335,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_009",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_LeftHead_T4",
+      "bbox": [
+        29.32333333333333,
+        2.85649711574556,
+        -4.34350288425444,
+        29.592499999999998,
+        5.5435028842544405,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_010",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_LeftHead_T5",
+      "bbox": [
+        29.054166666666664,
+        3.25,
+        -3.95,
+        29.32333333333333,
+        5.15,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_011",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_LeftHead_T6",
+      "bbox": [
+        28.785,
+        3.7082438143052108,
+        -3.4917561856947894,
+        29.054166666666664,
+        4.691756185694789,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_012",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_RightHead_T1",
+      "bbox": [
+        34.6,
+        2.3000000000000003,
+        -4.9,
+        34.869166666666665,
+        6.1,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_013",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_RightHead_T2",
+      "bbox": [
+        34.869166666666665,
+        2.3647409300507705,
+        -4.835259069949229,
+        35.138333333333335,
+        6.03525906994923,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_014",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_RightHead_T3",
+      "bbox": [
+        35.138333333333335,
+        2.554551732809567,
+        -4.645448267190433,
+        35.4075,
+        5.8454482671904335,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_015",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_RightHead_T4",
+      "bbox": [
+        35.4075,
+        2.85649711574556,
+        -4.34350288425444,
+        35.67666666666667,
+        5.5435028842544405,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_016",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_RightHead_T5",
+      "bbox": [
+        35.67666666666667,
+        3.25,
+        -3.95,
+        35.94583333333333,
+        5.15,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_017",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "D-501_TanningDrum_RightHead_T6",
+      "bbox": [
+        35.94583333333333,
+        3.7082438143052108,
+        -3.4917561856947894,
+        36.215,
+        4.691756185694789,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_018",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "D-501_TanningDrum_HeavyPhase",
+      "bbox": [
+        30.549999999999997,
+        2.5390200000000007,
+        -4.62564,
+        34.45,
+        5.7903,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_019",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-501_TanningDrum_TopNozzle",
+      "bbox": [
+        32.15,
+        5.815,
+        -3.578,
+        32.85,
+        6.955,
+        -2.8779999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_020",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Tanning_Peg_-1.2",
+      "bbox": [
+        31.14,
+        3.0,
+        -3.96,
+        31.46,
+        5.4,
+        -3.6399999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_021",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Tanning_Peg_+0.0",
+      "bbox": [
+        32.34,
+        3.0,
+        -3.96,
+        32.66,
+        5.4,
+        -3.6399999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_022",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "Tanning_Peg_+1.2",
+      "bbox": [
+        33.540000000000006,
+        3.0,
+        -3.96,
+        33.86,
+        5.4,
+        -3.6399999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_023",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        28.0,
+        6.64,
+        -3.16,
+        32.5,
+        6.96,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_024",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        32.34,
+        6.64,
+        -3.2279999999999998,
+        32.66,
+        6.96,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_025",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        32.34,
+        6.8,
+        -3.388,
+        32.66,
+        6.955,
+        -3.0679999999999996
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_026",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        32.2952,
+        6.5952,
+        -3.2048,
+        32.7048,
+        7.0047999999999995,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_027",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        32.2952,
+        6.5952,
+        -3.2048,
+        32.7048,
+        7.0047999999999995,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_028",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        32.2952,
+        6.5952,
+        -3.4328,
+        32.7048,
+        7.0047999999999995,
+        -3.0231999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_029",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        32.2952,
+        6.5952,
+        -3.4328,
+        32.7048,
+        7.0047999999999995,
+        -3.0231999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_030",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        27.96,
+        6.4959999999999996,
+        -3.304,
+        28.04,
+        7.104,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_031",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        27.954,
+        6.788,
+        -2.7584,
+        28.046,
+        6.811999999999999,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_032",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        27.954,
+        7.007624042399734,
+        -2.8851999999999998,
+        28.046,
+        7.031624042399733,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_033",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        27.954,
+        7.007624042399734,
+        -3.1388,
+        28.046,
+        7.031624042399733,
+        -3.1148
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_034",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        27.954,
+        6.788,
+        -3.2656,
+        28.046,
+        6.811999999999999,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_035",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        27.954,
+        6.568375957600266,
+        -3.1388000000000003,
+        28.046,
+        6.592375957600265,
+        -3.1148000000000002
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_036",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        27.954,
+        6.568375957600266,
+        -2.8851999999999998,
+        28.046,
+        6.592375957600265,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_037",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        32.196,
+        6.875,
+        -3.5319999999999996,
+        32.804,
+        6.955,
+        -2.924
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_038",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        32.3112,
+        6.811,
+        -3.4168,
+        32.6888,
+        6.875,
+        -3.0391999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_039",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        32.739599999999996,
+        6.867,
+        -3.2419999999999995,
+        32.7676,
+        6.963,
+        -3.214
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_040",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        32.6128,
+        6.867,
+        -3.022375957600266,
+        32.640800000000006,
+        6.963,
+        -2.9943759576002664
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_041",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        32.359199999999994,
+        6.867,
+        -3.022375957600266,
+        32.3872,
+        6.963,
+        -2.9943759576002664
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_042",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        32.2324,
+        6.867,
+        -3.2419999999999995,
+        32.260400000000004,
+        6.963,
+        -3.214
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_043",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        32.359199999999994,
+        6.867,
+        -3.461624042399733,
+        32.3872,
+        6.963,
+        -3.4336240423997335
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_044",
+      "material": "ChromeTannin_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        32.6128,
+        6.867,
+        -3.461624042399733,
+        32.640800000000006,
+        6.963,
+        -3.4336240423997335
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_045",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        36.215,
+        4.04,
+        -3.16,
+        40.5,
+        4.36,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_046",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        36.175000000000004,
+        3.8960000000000004,
+        -3.304,
+        36.255,
+        4.5040000000000004,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_047",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        36.169000000000004,
+        4.188000000000001,
+        -2.7584,
+        36.261,
+        4.212,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_048",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        36.169000000000004,
+        4.407624042399735,
+        -2.8851999999999998,
+        36.261,
+        4.431624042399734,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_049",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        36.169000000000004,
+        4.407624042399735,
+        -3.1388,
+        36.261,
+        4.431624042399734,
+        -3.1148
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_050",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        36.169000000000004,
+        4.188000000000001,
+        -3.2656,
+        36.261,
+        4.212,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_051",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        36.169000000000004,
+        3.9683759576002666,
+        -3.1388000000000003,
+        36.261,
+        3.9923759576002666,
+        -3.1148000000000002
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_052",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        36.169000000000004,
+        3.9683759576002666,
+        -2.8851999999999998,
+        36.261,
+        3.9923759576002666,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_053",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        40.46,
+        3.8960000000000004,
+        -3.304,
+        40.54,
+        4.5040000000000004,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_054",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        40.454,
+        4.188000000000001,
+        -2.7584,
+        40.546,
+        4.212,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_055",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        40.454,
+        4.407624042399735,
+        -2.8851999999999998,
+        40.546,
+        4.431624042399734,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_056",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        40.454,
+        4.407624042399735,
+        -3.1388,
+        40.546,
+        4.431624042399734,
+        -3.1148
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_057",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        40.454,
+        4.188000000000001,
+        -3.2656,
+        40.546,
+        4.212,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_058",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        40.454,
+        3.9683759576002666,
+        -3.1388000000000003,
+        40.546,
+        3.9923759576002666,
+        -3.1148000000000002
+      ]
+    },
+    {
+      "body_name": "U600_Leather_Body_059",
+      "material": "BL_OUT_SpentLiquor",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        40.454,
+        3.9683759576002666,
+        -2.8851999999999998,
+        40.546,
+        3.9923759576002666,
+        -2.8611999999999997
+      ]
+    }
+  ]
+}

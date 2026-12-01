@@ -1,0 +1,749 @@
+{
+  "unit_id": "U600_HDPE_ZN_LDPE_Autoclave",
+  "stem": "U600_HDPE_ZN_LDPE_Autoclave_Complete",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_Complete.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_Complete.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U600_HDPE_ZN_LDPE_Autoclave_Complete.glb",
+  "bodies": 56,
+  "vertices": 12360,
+  "faces": 11824,
+  "nodes": 42,
+  "bbox": [
+    27.299999237060547,
+    0.0,
+    -5.199999809265137,
+    41.54600143432617,
+    16.700000762939453,
+    -0.800000011920929
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U600_HDPE_ZN_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-407_HDPE_ZN_Legs",
+      "bbox": [
+        27.58,
+        0.0,
+        -4.92,
+        31.42,
+        2.5,
+        -1.08
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_002",
+      "material": "SS304_SATIN",
+      "subtag": "R-407_HDPE_ZN_Jacket",
+      "bbox": [
+        27.3,
+        3.1,
+        -5.2,
+        31.7,
+        12.9,
+        -0.7999999999999998
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_003",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-407_HDPE_ZN_Vessel",
+      "bbox": [
+        27.5,
+        2.5,
+        -5.0,
+        31.5,
+        13.5,
+        -1.0
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_004",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-407_HDPE_ZN_TopHead",
+      "bbox": [
+        27.5,
+        13.5,
+        -5.0,
+        31.5,
+        14.5,
+        -1.0
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_005",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-407_HDPE_ZN_BotHead",
+      "bbox": [
+        27.5,
+        1.5,
+        -5.0,
+        31.5,
+        2.5,
+        -1.0
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_006",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-407_HDPE_ZN_Shaft",
+      "bbox": [
+        29.329,
+        2.9,
+        -3.171,
+        29.671,
+        15.4,
+        -2.829
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_007",
+      "material": "MOTOR_IEC_BLUE",
+      "subtag": "R-407_HDPE_ZN_DriveMotor",
+      "bbox": [
+        28.9,
+        15.3,
+        -3.6,
+        30.1,
+        16.7,
+        -2.4
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_008",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-407_HDPE_ZN_ImpellerDisc_1",
+      "bbox": [
+        28.436,
+        5.58,
+        -4.064,
+        30.564,
+        5.7,
+        -1.936
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_009",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-407_HDPE_ZN_BladesX_1",
+      "bbox": [
+        28.284,
+        5.46,
+        -3.05,
+        30.716,
+        5.8,
+        -2.95
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_010",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-407_HDPE_ZN_ImpellerDisc_2",
+      "bbox": [
+        28.436,
+        9.100000000000001,
+        -4.064,
+        30.564,
+        9.22,
+        -1.936
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_011",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-407_HDPE_ZN_BladesX_2",
+      "bbox": [
+        28.284,
+        8.980000000000002,
+        -3.05,
+        30.716,
+        9.320000000000002,
+        -2.95
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_012",
+      "material": "PRODUCT_GREEN",
+      "subtag": "R-407_HDPE_ZN_FluidBatch",
+      "bbox": [
+        27.733,
+        2.65,
+        -4.7669999999999995,
+        31.267,
+        7.779999999999999,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_013",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-408_LDPE_2500atm_Legs",
+      "bbox": [
+        36.444,
+        0.0,
+        -4.056,
+        38.556,
+        2.5,
+        -1.944
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_014",
+      "material": "SS304_SATIN",
+      "subtag": "R-408_LDPE_2500atm_Jacket",
+      "bbox": [
+        36.22,
+        3.1,
+        -4.28,
+        38.78,
+        12.9,
+        -1.72
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_015",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-408_LDPE_2500atm_Vessel",
+      "bbox": [
+        36.4,
+        2.5,
+        -4.1,
+        38.6,
+        13.5,
+        -1.9
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_016",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-408_LDPE_2500atm_TopHead",
+      "bbox": [
+        36.4,
+        13.5,
+        -4.1,
+        38.6,
+        14.05,
+        -1.9
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_017",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-408_LDPE_2500atm_BotHead",
+      "bbox": [
+        36.4,
+        1.95,
+        -4.1,
+        38.6,
+        2.5,
+        -1.9
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_018",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-408_LDPE_2500atm_Shaft",
+      "bbox": [
+        37.4,
+        2.9,
+        -3.1,
+        37.6,
+        14.950000000000001,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_019",
+      "material": "MOTOR_IEC_BLUE",
+      "subtag": "R-408_LDPE_2500atm_DriveMotor",
+      "bbox": [
+        37.05,
+        14.850000000000001,
+        -3.45,
+        37.95,
+        16.25,
+        -2.55
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_020",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-408_LDPE_2500atm_ImpellerDisc_1",
+      "bbox": [
+        37.0856,
+        5.58,
+        -3.4144,
+        37.9144,
+        5.7,
+        -2.5856
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_021",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-408_LDPE_2500atm_BladesX_1",
+      "bbox": [
+        37.0264,
+        5.46,
+        -3.05,
+        37.9736,
+        5.8,
+        -2.95
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_022",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-408_LDPE_2500atm_ImpellerDisc_2",
+      "bbox": [
+        37.0856,
+        9.100000000000001,
+        -3.4144,
+        37.9144,
+        9.22,
+        -2.5856
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_023",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-408_LDPE_2500atm_BladesX_2",
+      "bbox": [
+        37.0264,
+        8.980000000000002,
+        -3.05,
+        37.9736,
+        9.320000000000002,
+        -2.95
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_024",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-408_LDPE_2500atm_ImpellerDisc_3",
+      "bbox": [
+        37.0856,
+        12.620000000000001,
+        -3.4144,
+        37.9144,
+        12.74,
+        -2.5856
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_025",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "R-408_LDPE_2500atm_BladesX_3",
+      "bbox": [
+        37.0264,
+        12.500000000000002,
+        -3.05,
+        37.9736,
+        12.840000000000002,
+        -2.95
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_026",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "R-408_LDPE_2500atm_FluidBatch",
+      "bbox": [
+        36.8118,
+        2.65,
+        -3.6882,
+        38.1882,
+        7.779999999999999,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_027",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        31.7,
+        6.32,
+        -3.18,
+        33.5,
+        6.68,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_028",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        31.66,
+        6.158,
+        -3.342,
+        31.74,
+        6.842,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_029",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        31.654,
+        6.488,
+        -2.7267,
+        31.746,
+        6.512,
+        -2.7027
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_030",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        31.654,
+        6.735077047699701,
+        -2.86935,
+        31.746,
+        6.7590770476997,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_031",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        31.654,
+        6.735077047699701,
+        -3.1546499999999997,
+        31.746,
+        6.7590770476997,
+        -3.1306499999999997
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_032",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        31.654,
+        6.488,
+        -3.2973,
+        31.746,
+        6.512,
+        -3.2733
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_033",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        31.654,
+        6.2409229523003,
+        -3.15465,
+        31.746,
+        6.264922952300299,
+        -3.13065
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_034",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        31.654,
+        6.2409229523003,
+        -2.86935,
+        31.746,
+        6.264922952300299,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_035",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        33.46,
+        6.158,
+        -3.342,
+        33.54,
+        6.842,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_036",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        33.454,
+        6.488,
+        -2.7267,
+        33.546,
+        6.512,
+        -2.7027
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_037",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        33.454,
+        6.735077047699701,
+        -2.86935,
+        33.546,
+        6.7590770476997,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_038",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        33.454,
+        6.735077047699701,
+        -3.1546499999999997,
+        33.546,
+        6.7590770476997,
+        -3.1306499999999997
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_039",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        33.454,
+        6.488,
+        -3.2973,
+        33.546,
+        6.512,
+        -3.2733
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_040",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        33.454,
+        6.2409229523003,
+        -3.15465,
+        33.546,
+        6.264922952300299,
+        -3.13065
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_041",
+      "material": "BL_OUT_HDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        33.454,
+        6.2409229523003,
+        -2.86935,
+        33.546,
+        6.264922952300299,
+        -2.84535
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_042",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        38.78,
+        6.34,
+        -3.16,
+        41.5,
+        6.66,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_043",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        38.74,
+        6.196,
+        -3.304,
+        38.82,
+        6.804,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_044",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        38.734,
+        6.488,
+        -2.7584,
+        38.826,
+        6.512,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_045",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        38.734,
+        6.707624042399734,
+        -2.8851999999999998,
+        38.826,
+        6.7316240423997336,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_046",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        38.734,
+        6.707624042399734,
+        -3.1388,
+        38.826,
+        6.7316240423997336,
+        -3.1148
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_047",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        38.734,
+        6.488,
+        -3.2656,
+        38.826,
+        6.512,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_048",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        38.734,
+        6.2683759576002664,
+        -3.1388000000000003,
+        38.826,
+        6.292375957600266,
+        -3.1148000000000002
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_049",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        38.734,
+        6.2683759576002664,
+        -2.8851999999999998,
+        38.826,
+        6.292375957600266,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_050",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        41.46,
+        6.196,
+        -3.304,
+        41.54,
+        6.804,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_051",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        41.454,
+        6.488,
+        -2.7584,
+        41.546,
+        6.512,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_052",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        41.454,
+        6.707624042399734,
+        -2.8851999999999998,
+        41.546,
+        6.7316240423997336,
+        -2.8611999999999997
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_053",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        41.454,
+        6.707624042399734,
+        -3.1388,
+        41.546,
+        6.7316240423997336,
+        -3.1148
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_054",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        41.454,
+        6.488,
+        -3.2656,
+        41.546,
+        6.512,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_055",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        41.454,
+        6.2683759576002664,
+        -3.1388000000000003,
+        41.546,
+        6.292375957600266,
+        -3.1148000000000002
+      ]
+    },
+    {
+      "body_name": "U600_HDPE_ZN_Body_056",
+      "material": "BL_OUT_LDPE",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        41.454,
+        6.2683759576002664,
+        -2.8851999999999998,
+        41.546,
+        6.292375957600266,
+        -2.8611999999999997
+      ]
+    }
+  ]
+}

@@ -1,0 +1,683 @@
+{
+  "slug": "CT2_Plant01_Crude_Refining_Complex",
+  "title": "Plant 01 (1:1 m): Crude Oil Primary Refining Complex",
+  "exam_part": "Part I (SR-C01..C04, SR-C13) & Part II (SB-C01..C07)",
+  "elapsed_sec": 630.51,
+  "scale_meta": {
+    "scale": "1:1 meters",
+    "operator_height_m": 1.75,
+    "grid_step_m": 5.0
+  },
+  "modes": {
+    "Complete": {
+      "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.SLDASM",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.glb",
+      "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.obj",
+      "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.mtl",
+      "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_Complete.stl",
+      "sldasm_bytes": 1878615,
+      "step_bytes": 9389415,
+      "glb_bytes": 4534072,
+      "obj_bytes": 10104728,
+      "stl_bytes": 8303284,
+      "bodies": 980,
+      "vertices": 174852,
+      "faces": 166064
+    },
+    "HalfCut": {
+      "sldasm": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.SLDASM",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.glb",
+      "obj": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.obj",
+      "mtl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.mtl",
+      "stl": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\CT2_Plant01_Crude_Refining_Complex_HalfCut.stl",
+      "sldasm_bytes": 2255705,
+      "step_bytes": 20037661,
+      "glb_bytes": 4271912,
+      "obj_bytes": 9249541,
+      "stl_bytes": 7274684,
+      "bodies": 1081,
+      "vertices": 163910,
+      "faces": 145492
+    }
+  },
+  "units_meta": [
+    {
+      "id": "U200_Electric_Desalter",
+      "name": "V-101 Electric Desalter & P-101 Pump",
+      "pfd": "SR-PFD-05 / DWG-01",
+      "conditions": "OD 3.6 x 12 m | 20-30 kV AC | 90 C | 4-8% wash water",
+      "halfcut_inside": "Upper HV Gold Grid, Lower Ground Grid, Brine/Crude interface & P-101 Wash Pump",
+      "keywords": "Dipole coalescence (v prop d^2), MgCl2/CaCl2 HCl prevention, <0.5 hr, 0.01 kWh/bbl"
+    },
+    {
+      "id": "U300_LoboEvans_Furnace",
+      "name": "F-101 Lobo-Evans Box Pipe Still Furnace",
+      "pfd": "SR-PFD-06 / DWG-02",
+      "conditions": "11.3 x 6.4 x 8.5 m firebox + 35 m stack | V1 Tout = 369.37 C",
+      "halfcut_inside": "Twin-radiant chambers, twin bridge walls, 6 roof radiant tubes & 3x3 convection bank",
+      "keywords": "Row 1 absorbs 65-70% Q_rad, bridge wall, R = 100 / (1 + G*sqrt(Q/(alpha*Ac))/14200)"
+    },
+    {
+      "id": "U400_CDU_Column_Strippers",
+      "name": "T-101 CDU (42 m) & Side Strippers",
+      "pfd": "SR-PFD-03 / DWG-03",
+      "conditions": "OD 4.0 x 42 m | 1.2 atm | Flash 350 C | V-102 + P-102 loop",
+      "halfcut_inside": "10 sieve trays + downcomers, live bottom steam sparger (NO bottom reboiler), Kero/Diesel strippers",
+      "keywords": "C1-C4 (<35 C), Naphtha (35-180 C), Kero (170-250 C), Diesel (240-350 C), RCO (>350 C)"
+    },
+    {
+      "id": "U500_VDU_Vacuum_ToJets",
+      "name": "T-102 VDU ('To Jets', OD 8.46 m = 2.115x CDU)",
+      "pfd": "SR-PFD-07 / DWG-04",
+      "conditions": "OD 8.46 x 26 m | 30-40 mmHg | E-101/102 PA Coolers | J-101 Jets",
+      "halfcut_inside": "Structured packing beds, OD 3.0 m narrow boot, Upper/Lower PA coolers & 2-stage steam ejector",
+      "keywords": "Structured packing lower dP, narrow boot curbs coking, Top 'To Jets' ejectors + barometric V-103"
+    },
+    {
+      "id": "U600_Naphtha_Stabilizer",
+      "name": "V-104 & T-103..T-106 Stabilizer Train",
+      "pfd": "SB-PFD-02 Panel A",
+      "conditions": "GP -> PS -> PA -> SA -> Stripper -> Debutaniser -> Depropaniser",
+      "halfcut_inside": "Multi-stage tray absorption, lean/rich oil C3/C4 recovery & C5+ RVP stabilization",
+      "keywords": "GP -> PS -> PA -> SA -> Stripper -> Debutaniser -> Depropaniser exact sequence"
+    }
+  ],
+  "flow_paths": [
+    {
+      "name": "Raw Crude -> V-101 -> F-101 -> T-101 CDU",
+      "color": "#d97706",
+      "pts": [
+        [
+          -49.0,
+          4.2,
+          -3.0
+        ],
+        [
+          -37.0,
+          4.2,
+          -3.0
+        ],
+        [
+          -24.65,
+          4.2,
+          -3.0
+        ],
+        [
+          -13.35,
+          5.2,
+          -3.0
+        ],
+        [
+          -2.0,
+          5.2,
+          -3.0
+        ]
+      ]
+    },
+    {
+      "name": "RCO Bottoms -> T-102 VDU -> J-101 Jets -> V-103",
+      "color": "#475569",
+      "pts": [
+        [
+          -2.0,
+          2.2,
+          -3.0
+        ],
+        [
+          8.5,
+          2.2,
+          -3.0
+        ],
+        [
+          16.5,
+          11.5,
+          -3.0
+        ],
+        [
+          16.5,
+          27.5,
+          -3.0
+        ],
+        [
+          23.0,
+          27.5,
+          -3.0
+        ],
+        [
+          24.0,
+          21.0,
+          7.5
+        ]
+      ]
+    },
+    {
+      "name": "CDU Ovhd -> V-102 -> P-102 -> V-104 -> Depropaniser",
+      "color": "#10b981",
+      "pts": [
+        [
+          -2.0,
+          41.0,
+          -3.0
+        ],
+        [
+          -2.0,
+          43.8,
+          7.4
+        ],
+        [
+          -2.0,
+          14.0,
+          7.5
+        ],
+        [
+          -2.0,
+          1.9,
+          12.0
+        ],
+        [
+          31.0,
+          4.5,
+          8.0
+        ],
+        [
+          30.5,
+          22.5,
+          -3.5
+        ],
+        [
+          35.0,
+          26.5,
+          -3.5
+        ],
+        [
+          39.8,
+          30.5,
+          -3.5
+        ],
+        [
+          37.0,
+          28.5,
+          7.5
+        ]
+      ]
+    }
+  ],
+  "labels_3d": [
+    {
+      "kind": "equipment",
+      "unit_id": "U100_Structural_PipeRack",
+      "tag": "1:1 REF",
+      "title": "Operator 1.75m + 10m Scale Rod",
+      "dims": "True 1:1 Meter Scale",
+      "cond": "Reference Height",
+      "pos": [
+        -47.2,
+        10.5,
+        14.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_Electric_Desalter",
+      "tag": "V-101",
+      "title": "Electric Desalter",
+      "dims": "OD 3.6 x 12 m",
+      "cond": "25 kV AC | 90 C",
+      "pos": [
+        -37.0,
+        9.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U200_Electric_Desalter",
+      "tag": "P-101",
+      "title": "Wash-Water Pump",
+      "dims": "4-8% Wash H2O",
+      "cond": "-> V-101",
+      "pos": [
+        -40.0,
+        2.2,
+        8.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U300_LoboEvans_Furnace",
+      "tag": "F-101",
+      "title": "Lobo-Evans Box Furnace",
+      "dims": "11.3 x 6.4 x 8.5 m + 35m Stack",
+      "cond": "369 C | Rad/Conv",
+      "pos": [
+        -19.0,
+        12.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U400_CDU_Column_Strippers",
+      "tag": "T-101",
+      "title": "CDU Atmospheric Tower",
+      "dims": "OD 4.0 x 42.0 m",
+      "cond": "1.2 atm | 5 Cuts",
+      "pos": [
+        -2.0,
+        43.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U400_CDU_Column_Strippers",
+      "tag": "T-101A/B",
+      "title": "Kero & Diesel Strippers",
+      "dims": "OD 1.6 x 9.5 m",
+      "cond": "Side Steam Strip",
+      "pos": [
+        4.8,
+        29.0,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U400_CDU_Column_Strippers",
+      "tag": "V-102 / P-102",
+      "title": "CDU Reflux Drum & Pump",
+      "dims": "OD 2.2 x 6.5 m",
+      "cond": "Overhead Loop",
+      "pos": [
+        -2.0,
+        16.5,
+        9.5
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_VDU_Vacuum_ToJets",
+      "tag": "T-102",
+      "title": "VDU ('To Jets' 2.115x D_ADU)",
+      "dims": "OD 8.46 x 26 m",
+      "cond": "35 mmHg | 395 C",
+      "pos": [
+        16.5,
+        28.5,
+        -3.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_VDU_Vacuum_ToJets",
+      "tag": "J-101 / V-103",
+      "title": "2-Stg Ejector & Barometric Drum",
+      "dims": "OD 1.3->2.5 m",
+      "cond": "Vacuum System",
+      "pos": [
+        22.5,
+        25.0,
+        4.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U500_VDU_Vacuum_ToJets",
+      "tag": "E-101 / E-102",
+      "title": "Upper/Lower PA Coolers",
+      "dims": "Pump-Around HX",
+      "cond": "Heat Recovery",
+      "pos": [
+        22.5,
+        13.5,
+        4.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U600_Naphtha_Stabilizer",
+      "tag": "V-104",
+      "title": "Gas Plant Separator",
+      "dims": "OD 2.2 x 6.0 m",
+      "cond": "Dry/Wet Feed",
+      "pos": [
+        31.0,
+        7.0,
+        8.0
+      ]
+    },
+    {
+      "kind": "equipment",
+      "unit_id": "U600_Naphtha_Stabilizer",
+      "tag": "T-103..106",
+      "title": "PA -> Strip -> DeC4 -> DeC3",
+      "dims": "OD 2.0-2.4 x 22-30 m",
+      "cond": "LPG/RVP Split",
+      "pos": [
+        36.5,
+        31.0,
+        -3.5
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U200_Electric_Desalter",
+      "tag": "HV GRIDS",
+      "title": "25 kV Electrode & Brine Layer",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        -37.0,
+        4.8,
+        -2.5
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U300_LoboEvans_Furnace",
+      "tag": "BRIDGE WALL",
+      "title": "Radiant Tubes & 3x3 Conv Bank",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        -19.0,
+        5.2,
+        -2.0
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U400_CDU_Column_Strippers",
+      "tag": "TRAYS + SPARG",
+      "title": "10 Trays & Bottom Steam (No Reboiler)",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        -2.0,
+        18.0,
+        -2.0
+      ]
+    },
+    {
+      "kind": "internal",
+      "unit_id": "U500_VDU_Vacuum_ToJets",
+      "tag": "PACKING + BOOT",
+      "title": "Structured Packing & OD 3.0m Boot",
+      "dims": "",
+      "cond": "Exposed in Half-Cut",
+      "pos": [
+        16.5,
+        12.5,
+        -2.0
+      ]
+    },
+    {
+      "kind": "stream",
+      "unit_id": "U300_LoboEvans_Furnace",
+      "tag": "STREAM",
+      "title": "369 C Transfer Line ->",
+      "dims": "",
+      "cond": "",
+      "pos": [
+        -8.5,
+        6.2,
+        -3.0
+      ]
+    },
+    {
+      "kind": "stream",
+      "unit_id": "U500_VDU_Vacuum_ToJets",
+      "tag": "STREAM",
+      "title": "RCO (>350 C) -> VDU",
+      "dims": "",
+      "cond": "",
+      "pos": [
+        7.5,
+        3.5,
+        -3.0
+      ]
+    }
+  ],
+  "connectivity_audit": {
+    "slug": "CT2_Plant01_Crude_Refining_Complex",
+    "equipment_count": 18,
+    "pipe_count": 26,
+    "connected_equipment_count": 18,
+    "orphan_count": 0,
+    "orphans": [],
+    "errors": [],
+    "passed": true
+  },
+  "unit_records": {
+    "U100_Structural_PipeRack_Shared": {
+      "unit_id": "U100_Structural_PipeRack",
+      "stem": "U100_Structural_PipeRack_Shared",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U100_Structural_PipeRack_Shared.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U100_Structural_PipeRack_Shared.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U100_Structural_PipeRack_Shared.glb",
+      "bodies": 75,
+      "vertices": 7368,
+      "faces": 6244,
+      "nodes": 47,
+      "bbox": [
+        -53.0,
+        -0.5,
+        -22.5,
+        53.0,
+        24.0,
+        18.5
+      ]
+    },
+    "U700_Interconnecting_Piping_Shared": {
+      "unit_id": "U700_Interconnecting_Piping",
+      "stem": "U700_Interconnecting_Piping_Shared",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U700_Interconnecting_Piping_Shared.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U700_Interconnecting_Piping_Shared.glb",
+      "bodies": 148,
+      "vertices": 25012,
+      "faces": 23828,
+      "nodes": 82,
+      "bbox": [
+        -49.06480026245117,
+        0.5460000038146973,
+        -11.255999565124512,
+        26.8799991607666,
+        45.25600051879883,
+        12.380000114440918
+      ]
+    },
+    "U200_Electric_Desalter_Complete": {
+      "unit_id": "U200_Electric_Desalter",
+      "stem": "U200_Electric_Desalter_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_Complete.glb",
+      "bodies": 46,
+      "vertices": 8694,
+      "faces": 8256,
+      "nodes": 35,
+      "bbox": [
+        -44.529998779296875,
+        0.0,
+        -4.800000190734863,
+        -29.469999313354492,
+        8.600000381469727,
+        10.350000381469727
+      ]
+    },
+    "U200_Electric_Desalter_HalfCut": {
+      "unit_id": "U200_Electric_Desalter",
+      "stem": "U200_Electric_Desalter_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_HalfCut.glb",
+      "bodies": 58,
+      "vertices": 8670,
+      "faces": 7476,
+      "nodes": 47,
+      "bbox": [
+        -44.529998779296875,
+        0.0,
+        -4.800000190734863,
+        -29.469999313354492,
+        8.600000381469727,
+        10.350000381469727
+      ]
+    },
+    "U300_LoboEvans_Furnace_Complete": {
+      "unit_id": "U300_LoboEvans_Furnace",
+      "stem": "U300_LoboEvans_Furnace_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_Complete.glb",
+      "bodies": 27,
+      "vertices": 3028,
+      "faces": 2776,
+      "nodes": 27,
+      "bbox": [
+        -24.899999618530273,
+        0.0,
+        -6.400000095367432,
+        -13.100000381469727,
+        35.0,
+        0.4000000059604645
+      ]
+    },
+    "U300_LoboEvans_Furnace_HalfCut": {
+      "unit_id": "U300_LoboEvans_Furnace",
+      "stem": "U300_LoboEvans_Furnace_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U300_LoboEvans_Furnace_HalfCut.glb",
+      "bodies": 28,
+      "vertices": 3052,
+      "faces": 2788,
+      "nodes": 28,
+      "bbox": [
+        -24.899999618530273,
+        0.0,
+        -6.400000095367432,
+        -13.100000381469727,
+        35.0,
+        0.4000000059604645
+      ]
+    },
+    "U400_CDU_Column_Strippers_Complete": {
+      "unit_id": "U400_CDU_Column_Strippers",
+      "stem": "U400_CDU_Column_Strippers_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_Complete.glb",
+      "bodies": 225,
+      "vertices": 42574,
+      "faces": 40616,
+      "nodes": 153,
+      "bbox": [
+        -6.184999942779541,
+        0.0,
+        -5.239999771118164,
+        5.599999904632568,
+        44.107200622558594,
+        13.850000381469727
+      ]
+    },
+    "U400_CDU_Column_Strippers_HalfCut": {
+      "unit_id": "U400_CDU_Column_Strippers",
+      "stem": "U400_CDU_Column_Strippers_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U400_CDU_Column_Strippers_HalfCut.glb",
+      "bodies": 267,
+      "vertices": 41262,
+      "faces": 36220,
+      "nodes": 193,
+      "bbox": [
+        -6.184999942779541,
+        0.0,
+        -5.239999771118164,
+        5.599999904632568,
+        44.107200622558594,
+        13.850000381469727
+      ]
+    },
+    "U500_VDU_Vacuum_ToJets_Complete": {
+      "unit_id": "U500_VDU_Vacuum_ToJets",
+      "stem": "U500_VDU_Vacuum_ToJets_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_Complete.glb",
+      "bodies": 196,
+      "vertices": 37831,
+      "faces": 36288,
+      "nodes": 114,
+      "bbox": [
+        12.277156829833984,
+        0.0,
+        -7.230000019073486,
+        27.3125,
+        28.247499465942383,
+        8.75
+      ]
+    },
+    "U500_VDU_Vacuum_ToJets_HalfCut": {
+      "unit_id": "U500_VDU_Vacuum_ToJets",
+      "stem": "U500_VDU_Vacuum_ToJets_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_HalfCut.glb",
+      "bodies": 206,
+      "vertices": 33194,
+      "faces": 29788,
+      "nodes": 124,
+      "bbox": [
+        12.270000457763672,
+        0.0,
+        -7.230000019073486,
+        27.3125,
+        28.247499465942383,
+        8.125
+      ]
+    },
+    "U600_Naphtha_Stabilizer_Complete": {
+      "unit_id": "U600_Naphtha_Stabilizer",
+      "stem": "U600_Naphtha_Stabilizer_Complete",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_Complete.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_Complete.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_Complete.glb",
+      "bodies": 263,
+      "vertices": 50345,
+      "faces": 48056,
+      "nodes": 198,
+      "bbox": [
+        27.065000534057617,
+        0.0,
+        -4.843999862670898,
+        42.54600143432617,
+        31.404800415039062,
+        9.100000381469727
+      ]
+    },
+    "U600_Naphtha_Stabilizer_HalfCut": {
+      "unit_id": "U600_Naphtha_Stabilizer",
+      "stem": "U600_Naphtha_Stabilizer_HalfCut",
+      "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_HalfCut.SLDPRT",
+      "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_HalfCut.STEP",
+      "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U600_Naphtha_Stabilizer_HalfCut.glb",
+      "bodies": 299,
+      "vertices": 45352,
+      "faces": 39148,
+      "nodes": 234,
+      "bbox": [
+        27.065000534057617,
+        0.0,
+        -4.843999862670898,
+        42.54600143432617,
+        31.404800415039062,
+        8.619999885559082
+      ]
+    }
+  }
+}

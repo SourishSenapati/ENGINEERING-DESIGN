@@ -1,0 +1,1581 @@
+{
+  "unit_id": "U200_HDT_HDS_Amine",
+  "stem": "U200_HDT_HDS_Amine_Complete",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_Complete.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_Complete.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U200_HDT_HDS_Amine_Complete.glb",
+  "bodies": 120,
+  "vertices": 24618,
+  "faces": 23506,
+  "nodes": 88,
+  "bbox": [
+    -42.29199981689453,
+    0.0,
+    -4.791999816894531,
+    -32.15599822998047,
+    22.899999618530273,
+    9.699999809265137
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U200_HDT_HDS_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-301_HDT_Reactor_Skirt",
+      "bbox": [
+        -42.068,
+        0.0,
+        -4.568,
+        -38.932,
+        2.5,
+        -1.432
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_002",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_BaseRing",
+      "bbox": [
+        -42.292,
+        0.05,
+        -4.792,
+        -38.708,
+        0.178,
+        -1.2079999999999997
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_003",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_BaseRing_Neck",
+      "bbox": [
+        -42.1992,
+        0.178,
+        -4.6992,
+        -38.8008,
+        0.2804,
+        -1.3008
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_004",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_BaseRing_Bolts_01",
+      "bbox": [
+        -38.845200000000006,
+        0.042,
+        -3.014,
+        -38.8172,
+        0.186,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_005",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_BaseRing_Bolts_02",
+      "bbox": [
+        -39.33398020355589,
+        0.042,
+        -1.8339802035558892,
+        -39.30598020355588,
+        0.186,
+        -1.8059802035558892
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_006",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_BaseRing_Bolts_03",
+      "bbox": [
+        -40.514,
+        0.042,
+        -1.3451999999999997,
+        -40.486,
+        0.186,
+        -1.3171999999999997
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_007",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_BaseRing_Bolts_04",
+      "bbox": [
+        -41.69401979644412,
+        0.042,
+        -1.8339802035558892,
+        -41.66601979644411,
+        0.186,
+        -1.8059802035558892
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_008",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_BaseRing_Bolts_05",
+      "bbox": [
+        -42.1828,
+        0.042,
+        -3.014,
+        -42.154799999999994,
+        0.186,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_009",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_BaseRing_Bolts_06",
+      "bbox": [
+        -41.69401979644412,
+        0.042,
+        -4.194019796444111,
+        -41.66601979644411,
+        0.186,
+        -4.16601979644411
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_010",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_BaseRing_Bolts_07",
+      "bbox": [
+        -40.514,
+        0.042,
+        -4.6828,
+        -40.486,
+        0.186,
+        -4.6548
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_011",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_BaseRing_Bolts_08",
+      "bbox": [
+        -39.33398020355589,
+        0.042,
+        -4.1940197964441115,
+        -39.30598020355588,
+        0.186,
+        -4.166019796444111
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_012",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-301_HDT_Reactor_Shell",
+      "bbox": [
+        -42.1,
+        2.5,
+        -4.6,
+        -38.9,
+        17.5,
+        -1.4
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_013",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-301_HDT_Reactor_TopHead",
+      "bbox": [
+        -42.1,
+        17.5,
+        -4.6,
+        -38.9,
+        18.3,
+        -1.4
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_014",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-301_HDT_Reactor_BotHead",
+      "bbox": [
+        -42.1,
+        1.7,
+        -4.6,
+        -38.9,
+        2.5,
+        -1.4
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_015",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_OvhdNozzle",
+      "bbox": [
+        -40.884,
+        18.150000000000002,
+        -3.384,
+        -40.116,
+        19.1,
+        -2.616
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_016",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_PSV_Inlet",
+      "bbox": [
+        -41.3208,
+        18.06,
+        -3.3408,
+        -41.1192,
+        18.4184,
+        -3.1392
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_017",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_PSV_InletFlange",
+      "bbox": [
+        -41.4216,
+        18.06,
+        -3.4416,
+        -41.0184,
+        18.1496,
+        -3.0384
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_018",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_PSV_InletFlange_Neck",
+      "bbox": [
+        -41.338944,
+        18.1496,
+        -3.358944,
+        -41.101056,
+        18.22128,
+        -3.1210560000000003
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_019",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -41.06768,
+        18.052,
+        -3.254,
+        -41.03968,
+        18.1576,
+        -3.2260000000000004
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_020",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -41.234,
+        18.052,
+        -3.08768,
+        -41.205999999999996,
+        18.1576,
+        -3.0596800000000006
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_021",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -41.40032,
+        18.052,
+        -3.254,
+        -41.372319999999995,
+        18.1576,
+        -3.2260000000000004
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -41.234,
+        18.052,
+        -3.42032,
+        -41.205999999999996,
+        18.1576,
+        -3.3923200000000002
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_023",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-301_HDT_Reactor_PSV_Body",
+      "bbox": [
+        -41.40144,
+        18.4184,
+        -3.42144,
+        -41.03856,
+        18.8216,
+        -3.0585600000000004
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_024",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-301_HDT_Reactor_PSV_Bonnet",
+      "bbox": [
+        -41.36112,
+        18.8216,
+        -3.38112,
+        -41.07888,
+        19.3144,
+        -3.0988800000000003
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_025",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-301_HDT_Reactor_PSV_Outlet",
+      "bbox": [
+        -41.22,
+        18.43856,
+        -3.3632000000000004,
+        -40.727199999999996,
+        18.68496,
+        -3.1168
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_026",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "Top_CoMo_Bed",
+      "bbox": [
+        -41.88,
+        11.5,
+        -4.38,
+        -39.12,
+        15.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_027",
+      "material": "CATALYST_ZEOLITE_TAN",
+      "subtag": "Bot_NiMo_Bed",
+      "bbox": [
+        -41.88,
+        5.0,
+        -4.38,
+        -39.12,
+        9.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_028",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-301_HPH2Sep_Saddle",
+      "bbox": [
+        -39.52,
+        0.0,
+        7.516,
+        -38.68,
+        3.2199999999999998,
+        9.1
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_029",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-301_HPH2Sep_Saddle",
+      "bbox": [
+        -35.32,
+        0.0,
+        7.516,
+        -34.48,
+        3.2199999999999998,
+        9.1
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_030",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-301_HPH2Sep_Shell",
+      "bbox": [
+        -40.5,
+        2.8,
+        7.3,
+        -33.5,
+        5.2,
+        9.7
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_031",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-301_HPH2Sep_LeftHead",
+      "bbox": [
+        -41.52,
+        2.8,
+        7.3,
+        -40.5,
+        5.2,
+        9.7
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_032",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-301_HPH2Sep_RightHead",
+      "bbox": [
+        -33.5,
+        2.8,
+        7.3,
+        -32.48,
+        5.2,
+        9.7
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-301_HPH2Sep_TopNozzle",
+      "bbox": [
+        -37.264,
+        5.02,
+        8.092,
+        -36.736,
+        5.9,
+        8.62
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_034",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-301_AmineScrub_Skirt",
+      "bbox": [
+        -34.676,
+        0.0,
+        -4.176,
+        -32.324,
+        2.5,
+        -1.824
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_BaseRing",
+      "bbox": [
+        -34.844,
+        0.05,
+        -4.344,
+        -32.156,
+        0.16999999999999998,
+        -1.656
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_BaseRing_Neck",
+      "bbox": [
+        -34.7744,
+        0.16999999999999998,
+        -4.2744,
+        -32.2256,
+        0.266,
+        -1.7256
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_037",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_BaseRing_Bolts_01",
+      "bbox": [
+        -32.2624,
+        0.042,
+        -3.014,
+        -32.234399999999994,
+        0.178,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_038",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_BaseRing_Bolts_02",
+      "bbox": [
+        -32.62898515266692,
+        0.042,
+        -2.128985152666917,
+        -32.600985152666915,
+        0.178,
+        -2.1009851526669174
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_039",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_BaseRing_Bolts_03",
+      "bbox": [
+        -33.514,
+        0.042,
+        -1.7624,
+        -33.486,
+        0.178,
+        -1.7344
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_040",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_BaseRing_Bolts_04",
+      "bbox": [
+        -34.399014847333085,
+        0.042,
+        -2.128985152666917,
+        -34.37101484733308,
+        0.178,
+        -2.1009851526669174
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_041",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_BaseRing_Bolts_05",
+      "bbox": [
+        -34.765600000000006,
+        0.042,
+        -3.014,
+        -34.7376,
+        0.178,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_042",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_BaseRing_Bolts_06",
+      "bbox": [
+        -34.399014847333085,
+        0.042,
+        -3.8990148473330826,
+        -34.37101484733308,
+        0.178,
+        -3.871014847333083
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_043",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_BaseRing_Bolts_07",
+      "bbox": [
+        -33.514,
+        0.042,
+        -4.2656,
+        -33.486,
+        0.178,
+        -4.2376
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_044",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_BaseRing_Bolts_08",
+      "bbox": [
+        -32.62898515266692,
+        0.042,
+        -3.899014847333083,
+        -32.600985152666915,
+        0.178,
+        -3.8710148473330834
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_045",
+      "material": "SS304_SATIN",
+      "subtag": "T-301_AmineScrub_Shell",
+      "bbox": [
+        -34.7,
+        2.5,
+        -4.2,
+        -32.3,
+        21.5,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_046",
+      "material": "SS304_SATIN",
+      "subtag": "T-301_AmineScrub_TopHead",
+      "bbox": [
+        -34.7,
+        21.5,
+        -4.2,
+        -32.3,
+        22.1,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_047",
+      "material": "SS304_SATIN",
+      "subtag": "T-301_AmineScrub_BotHead",
+      "bbox": [
+        -34.7,
+        1.9,
+        -4.2,
+        -32.3,
+        2.5,
+        -1.8
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_048",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-301_AmineScrub_Tray_1",
+      "bbox": [
+        -34.564,
+        4.779999999999999,
+        -4.064,
+        -32.436,
+        4.9319999999999995,
+        -1.9360000000000002
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_049",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_Downcomer_1",
+      "bbox": [
+        -32.9728,
+        3.411999999999999,
+        -3.5376,
+        -32.7728,
+        4.779999999999999,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_050",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-301_AmineScrub_Tray_2",
+      "bbox": [
+        -34.564,
+        8.58,
+        -4.064,
+        -32.436,
+        8.732,
+        -1.9360000000000002
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_051",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_Downcomer_2",
+      "bbox": [
+        -34.2272,
+        7.212,
+        -3.5376,
+        -34.0272,
+        8.58,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_052",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-301_AmineScrub_Tray_3",
+      "bbox": [
+        -34.564,
+        12.379999999999999,
+        -4.064,
+        -32.436,
+        12.531999999999998,
+        -1.9360000000000002
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_053",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_Downcomer_3",
+      "bbox": [
+        -32.9728,
+        11.011999999999999,
+        -3.5376,
+        -32.7728,
+        12.379999999999999,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_054",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-301_AmineScrub_Tray_4",
+      "bbox": [
+        -34.564,
+        16.18,
+        -4.064,
+        -32.436,
+        16.332,
+        -1.9360000000000002
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_055",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_Downcomer_4",
+      "bbox": [
+        -34.2272,
+        14.812,
+        -3.5376,
+        -34.0272,
+        16.18,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_056",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "T-301_AmineScrub_Tray_5",
+      "bbox": [
+        -34.564,
+        19.98,
+        -4.064,
+        -32.436,
+        20.132,
+        -1.9360000000000002
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_Downcomer_5",
+      "bbox": [
+        -32.9728,
+        18.612000000000002,
+        -3.5376,
+        -32.7728,
+        19.98,
+        -2.9
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_058",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "T-301_AmineScrub_BottomPool",
+      "bbox": [
+        -34.5528,
+        2.62,
+        -4.0527999999999995,
+        -32.4472,
+        4.02,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_059",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_OvhdNozzle",
+      "bbox": [
+        -33.788,
+        21.950000000000003,
+        -3.288,
+        -33.212,
+        22.900000000000002,
+        -2.712
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_060",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_PSV_Inlet",
+      "bbox": [
+        -34.1156,
+        21.92,
+        -3.2556000000000003,
+        -33.9644,
+        22.1888,
+        -3.1044
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_061",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_PSV_InletFlange",
+      "bbox": [
+        -34.1912,
+        21.92,
+        -3.3312,
+        -33.888799999999996,
+        21.9872,
+        -3.0288000000000004
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_062",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_PSV_InletFlange_Neck",
+      "bbox": [
+        -34.129208,
+        21.9872,
+        -3.2692080000000003,
+        -33.950792,
+        22.040960000000002,
+        -3.090792
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_063",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        -33.927355999999996,
+        21.912000000000003,
+        -3.1920960000000003,
+        -33.903164,
+        21.9952,
+        -3.167904
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_064",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        -34.052096,
+        21.912000000000003,
+        -3.067356,
+        -34.027904,
+        21.9952,
+        -3.043164
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_065",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        -34.176836,
+        21.912000000000003,
+        -3.1920960000000003,
+        -34.152644,
+        21.9952,
+        -3.167904
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_066",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        -34.052096,
+        21.912000000000003,
+        -3.3168360000000003,
+        -34.027904,
+        21.9952,
+        -3.292644
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_067",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-301_AmineScrub_PSV_Body",
+      "bbox": [
+        -34.17608,
+        22.1888,
+        -3.3160800000000004,
+        -33.90392,
+        22.491200000000003,
+        -3.04392
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_068",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-301_AmineScrub_PSV_Bonnet",
+      "bbox": [
+        -34.14584,
+        22.491200000000003,
+        -3.2858400000000003,
+        -33.93416,
+        22.8608,
+        -3.07416
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_069",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-301_AmineScrub_PSV_Outlet",
+      "bbox": [
+        -34.04,
+        22.20392,
+        -3.2724,
+        -33.6704,
+        22.388720000000003,
+        -3.0876
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_070",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -40.72,
+        19.1,
+        -3.22,
+        -40.28,
+        19.2,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_071",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -40.72,
+        18.98,
+        -3.0,
+        -40.28,
+        19.419999999999998,
+        8.3
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_072",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -40.5,
+        18.98,
+        8.08,
+        -37.0,
+        19.419999999999998,
+        8.520000000000001
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_073",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -37.22,
+        18.98,
+        8.3,
+        -36.78,
+        19.419999999999998,
+        8.356
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_074",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -37.22,
+        5.9,
+        8.136,
+        -36.78,
+        19.2,
+        8.576
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_075",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -40.7816,
+        18.9184,
+        -3.2816,
+        -40.2184,
+        19.4816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_076",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -40.7816,
+        18.9184,
+        -3.2816,
+        -40.2184,
+        19.4816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_077",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -40.7816,
+        18.9184,
+        8.018400000000002,
+        -40.2184,
+        19.4816,
+        8.5816
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_078",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -40.7816,
+        18.9184,
+        8.018400000000002,
+        -40.2184,
+        19.4816,
+        8.5816
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_079",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -37.2816,
+        18.9184,
+        8.018400000000002,
+        -36.7184,
+        19.4816,
+        8.5816
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_080",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -37.2816,
+        18.9184,
+        8.018400000000002,
+        -36.7184,
+        19.4816,
+        8.5816
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_081",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -37.2816,
+        18.9184,
+        8.0744,
+        -36.7184,
+        19.4816,
+        8.637599999999999
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_082",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -37.2816,
+        18.9184,
+        8.0744,
+        -36.7184,
+        19.4816,
+        8.637599999999999
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_083",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -40.918,
+        19.1,
+        -3.418,
+        -40.082,
+        19.192400000000003,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_084",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -40.7596,
+        19.192400000000003,
+        -3.2596,
+        -40.2404,
+        19.266320000000004,
+        -2.7404
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_085",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -40.1653,
+        19.092000000000002,
+        -3.014,
+        -40.137299999999996,
+        19.200400000000002,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_086",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -40.339650000000006,
+        19.092000000000002,
+        -2.712016941700366,
+        -40.31165,
+        19.200400000000002,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_087",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -40.68835,
+        19.092000000000002,
+        -2.712016941700366,
+        -40.660349999999994,
+        19.200400000000002,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_088",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -40.862700000000004,
+        19.092000000000002,
+        -3.014,
+        -40.8347,
+        19.200400000000002,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_089",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -40.68835,
+        19.092000000000002,
+        -3.3159830582996337,
+        -40.660349999999994,
+        19.200400000000002,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_090",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -40.339650000000006,
+        19.092000000000002,
+        -3.3159830582996337,
+        -40.31165,
+        19.200400000000002,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_091",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -37.418,
+        5.9,
+        7.938,
+        -36.582,
+        5.9924,
+        8.774
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_092",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -37.2596,
+        5.9924,
+        8.0964,
+        -36.7404,
+        6.06632,
+        8.6156
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_093",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -36.6653,
+        5.892,
+        8.342,
+        -36.637299999999996,
+        6.0004,
+        8.37
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_094",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -36.839650000000006,
+        5.892,
+        8.643983058299634,
+        -36.81165,
+        6.0004,
+        8.671983058299633
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_095",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -37.18835,
+        5.892,
+        8.643983058299634,
+        -37.160349999999994,
+        6.0004,
+        8.671983058299633
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_096",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -37.362700000000004,
+        5.892,
+        8.342,
+        -37.3347,
+        6.0004,
+        8.37
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_097",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -37.18835,
+        5.892,
+        8.040016941700367,
+        -37.160349999999994,
+        6.0004,
+        8.068016941700366
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_098",
+      "material": "HDT_To_HPH2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -36.839650000000006,
+        5.892,
+        8.040016941700367,
+        -36.81165,
+        6.0004,
+        8.068016941700366
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_099",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -37.2,
+        5.9,
+        8.156,
+        -36.8,
+        12.0,
+        8.556
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_100",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -37.0,
+        11.8,
+        8.156,
+        -33.5,
+        12.2,
+        8.556
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_101",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -33.7,
+        11.8,
+        -1.8,
+        -33.3,
+        12.2,
+        8.356
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_102",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -37.256,
+        11.744,
+        8.1,
+        -36.744,
+        12.256,
+        8.612
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_103",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -37.256,
+        11.744,
+        8.1,
+        -36.744,
+        12.256,
+        8.612
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_104",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -33.756,
+        11.744,
+        8.1,
+        -33.244,
+        12.256,
+        8.612
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_105",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -33.756,
+        11.744,
+        8.1,
+        -33.244,
+        12.256,
+        8.612
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_106",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -37.38,
+        5.9,
+        7.976,
+        -36.62,
+        5.984,
+        8.736
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_107",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -37.236,
+        5.984,
+        8.12,
+        -36.764,
+        6.0512,
+        8.592
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_108",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -36.697,
+        5.892,
+        8.342,
+        -36.669,
+        5.992,
+        8.37
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_109",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -36.855500000000006,
+        5.892,
+        8.616530052999668,
+        -36.8275,
+        5.992,
+        8.644530052999666
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_110",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -37.1725,
+        5.892,
+        8.616530052999668,
+        -37.144499999999994,
+        5.992,
+        8.644530052999666
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_111",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -37.331,
+        5.892,
+        8.342,
+        -37.303,
+        5.992,
+        8.37
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_112",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -37.17250000000001,
+        5.892,
+        8.067469947000333,
+        -37.1445,
+        5.992,
+        8.095469947000332
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_113",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -36.855500000000006,
+        5.892,
+        8.067469947000333,
+        -36.8275,
+        5.992,
+        8.095469947000332
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_114",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -33.88,
+        11.62,
+        -1.842,
+        -33.12,
+        12.38,
+        -1.758
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_115",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -33.195,
+        11.988,
+        -1.848,
+        -33.171,
+        12.012,
+        -1.752
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_116",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -33.353500000000004,
+        12.262530052999667,
+        -1.848,
+        -33.3295,
+        12.286530052999668,
+        -1.752
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_117",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -33.6705,
+        12.262530052999667,
+        -1.848,
+        -33.646499999999996,
+        12.286530052999668,
+        -1.752
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_118",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -33.829,
+        11.988,
+        -1.848,
+        -33.805,
+        12.012,
+        -1.752
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_119",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -33.670500000000004,
+        11.713469947000332,
+        -1.848,
+        -33.6465,
+        11.737469947000333,
+        -1.752
+      ]
+    },
+    {
+      "body_name": "U200_HDT_HDS_Body_120",
+      "material": "HPH2Sep_To_Amine",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -33.353500000000004,
+        11.713469947000332,
+        -1.848,
+        -33.3295,
+        11.737469947000333,
+        -1.752
+      ]
+    }
+  ]
+}

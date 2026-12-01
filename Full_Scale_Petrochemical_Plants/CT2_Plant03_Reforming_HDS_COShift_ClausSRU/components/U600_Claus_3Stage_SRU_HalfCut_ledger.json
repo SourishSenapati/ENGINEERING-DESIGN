@@ -1,0 +1,4246 @@
+{
+  "unit_id": "U600_Claus_3Stage_SRU",
+  "stem": "U600_Claus_3Stage_SRU_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant03_Reforming_HDS_COShift_ClausSRU\\components\\U600_Claus_3Stage_SRU_HalfCut.glb",
+  "bodies": 325,
+  "vertices": 51398,
+  "faces": 44360,
+  "nodes": 216,
+  "bbox": [
+    30.299999237060547,
+    0.0,
+    -5.199999809265137,
+    51.04600143432617,
+    13.730400085449219,
+    7.474999904632568
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U600_Claus_3_Body_001",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-306_ClausFurnace_Floor",
+      "bbox": [
+        30.3,
+        0.5,
+        -5.2,
+        34.7,
+        0.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_002",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-306_ClausFurnace_Roof",
+      "bbox": [
+        30.3,
+        9.7,
+        -5.2,
+        34.7,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_003",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-306_ClausFurnace_BackWall",
+      "bbox": [
+        30.3,
+        0.5,
+        -5.2,
+        34.7,
+        10.0,
+        -4.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_004",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-306_ClausFurnace_LeftWall",
+      "bbox": [
+        30.3,
+        0.5,
+        -5.2,
+        30.6,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_005",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-306_ClausFurnace_RightWall",
+      "bbox": [
+        34.400000000000006,
+        0.5,
+        -5.2,
+        34.7,
+        10.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_006",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-306_ClausFurnace_CutL",
+      "bbox": [
+        30.3,
+        0.5,
+        -3.135,
+        30.6,
+        10.0,
+        -2.865
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-306_ClausFurnace_CutR",
+      "bbox": [
+        34.400000000000006,
+        0.5,
+        -3.135,
+        34.7,
+        10.0,
+        -2.865
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_008",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-308_ClausBed1_Skirt",
+      "bbox": [
+        36.422,
+        0.0,
+        -4.078,
+        38.578,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_009",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-308_ClausBed1_Skirt_CutEdgeR",
+      "bbox": [
+        38.468,
+        0.0,
+        -3.0495,
+        38.578,
+        2.0,
+        -2.9505
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_010",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-308_ClausBed1_Skirt_CutEdgeL",
+      "bbox": [
+        36.422,
+        0.0,
+        -3.0495,
+        36.532,
+        2.0,
+        -2.9505
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_011",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_BaseRing",
+      "bbox": [
+        36.268,
+        0.05,
+        -4.232,
+        38.732,
+        0.16999999999999998,
+        -1.7679999999999998
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_012",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_BaseRing_Neck",
+      "bbox": [
+        36.3318,
+        0.16999999999999998,
+        -4.168200000000001,
+        38.6682,
+        0.266,
+        -1.8317999999999999
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_013",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_Shell",
+      "bbox": [
+        36.4,
+        2.0,
+        -4.1,
+        38.6,
+        12.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_014",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-308_ClausBed1_Shell_CutEdgeR",
+      "bbox": [
+        38.52,
+        2.0,
+        -3.036,
+        38.6,
+        12.0,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_015",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-308_ClausBed1_Shell_CutEdgeL",
+      "bbox": [
+        36.4,
+        2.0,
+        -3.036,
+        36.48,
+        12.0,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_016",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_TopHead_T1",
+      "bbox": [
+        36.4,
+        12.0,
+        -4.1,
+        38.6,
+        12.091666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_017",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_TopHead_T2",
+      "bbox": [
+        36.437481591082026,
+        12.091666666666667,
+        -4.062518408917976,
+        38.562518408917974,
+        12.183333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_018",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_TopHead_T3",
+      "bbox": [
+        36.547372055837116,
+        12.183333333333334,
+        -3.9526279441628827,
+        38.452627944162884,
+        12.275,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_019",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_TopHead_T4",
+      "bbox": [
+        36.722182540694796,
+        12.275,
+        -3.7778174593052025,
+        38.277817459305204,
+        12.366666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_020",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_TopHead_T5",
+      "bbox": [
+        36.95,
+        12.366666666666667,
+        -3.5500000000000003,
+        38.05,
+        12.458333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_021",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_TopHead_T6",
+      "bbox": [
+        37.21529905038723,
+        12.458333333333334,
+        -3.284700949612773,
+        37.78470094961277,
+        12.55,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_022",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_BotHead_T1",
+      "bbox": [
+        36.4,
+        1.9083333333333332,
+        -4.1,
+        38.6,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_023",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_BotHead_T2",
+      "bbox": [
+        36.437481591082026,
+        1.8166666666666667,
+        -4.062518408917976,
+        38.562518408917974,
+        1.9083333333333332,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_024",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_BotHead_T3",
+      "bbox": [
+        36.547372055837116,
+        1.725,
+        -3.9526279441628827,
+        38.452627944162884,
+        1.8166666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_025",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_BotHead_T4",
+      "bbox": [
+        36.722182540694796,
+        1.6333333333333333,
+        -3.7778174593052025,
+        38.277817459305204,
+        1.725,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_026",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_BotHead_T5",
+      "bbox": [
+        36.95,
+        1.5416666666666665,
+        -3.5500000000000003,
+        38.05,
+        1.6333333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_027",
+      "material": "SS304_SATIN",
+      "subtag": "R-308_ClausBed1_BotHead_T6",
+      "bbox": [
+        37.21529905038723,
+        1.45,
+        -3.284700949612773,
+        37.78470094961277,
+        1.5416666666666665,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_OvhdNozzle",
+      "bbox": [
+        37.236,
+        12.4,
+        -3.2640000000000002,
+        37.764,
+        13.350000000000001,
+        -2.7359999999999998
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_029",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_PSV_Inlet",
+      "bbox": [
+        36.933,
+        12.385,
+        -3.237,
+        37.077000000000005,
+        12.641,
+        -3.093
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_PSV_InletFlange",
+      "bbox": [
+        36.861000000000004,
+        12.385,
+        -3.309,
+        37.149,
+        12.449,
+        -3.021
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_031",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_PSV_InletFlange_Neck",
+      "bbox": [
+        36.92004,
+        12.449,
+        -3.24996,
+        37.089960000000005,
+        12.5002,
+        -3.08004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        37.112280000000005,
+        12.377,
+        -3.17652,
+        37.13532,
+        12.456999999999999,
+        -3.15348
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        36.993480000000005,
+        12.377,
+        -3.05772,
+        37.01652,
+        12.456999999999999,
+        -3.0346800000000003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        36.874680000000005,
+        12.377,
+        -3.17652,
+        36.89772,
+        12.456999999999999,
+        -3.15348
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        36.993480000000005,
+        12.377,
+        -3.29532,
+        37.01652,
+        12.456999999999999,
+        -3.27228
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_036",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-308_ClausBed1_PSV_Body",
+      "bbox": [
+        36.8754,
+        12.641,
+        -3.2946,
+        37.134600000000006,
+        12.929,
+        -3.0354
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_037",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-308_ClausBed1_PSV_Bonnet",
+      "bbox": [
+        36.9042,
+        12.929,
+        -3.2658,
+        37.1058,
+        13.281,
+        -3.0642
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_038",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-308_ClausBed1_PSV_Outlet",
+      "bbox": [
+        37.005,
+        12.6554,
+        -3.253,
+        37.357,
+        12.831399999999999,
+        -3.077
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_039",
+      "material": "CATALYST_ZEOLITE_TAN",
+      "subtag": "Al2O3_Cat_1",
+      "bbox": [
+        36.58,
+        3.8,
+        -3.92,
+        38.42,
+        9.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_040",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "E-301_SulfurCond1_Saddle",
+      "bbox": [
+        36.04,
+        0.0,
+        6.221,
+        36.68,
+        2.1825,
+        7.475
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_041",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "E-301_SulfurCond1_Saddle",
+      "bbox": [
+        38.32,
+        0.0,
+        6.221,
+        38.96,
+        2.1825,
+        7.475
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_042",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_Shell",
+      "bbox": [
+        35.6,
+        1.8499999999999999,
+        6.05,
+        39.4,
+        3.75,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_043",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-301_SulfurCond1_Shell_CutEdgeTop",
+      "bbox": [
+        35.6,
+        3.6799999999999997,
+        6.965,
+        39.4,
+        3.75,
+        7.035
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_044",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-301_SulfurCond1_Shell_CutEdgeBot",
+      "bbox": [
+        35.6,
+        1.8499999999999999,
+        6.965,
+        39.4,
+        1.92,
+        7.035
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_045",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_LeftHead_T1",
+      "bbox": [
+        35.46541666666667,
+        1.8499999999999999,
+        6.05,
+        35.6,
+        3.75,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_046",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_LeftHead_T2",
+      "bbox": [
+        35.33083333333334,
+        1.882370465025385,
+        6.082370465025385,
+        35.46541666666667,
+        3.7176295349746145,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_047",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_LeftHead_T3",
+      "bbox": [
+        35.19625,
+        1.9772758664047831,
+        6.177275866404783,
+        35.33083333333334,
+        3.6227241335952165,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_048",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_LeftHead_T4",
+      "bbox": [
+        35.06166666666667,
+        2.1282485578727797,
+        6.328248557872779,
+        35.19625,
+        3.47175144212722,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_049",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_LeftHead_T5",
+      "bbox": [
+        34.927083333333336,
+        2.3249999999999997,
+        6.525,
+        35.06166666666667,
+        3.275,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_050",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_LeftHead_T6",
+      "bbox": [
+        34.792500000000004,
+        2.554121907152605,
+        6.754121907152605,
+        34.927083333333336,
+        3.0458780928473947,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_051",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_RightHead_T1",
+      "bbox": [
+        39.4,
+        1.8499999999999999,
+        6.05,
+        39.53458333333333,
+        3.75,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_052",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_RightHead_T2",
+      "bbox": [
+        39.53458333333333,
+        1.882370465025385,
+        6.082370465025385,
+        39.66916666666666,
+        3.7176295349746145,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_053",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_RightHead_T3",
+      "bbox": [
+        39.66916666666666,
+        1.9772758664047831,
+        6.177275866404783,
+        39.80375,
+        3.6227241335952165,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_054",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_RightHead_T4",
+      "bbox": [
+        39.80375,
+        2.1282485578727797,
+        6.328248557872779,
+        39.93833333333333,
+        3.47175144212722,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_055",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_RightHead_T5",
+      "bbox": [
+        39.93833333333333,
+        2.3249999999999997,
+        6.525,
+        40.072916666666664,
+        3.275,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_056",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-301_SulfurCond1_RightHead_T6",
+      "bbox": [
+        40.072916666666664,
+        2.554121907152605,
+        6.754121907152605,
+        40.207499999999996,
+        3.0458780928473947,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-301_SulfurCond1_TopNozzle",
+      "bbox": [
+        37.291,
+        3.6075,
+        6.6770000000000005,
+        37.709,
+        4.45,
+        7.095
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_058",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        34.52,
+        7.0,
+        -3.18,
+        34.88,
+        13.5,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_059",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        34.7,
+        13.32,
+        -3.18,
+        36.4,
+        13.68,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_060",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        36.22,
+        7.5,
+        -3.18,
+        36.58,
+        13.5,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_061",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        34.4696,
+        13.2696,
+        -3.2304,
+        34.930400000000006,
+        13.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_062",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        34.4696,
+        13.2696,
+        -3.2304,
+        34.930400000000006,
+        13.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_063",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        36.169599999999996,
+        13.2696,
+        -3.2304,
+        36.6304,
+        13.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_064",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        36.169599999999996,
+        13.2696,
+        -3.2304,
+        36.6304,
+        13.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_065",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        34.358000000000004,
+        7.0,
+        -3.342,
+        35.042,
+        7.08,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_066",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        34.4876,
+        7.08,
+        -3.2124,
+        34.912400000000005,
+        7.144,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_067",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        34.9713,
+        6.992,
+        -3.014,
+        34.999300000000005,
+        7.088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_068",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        34.82865,
+        6.992,
+        -2.7669229523002996,
+        34.85665000000001,
+        7.088,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_069",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        34.54335,
+        6.992,
+        -2.7669229523002996,
+        34.57135,
+        7.088,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_070",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        34.4007,
+        6.992,
+        -3.014,
+        34.428700000000006,
+        7.088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_071",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        34.54335,
+        6.992,
+        -3.2610770476997,
+        34.57135,
+        7.088,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_072",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        34.82865,
+        6.992,
+        -3.2610770476997,
+        34.85665000000001,
+        7.088,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_073",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        36.058,
+        7.5,
+        -3.342,
+        36.742,
+        7.58,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_074",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        36.187599999999996,
+        7.58,
+        -3.2124,
+        36.6124,
+        7.644,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_075",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        36.671299999999995,
+        7.492,
+        -3.014,
+        36.6993,
+        7.588,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_076",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        36.52865,
+        7.492,
+        -2.7669229523002996,
+        36.556650000000005,
+        7.588,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_077",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        36.24334999999999,
+        7.492,
+        -2.7669229523002996,
+        36.27135,
+        7.588,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_078",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        36.100699999999996,
+        7.492,
+        -3.014,
+        36.1287,
+        7.588,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_079",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        36.24334999999999,
+        7.492,
+        -3.2610770476997,
+        36.27135,
+        7.588,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_080",
+      "material": "To_R-308_ClausBed1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        36.52865,
+        7.492,
+        -3.2610770476997,
+        36.556650000000005,
+        7.588,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_081",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        37.34,
+        13.350000000000001,
+        -3.16,
+        37.66,
+        13.5,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_082",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        37.34,
+        13.34,
+        -3.0,
+        37.66,
+        13.66,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_083",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        37.34,
+        13.34,
+        6.886,
+        37.66,
+        13.66,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_084",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        37.34,
+        4.45,
+        6.726,
+        37.66,
+        13.5,
+        7.046
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_085",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        37.2952,
+        13.2952,
+        -3.2048,
+        37.7048,
+        13.7048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_086",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        37.2952,
+        13.2952,
+        -3.2048,
+        37.7048,
+        13.7048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_087",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        37.2952,
+        13.2952,
+        6.695200000000001,
+        37.7048,
+        13.7048,
+        7.1048
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_088",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        37.2952,
+        13.2952,
+        6.695200000000001,
+        37.7048,
+        13.7048,
+        7.1048
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_089",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        37.2952,
+        13.2952,
+        6.6812000000000005,
+        37.7048,
+        13.7048,
+        7.0908
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_090",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        37.2952,
+        13.2952,
+        6.6812000000000005,
+        37.7048,
+        13.7048,
+        7.0908
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_091",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        37.196,
+        13.350000000000001,
+        -3.304,
+        37.804,
+        13.430000000000001,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_092",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        37.3112,
+        13.430000000000001,
+        -3.1888,
+        37.6888,
+        13.494000000000002,
+        -2.8112
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_093",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        37.739599999999996,
+        13.342000000000002,
+        -3.014,
+        37.7676,
+        13.438,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_094",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        37.6128,
+        13.342000000000002,
+        -2.7943759576002662,
+        37.640800000000006,
+        13.438,
+        -2.7663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_095",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        37.359199999999994,
+        13.342000000000002,
+        -2.7943759576002662,
+        37.3872,
+        13.438,
+        -2.7663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_096",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        37.2324,
+        13.342000000000002,
+        -3.014,
+        37.260400000000004,
+        13.438,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_097",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        37.359199999999994,
+        13.342000000000002,
+        -3.2336240423997333,
+        37.3872,
+        13.438,
+        -3.2056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_098",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        37.6128,
+        13.342000000000002,
+        -3.2336240423997333,
+        37.640800000000006,
+        13.438,
+        -3.2056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_099",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        37.196,
+        4.45,
+        6.582,
+        37.804,
+        4.53,
+        7.19
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_100",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        37.3112,
+        4.53,
+        6.6972000000000005,
+        37.6888,
+        4.594,
+        7.0748
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_101",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        37.739599999999996,
+        4.442,
+        6.872,
+        37.7676,
+        4.538,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_102",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        37.6128,
+        4.442,
+        7.091624042399734,
+        37.640800000000006,
+        4.538,
+        7.119624042399734
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_103",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        37.359199999999994,
+        4.442,
+        7.091624042399734,
+        37.3872,
+        4.538,
+        7.119624042399734
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_104",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        37.2324,
+        4.442,
+        6.872,
+        37.260400000000004,
+        4.538,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_105",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        37.359199999999994,
+        4.442,
+        6.652375957600266,
+        37.3872,
+        4.538,
+        6.680375957600266
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_106",
+      "material": "R-308_ClausBed1_To_E-301_SulfurCond1",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        37.6128,
+        4.442,
+        6.652375957600266,
+        37.640800000000006,
+        4.538,
+        6.680375957600266
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_107",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-309_ClausBed2_Skirt",
+      "bbox": [
+        41.422,
+        0.0,
+        -4.078,
+        43.578,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_108",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-309_ClausBed2_Skirt_CutEdgeR",
+      "bbox": [
+        43.468,
+        0.0,
+        -3.0495,
+        43.578,
+        2.0,
+        -2.9505
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_109",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-309_ClausBed2_Skirt_CutEdgeL",
+      "bbox": [
+        41.422,
+        0.0,
+        -3.0495,
+        41.532,
+        2.0,
+        -2.9505
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_110",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_BaseRing",
+      "bbox": [
+        41.268,
+        0.05,
+        -4.232,
+        43.732,
+        0.16999999999999998,
+        -1.7679999999999998
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_111",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_BaseRing_Neck",
+      "bbox": [
+        41.3318,
+        0.16999999999999998,
+        -4.168200000000001,
+        43.6682,
+        0.266,
+        -1.8317999999999999
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_112",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_Shell",
+      "bbox": [
+        41.4,
+        2.0,
+        -4.1,
+        43.6,
+        12.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_113",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-309_ClausBed2_Shell_CutEdgeR",
+      "bbox": [
+        43.52,
+        2.0,
+        -3.036,
+        43.6,
+        12.0,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_114",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-309_ClausBed2_Shell_CutEdgeL",
+      "bbox": [
+        41.4,
+        2.0,
+        -3.036,
+        41.48,
+        12.0,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_115",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_TopHead_T1",
+      "bbox": [
+        41.4,
+        12.0,
+        -4.1,
+        43.6,
+        12.091666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_116",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_TopHead_T2",
+      "bbox": [
+        41.437481591082026,
+        12.091666666666667,
+        -4.062518408917976,
+        43.562518408917974,
+        12.183333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_117",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_TopHead_T3",
+      "bbox": [
+        41.547372055837116,
+        12.183333333333334,
+        -3.9526279441628827,
+        43.452627944162884,
+        12.275,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_118",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_TopHead_T4",
+      "bbox": [
+        41.722182540694796,
+        12.275,
+        -3.7778174593052025,
+        43.277817459305204,
+        12.366666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_119",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_TopHead_T5",
+      "bbox": [
+        41.95,
+        12.366666666666667,
+        -3.5500000000000003,
+        43.05,
+        12.458333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_120",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_TopHead_T6",
+      "bbox": [
+        42.21529905038723,
+        12.458333333333334,
+        -3.284700949612773,
+        42.78470094961277,
+        12.55,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_121",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_BotHead_T1",
+      "bbox": [
+        41.4,
+        1.9083333333333332,
+        -4.1,
+        43.6,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_122",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_BotHead_T2",
+      "bbox": [
+        41.437481591082026,
+        1.8166666666666667,
+        -4.062518408917976,
+        43.562518408917974,
+        1.9083333333333332,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_123",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_BotHead_T3",
+      "bbox": [
+        41.547372055837116,
+        1.725,
+        -3.9526279441628827,
+        43.452627944162884,
+        1.8166666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_124",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_BotHead_T4",
+      "bbox": [
+        41.722182540694796,
+        1.6333333333333333,
+        -3.7778174593052025,
+        43.277817459305204,
+        1.725,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_125",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_BotHead_T5",
+      "bbox": [
+        41.95,
+        1.5416666666666665,
+        -3.5500000000000003,
+        43.05,
+        1.6333333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_126",
+      "material": "SS304_SATIN",
+      "subtag": "R-309_ClausBed2_BotHead_T6",
+      "bbox": [
+        42.21529905038723,
+        1.45,
+        -3.284700949612773,
+        42.78470094961277,
+        1.5416666666666665,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_127",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_OvhdNozzle",
+      "bbox": [
+        42.236,
+        12.4,
+        -3.2640000000000002,
+        42.764,
+        13.350000000000001,
+        -2.7359999999999998
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_128",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_PSV_Inlet",
+      "bbox": [
+        41.933,
+        12.385,
+        -3.237,
+        42.077000000000005,
+        12.641,
+        -3.093
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_129",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_PSV_InletFlange",
+      "bbox": [
+        41.861000000000004,
+        12.385,
+        -3.309,
+        42.149,
+        12.449,
+        -3.021
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_130",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_PSV_InletFlange_Neck",
+      "bbox": [
+        41.92004,
+        12.449,
+        -3.24996,
+        42.089960000000005,
+        12.5002,
+        -3.08004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_131",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        42.112280000000005,
+        12.377,
+        -3.17652,
+        42.13532,
+        12.456999999999999,
+        -3.15348
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_132",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        41.993480000000005,
+        12.377,
+        -3.05772,
+        42.01652,
+        12.456999999999999,
+        -3.0346800000000003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_133",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        41.874680000000005,
+        12.377,
+        -3.17652,
+        41.89772,
+        12.456999999999999,
+        -3.15348
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_134",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        41.993480000000005,
+        12.377,
+        -3.29532,
+        42.01652,
+        12.456999999999999,
+        -3.27228
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_135",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-309_ClausBed2_PSV_Body",
+      "bbox": [
+        41.8754,
+        12.641,
+        -3.2946,
+        42.134600000000006,
+        12.929,
+        -3.0354
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_136",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-309_ClausBed2_PSV_Bonnet",
+      "bbox": [
+        41.9042,
+        12.929,
+        -3.2658,
+        42.1058,
+        13.281,
+        -3.0642
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_137",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-309_ClausBed2_PSV_Outlet",
+      "bbox": [
+        42.005,
+        12.6554,
+        -3.253,
+        42.357,
+        12.831399999999999,
+        -3.077
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_138",
+      "material": "CATALYST_ZEOLITE_TAN",
+      "subtag": "Al2O3_Cat_2",
+      "bbox": [
+        41.58,
+        3.8,
+        -3.92,
+        43.42,
+        9.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_139",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "E-302_SulfurCond2_Saddle",
+      "bbox": [
+        41.04,
+        0.0,
+        6.221,
+        41.68,
+        2.1825,
+        7.475
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_140",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "E-302_SulfurCond2_Saddle",
+      "bbox": [
+        43.32,
+        0.0,
+        6.221,
+        43.96,
+        2.1825,
+        7.475
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_141",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_Shell",
+      "bbox": [
+        40.6,
+        1.8499999999999999,
+        6.05,
+        44.4,
+        3.75,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_142",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-302_SulfurCond2_Shell_CutEdgeTop",
+      "bbox": [
+        40.6,
+        3.6799999999999997,
+        6.965,
+        44.4,
+        3.75,
+        7.035
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_143",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-302_SulfurCond2_Shell_CutEdgeBot",
+      "bbox": [
+        40.6,
+        1.8499999999999999,
+        6.965,
+        44.4,
+        1.92,
+        7.035
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_144",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_LeftHead_T1",
+      "bbox": [
+        40.46541666666667,
+        1.8499999999999999,
+        6.05,
+        40.6,
+        3.75,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_145",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_LeftHead_T2",
+      "bbox": [
+        40.33083333333334,
+        1.882370465025385,
+        6.082370465025385,
+        40.46541666666667,
+        3.7176295349746145,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_146",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_LeftHead_T3",
+      "bbox": [
+        40.19625,
+        1.9772758664047831,
+        6.177275866404783,
+        40.33083333333334,
+        3.6227241335952165,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_147",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_LeftHead_T4",
+      "bbox": [
+        40.06166666666667,
+        2.1282485578727797,
+        6.328248557872779,
+        40.19625,
+        3.47175144212722,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_148",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_LeftHead_T5",
+      "bbox": [
+        39.927083333333336,
+        2.3249999999999997,
+        6.525,
+        40.06166666666667,
+        3.275,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_149",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_LeftHead_T6",
+      "bbox": [
+        39.792500000000004,
+        2.554121907152605,
+        6.754121907152605,
+        39.927083333333336,
+        3.0458780928473947,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_150",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_RightHead_T1",
+      "bbox": [
+        44.4,
+        1.8499999999999999,
+        6.05,
+        44.53458333333333,
+        3.75,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_151",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_RightHead_T2",
+      "bbox": [
+        44.53458333333333,
+        1.882370465025385,
+        6.082370465025385,
+        44.66916666666666,
+        3.7176295349746145,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_152",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_RightHead_T3",
+      "bbox": [
+        44.66916666666666,
+        1.9772758664047831,
+        6.177275866404783,
+        44.80375,
+        3.6227241335952165,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_153",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_RightHead_T4",
+      "bbox": [
+        44.80375,
+        2.1282485578727797,
+        6.328248557872779,
+        44.93833333333333,
+        3.47175144212722,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_154",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_RightHead_T5",
+      "bbox": [
+        44.93833333333333,
+        2.3249999999999997,
+        6.525,
+        45.072916666666664,
+        3.275,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_155",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-302_SulfurCond2_RightHead_T6",
+      "bbox": [
+        45.072916666666664,
+        2.554121907152605,
+        6.754121907152605,
+        45.207499999999996,
+        3.0458780928473947,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_156",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-302_SulfurCond2_TopNozzle",
+      "bbox": [
+        42.291,
+        3.6075,
+        6.6770000000000005,
+        42.709,
+        4.45,
+        7.095
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_157",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        40.027499999999996,
+        2.8,
+        6.82,
+        40.387499999999996,
+        13.5,
+        7.18
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_158",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        40.207499999999996,
+        13.32,
+        6.82,
+        41.4,
+        13.68,
+        7.18
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_159",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        41.22,
+        13.32,
+        -3.0,
+        41.58,
+        13.68,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_160",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        41.22,
+        7.5,
+        -3.18,
+        41.58,
+        13.5,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_161",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        39.97709999999999,
+        13.2696,
+        6.7696,
+        40.4379,
+        13.7304,
+        7.2304
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_162",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        39.97709999999999,
+        13.2696,
+        6.7696,
+        40.4379,
+        13.7304,
+        7.2304
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_163",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        41.169599999999996,
+        13.2696,
+        6.7696,
+        41.6304,
+        13.7304,
+        7.2304
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_164",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        41.169599999999996,
+        13.2696,
+        6.7696,
+        41.6304,
+        13.7304,
+        7.2304
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_165",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        41.169599999999996,
+        13.2696,
+        -3.2304,
+        41.6304,
+        13.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_166",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        41.169599999999996,
+        13.2696,
+        -3.2304,
+        41.6304,
+        13.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_167",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        39.8655,
+        2.8,
+        6.658,
+        40.549499999999995,
+        2.88,
+        7.342
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_168",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        39.995099999999994,
+        2.88,
+        6.7876,
+        40.4199,
+        2.944,
+        7.2124
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_169",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        40.47879999999999,
+        2.792,
+        6.986,
+        40.5068,
+        2.888,
+        7.014
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_170",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        40.336149999999996,
+        2.792,
+        7.2330770476997,
+        40.36415,
+        2.888,
+        7.2610770476997
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_171",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        40.05084999999999,
+        2.792,
+        7.2330770476997,
+        40.078849999999996,
+        2.888,
+        7.2610770476997
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_172",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        39.908199999999994,
+        2.792,
+        6.986,
+        39.9362,
+        2.888,
+        7.014
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_173",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        40.05084999999999,
+        2.792,
+        6.7389229523003,
+        40.078849999999996,
+        2.888,
+        6.7669229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_174",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        40.336149999999996,
+        2.792,
+        6.7389229523003,
+        40.36415,
+        2.888,
+        6.7669229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_175",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        41.058,
+        7.5,
+        -3.342,
+        41.742,
+        7.58,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_176",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        41.187599999999996,
+        7.58,
+        -3.2124,
+        41.6124,
+        7.644,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_177",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        41.671299999999995,
+        7.492,
+        -3.014,
+        41.6993,
+        7.588,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_178",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        41.52865,
+        7.492,
+        -2.7669229523002996,
+        41.556650000000005,
+        7.588,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_179",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        41.24334999999999,
+        7.492,
+        -2.7669229523002996,
+        41.27135,
+        7.588,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_180",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        41.100699999999996,
+        7.492,
+        -3.014,
+        41.1287,
+        7.588,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_181",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        41.24334999999999,
+        7.492,
+        -3.2610770476997,
+        41.27135,
+        7.588,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_182",
+      "material": "To_R-309_ClausBed2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        41.52865,
+        7.492,
+        -3.2610770476997,
+        41.556650000000005,
+        7.588,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_183",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        42.34,
+        13.350000000000001,
+        -3.16,
+        42.66,
+        13.5,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_184",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        42.34,
+        13.34,
+        -3.0,
+        42.66,
+        13.66,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_185",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        42.34,
+        13.34,
+        6.886,
+        42.66,
+        13.66,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_186",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        42.34,
+        4.45,
+        6.726,
+        42.66,
+        13.5,
+        7.046
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_187",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        42.2952,
+        13.2952,
+        -3.2048,
+        42.7048,
+        13.7048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_188",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        42.2952,
+        13.2952,
+        -3.2048,
+        42.7048,
+        13.7048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_189",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        42.2952,
+        13.2952,
+        6.695200000000001,
+        42.7048,
+        13.7048,
+        7.1048
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_190",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        42.2952,
+        13.2952,
+        6.695200000000001,
+        42.7048,
+        13.7048,
+        7.1048
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_191",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        42.2952,
+        13.2952,
+        6.6812000000000005,
+        42.7048,
+        13.7048,
+        7.0908
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_192",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        42.2952,
+        13.2952,
+        6.6812000000000005,
+        42.7048,
+        13.7048,
+        7.0908
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_193",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        42.196,
+        13.350000000000001,
+        -3.304,
+        42.804,
+        13.430000000000001,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_194",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        42.3112,
+        13.430000000000001,
+        -3.1888,
+        42.6888,
+        13.494000000000002,
+        -2.8112
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_195",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        42.739599999999996,
+        13.342000000000002,
+        -3.014,
+        42.7676,
+        13.438,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_196",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        42.6128,
+        13.342000000000002,
+        -2.7943759576002662,
+        42.640800000000006,
+        13.438,
+        -2.7663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_197",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        42.359199999999994,
+        13.342000000000002,
+        -2.7943759576002662,
+        42.3872,
+        13.438,
+        -2.7663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_198",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        42.2324,
+        13.342000000000002,
+        -3.014,
+        42.260400000000004,
+        13.438,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_199",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        42.359199999999994,
+        13.342000000000002,
+        -3.2336240423997333,
+        42.3872,
+        13.438,
+        -3.2056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_200",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        42.6128,
+        13.342000000000002,
+        -3.2336240423997333,
+        42.640800000000006,
+        13.438,
+        -3.2056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_201",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        42.196,
+        4.45,
+        6.582,
+        42.804,
+        4.53,
+        7.19
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_202",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        42.3112,
+        4.53,
+        6.6972000000000005,
+        42.6888,
+        4.594,
+        7.0748
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_203",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        42.739599999999996,
+        4.442,
+        6.872,
+        42.7676,
+        4.538,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_204",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        42.6128,
+        4.442,
+        7.091624042399734,
+        42.640800000000006,
+        4.538,
+        7.119624042399734
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_205",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        42.359199999999994,
+        4.442,
+        7.091624042399734,
+        42.3872,
+        4.538,
+        7.119624042399734
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_206",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        42.2324,
+        4.442,
+        6.872,
+        42.260400000000004,
+        4.538,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_207",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        42.359199999999994,
+        4.442,
+        6.652375957600266,
+        42.3872,
+        4.538,
+        6.680375957600266
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_208",
+      "material": "R-309_ClausBed2_To_E-302_SulfurCond2",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        42.6128,
+        4.442,
+        6.652375957600266,
+        42.640800000000006,
+        4.538,
+        6.680375957600266
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_209",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-3010_ClausBed3_Skirt",
+      "bbox": [
+        46.422,
+        0.0,
+        -4.078,
+        48.578,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_210",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-3010_ClausBed3_Skirt_CutEdgeR",
+      "bbox": [
+        48.468,
+        0.0,
+        -3.0495,
+        48.578,
+        2.0,
+        -2.9505
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_211",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-3010_ClausBed3_Skirt_CutEdgeL",
+      "bbox": [
+        46.422,
+        0.0,
+        -3.0495,
+        46.532,
+        2.0,
+        -2.9505
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_212",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_BaseRing",
+      "bbox": [
+        46.268,
+        0.05,
+        -4.232,
+        48.732,
+        0.16999999999999998,
+        -1.7679999999999998
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_213",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_BaseRing_Neck",
+      "bbox": [
+        46.3318,
+        0.16999999999999998,
+        -4.168200000000001,
+        48.6682,
+        0.266,
+        -1.8317999999999999
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_214",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_Shell",
+      "bbox": [
+        46.4,
+        2.0,
+        -4.1,
+        48.6,
+        12.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_215",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-3010_ClausBed3_Shell_CutEdgeR",
+      "bbox": [
+        48.52,
+        2.0,
+        -3.036,
+        48.6,
+        12.0,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_216",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-3010_ClausBed3_Shell_CutEdgeL",
+      "bbox": [
+        46.4,
+        2.0,
+        -3.036,
+        46.48,
+        12.0,
+        -2.964
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_217",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_TopHead_T1",
+      "bbox": [
+        46.4,
+        12.0,
+        -4.1,
+        48.6,
+        12.091666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_218",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_TopHead_T2",
+      "bbox": [
+        46.437481591082026,
+        12.091666666666667,
+        -4.062518408917976,
+        48.562518408917974,
+        12.183333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_219",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_TopHead_T3",
+      "bbox": [
+        46.547372055837116,
+        12.183333333333334,
+        -3.9526279441628827,
+        48.452627944162884,
+        12.275,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_220",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_TopHead_T4",
+      "bbox": [
+        46.722182540694796,
+        12.275,
+        -3.7778174593052025,
+        48.277817459305204,
+        12.366666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_221",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_TopHead_T5",
+      "bbox": [
+        46.95,
+        12.366666666666667,
+        -3.5500000000000003,
+        48.05,
+        12.458333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_222",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_TopHead_T6",
+      "bbox": [
+        47.21529905038723,
+        12.458333333333334,
+        -3.284700949612773,
+        47.78470094961277,
+        12.55,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_223",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_BotHead_T1",
+      "bbox": [
+        46.4,
+        1.9083333333333332,
+        -4.1,
+        48.6,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_224",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_BotHead_T2",
+      "bbox": [
+        46.437481591082026,
+        1.8166666666666667,
+        -4.062518408917976,
+        48.562518408917974,
+        1.9083333333333332,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_225",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_BotHead_T3",
+      "bbox": [
+        46.547372055837116,
+        1.725,
+        -3.9526279441628827,
+        48.452627944162884,
+        1.8166666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_226",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_BotHead_T4",
+      "bbox": [
+        46.722182540694796,
+        1.6333333333333333,
+        -3.7778174593052025,
+        48.277817459305204,
+        1.725,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_227",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_BotHead_T5",
+      "bbox": [
+        46.95,
+        1.5416666666666665,
+        -3.5500000000000003,
+        48.05,
+        1.6333333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_228",
+      "material": "SS304_SATIN",
+      "subtag": "R-3010_ClausBed3_BotHead_T6",
+      "bbox": [
+        47.21529905038723,
+        1.45,
+        -3.284700949612773,
+        47.78470094961277,
+        1.5416666666666665,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_229",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_OvhdNozzle",
+      "bbox": [
+        47.236,
+        12.4,
+        -3.2640000000000002,
+        47.764,
+        13.350000000000001,
+        -2.7359999999999998
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_230",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_PSV_Inlet",
+      "bbox": [
+        46.933,
+        12.385,
+        -3.237,
+        47.077000000000005,
+        12.641,
+        -3.093
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_231",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_PSV_InletFlange",
+      "bbox": [
+        46.861000000000004,
+        12.385,
+        -3.309,
+        47.149,
+        12.449,
+        -3.021
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_232",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_PSV_InletFlange_Neck",
+      "bbox": [
+        46.92004,
+        12.449,
+        -3.24996,
+        47.089960000000005,
+        12.5002,
+        -3.08004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_233",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        47.112280000000005,
+        12.377,
+        -3.17652,
+        47.13532,
+        12.456999999999999,
+        -3.15348
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_234",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        46.993480000000005,
+        12.377,
+        -3.05772,
+        47.01652,
+        12.456999999999999,
+        -3.0346800000000003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_235",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        46.874680000000005,
+        12.377,
+        -3.17652,
+        46.89772,
+        12.456999999999999,
+        -3.15348
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_236",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        46.993480000000005,
+        12.377,
+        -3.29532,
+        47.01652,
+        12.456999999999999,
+        -3.27228
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_237",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-3010_ClausBed3_PSV_Body",
+      "bbox": [
+        46.8754,
+        12.641,
+        -3.2946,
+        47.134600000000006,
+        12.929,
+        -3.0354
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_238",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-3010_ClausBed3_PSV_Bonnet",
+      "bbox": [
+        46.9042,
+        12.929,
+        -3.2658,
+        47.1058,
+        13.281,
+        -3.0642
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_239",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-3010_ClausBed3_PSV_Outlet",
+      "bbox": [
+        47.005,
+        12.6554,
+        -3.253,
+        47.357,
+        12.831399999999999,
+        -3.077
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_240",
+      "material": "CATALYST_ZEOLITE_TAN",
+      "subtag": "Al2O3_Cat_3",
+      "bbox": [
+        46.58,
+        3.8,
+        -3.92,
+        48.42,
+        9.8,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_241",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "E-303_SulfurCond3_Saddle",
+      "bbox": [
+        46.04,
+        0.0,
+        6.221,
+        46.68,
+        2.1825,
+        7.475
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_242",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "E-303_SulfurCond3_Saddle",
+      "bbox": [
+        48.32,
+        0.0,
+        6.221,
+        48.96,
+        2.1825,
+        7.475
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_243",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_Shell",
+      "bbox": [
+        45.6,
+        1.8499999999999999,
+        6.05,
+        49.4,
+        3.75,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_244",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-303_SulfurCond3_Shell_CutEdgeTop",
+      "bbox": [
+        45.6,
+        3.6799999999999997,
+        6.965,
+        49.4,
+        3.75,
+        7.035
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_245",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "E-303_SulfurCond3_Shell_CutEdgeBot",
+      "bbox": [
+        45.6,
+        1.8499999999999999,
+        6.965,
+        49.4,
+        1.92,
+        7.035
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_246",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_LeftHead_T1",
+      "bbox": [
+        45.46541666666667,
+        1.8499999999999999,
+        6.05,
+        45.6,
+        3.75,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_247",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_LeftHead_T2",
+      "bbox": [
+        45.33083333333334,
+        1.882370465025385,
+        6.082370465025385,
+        45.46541666666667,
+        3.7176295349746145,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_248",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_LeftHead_T3",
+      "bbox": [
+        45.19625,
+        1.9772758664047831,
+        6.177275866404783,
+        45.33083333333334,
+        3.6227241335952165,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_249",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_LeftHead_T4",
+      "bbox": [
+        45.06166666666667,
+        2.1282485578727797,
+        6.328248557872779,
+        45.19625,
+        3.47175144212722,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_250",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_LeftHead_T5",
+      "bbox": [
+        44.927083333333336,
+        2.3249999999999997,
+        6.525,
+        45.06166666666667,
+        3.275,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_251",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_LeftHead_T6",
+      "bbox": [
+        44.792500000000004,
+        2.554121907152605,
+        6.754121907152605,
+        44.927083333333336,
+        3.0458780928473947,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_252",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_RightHead_T1",
+      "bbox": [
+        49.4,
+        1.8499999999999999,
+        6.05,
+        49.53458333333333,
+        3.75,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_253",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_RightHead_T2",
+      "bbox": [
+        49.53458333333333,
+        1.882370465025385,
+        6.082370465025385,
+        49.66916666666666,
+        3.7176295349746145,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_254",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_RightHead_T3",
+      "bbox": [
+        49.66916666666666,
+        1.9772758664047831,
+        6.177275866404783,
+        49.80375,
+        3.6227241335952165,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_255",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_RightHead_T4",
+      "bbox": [
+        49.80375,
+        2.1282485578727797,
+        6.328248557872779,
+        49.93833333333333,
+        3.47175144212722,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_256",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_RightHead_T5",
+      "bbox": [
+        49.93833333333333,
+        2.3249999999999997,
+        6.525,
+        50.072916666666664,
+        3.275,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_257",
+      "material": "SULFUR_YELLOW",
+      "subtag": "E-303_SulfurCond3_RightHead_T6",
+      "bbox": [
+        50.072916666666664,
+        2.554121907152605,
+        6.754121907152605,
+        50.207499999999996,
+        3.0458780928473947,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_258",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-303_SulfurCond3_TopNozzle",
+      "bbox": [
+        47.291,
+        3.6075,
+        6.6770000000000005,
+        47.709,
+        4.45,
+        7.095
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_259",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        45.027499999999996,
+        2.8,
+        6.82,
+        45.387499999999996,
+        13.5,
+        7.18
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_260",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        45.207499999999996,
+        13.32,
+        6.82,
+        46.4,
+        13.68,
+        7.18
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_261",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        46.22,
+        13.32,
+        -3.0,
+        46.58,
+        13.68,
+        7.0
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_262",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        46.22,
+        7.5,
+        -3.18,
+        46.58,
+        13.5,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_263",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        44.97709999999999,
+        13.2696,
+        6.7696,
+        45.4379,
+        13.7304,
+        7.2304
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_264",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        44.97709999999999,
+        13.2696,
+        6.7696,
+        45.4379,
+        13.7304,
+        7.2304
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_265",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        46.169599999999996,
+        13.2696,
+        6.7696,
+        46.6304,
+        13.7304,
+        7.2304
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_266",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        46.169599999999996,
+        13.2696,
+        6.7696,
+        46.6304,
+        13.7304,
+        7.2304
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_267",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        46.169599999999996,
+        13.2696,
+        -3.2304,
+        46.6304,
+        13.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_268",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        46.169599999999996,
+        13.2696,
+        -3.2304,
+        46.6304,
+        13.7304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_269",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        44.8655,
+        2.8,
+        6.658,
+        45.549499999999995,
+        2.88,
+        7.342
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_270",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        44.995099999999994,
+        2.88,
+        6.7876,
+        45.4199,
+        2.944,
+        7.2124
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_271",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        45.47879999999999,
+        2.792,
+        6.986,
+        45.5068,
+        2.888,
+        7.014
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_272",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        45.336149999999996,
+        2.792,
+        7.2330770476997,
+        45.36415,
+        2.888,
+        7.2610770476997
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_273",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        45.05084999999999,
+        2.792,
+        7.2330770476997,
+        45.078849999999996,
+        2.888,
+        7.2610770476997
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_274",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        44.908199999999994,
+        2.792,
+        6.986,
+        44.9362,
+        2.888,
+        7.014
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_275",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        45.05084999999999,
+        2.792,
+        6.7389229523003,
+        45.078849999999996,
+        2.888,
+        6.7669229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_276",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        45.336149999999996,
+        2.792,
+        6.7389229523003,
+        45.36415,
+        2.888,
+        6.7669229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_277",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        46.058,
+        7.5,
+        -3.342,
+        46.742,
+        7.58,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_278",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        46.187599999999996,
+        7.58,
+        -3.2124,
+        46.6124,
+        7.644,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_279",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        46.671299999999995,
+        7.492,
+        -3.014,
+        46.6993,
+        7.588,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_280",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        46.52865,
+        7.492,
+        -2.7669229523002996,
+        46.556650000000005,
+        7.588,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_281",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        46.24334999999999,
+        7.492,
+        -2.7669229523002996,
+        46.27135,
+        7.588,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_282",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        46.100699999999996,
+        7.492,
+        -3.014,
+        46.1287,
+        7.588,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_283",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        46.24334999999999,
+        7.492,
+        -3.2610770476997,
+        46.27135,
+        7.588,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_284",
+      "material": "To_R-3010_ClausBed3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        46.52865,
+        7.492,
+        -3.2610770476997,
+        46.556650000000005,
+        7.588,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_285",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        47.34,
+        13.350000000000001,
+        -3.16,
+        47.66,
+        13.5,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_286",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        47.34,
+        13.34,
+        -3.0,
+        47.66,
+        13.66,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_287",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        47.34,
+        13.34,
+        6.886,
+        47.66,
+        13.66,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_288",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        47.34,
+        4.45,
+        6.726,
+        47.66,
+        13.5,
+        7.046
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_289",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        47.2952,
+        13.2952,
+        -3.2048,
+        47.7048,
+        13.7048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_290",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        47.2952,
+        13.2952,
+        -3.2048,
+        47.7048,
+        13.7048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_291",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        47.2952,
+        13.2952,
+        6.695200000000001,
+        47.7048,
+        13.7048,
+        7.1048
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_292",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        47.2952,
+        13.2952,
+        6.695200000000001,
+        47.7048,
+        13.7048,
+        7.1048
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_293",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        47.2952,
+        13.2952,
+        6.6812000000000005,
+        47.7048,
+        13.7048,
+        7.0908
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_294",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        47.2952,
+        13.2952,
+        6.6812000000000005,
+        47.7048,
+        13.7048,
+        7.0908
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_295",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        47.196,
+        13.350000000000001,
+        -3.304,
+        47.804,
+        13.430000000000001,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_296",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        47.3112,
+        13.430000000000001,
+        -3.1888,
+        47.6888,
+        13.494000000000002,
+        -2.8112
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_297",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        47.739599999999996,
+        13.342000000000002,
+        -3.014,
+        47.7676,
+        13.438,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_298",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        47.6128,
+        13.342000000000002,
+        -2.7943759576002662,
+        47.640800000000006,
+        13.438,
+        -2.7663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_299",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        47.359199999999994,
+        13.342000000000002,
+        -2.7943759576002662,
+        47.3872,
+        13.438,
+        -2.7663759576002667
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_300",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        47.2324,
+        13.342000000000002,
+        -3.014,
+        47.260400000000004,
+        13.438,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_301",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        47.359199999999994,
+        13.342000000000002,
+        -3.2336240423997333,
+        47.3872,
+        13.438,
+        -3.2056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_302",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        47.6128,
+        13.342000000000002,
+        -3.2336240423997333,
+        47.640800000000006,
+        13.438,
+        -3.2056240423997338
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_303",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        47.196,
+        4.45,
+        6.582,
+        47.804,
+        4.53,
+        7.19
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_304",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        47.3112,
+        4.53,
+        6.6972000000000005,
+        47.6888,
+        4.594,
+        7.0748
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_305",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        47.739599999999996,
+        4.442,
+        6.872,
+        47.7676,
+        4.538,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_306",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        47.6128,
+        4.442,
+        7.091624042399734,
+        47.640800000000006,
+        4.538,
+        7.119624042399734
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_307",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        47.359199999999994,
+        4.442,
+        7.091624042399734,
+        47.3872,
+        4.538,
+        7.119624042399734
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_308",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        47.2324,
+        4.442,
+        6.872,
+        47.260400000000004,
+        4.538,
+        6.9
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_309",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        47.359199999999994,
+        4.442,
+        6.652375957600266,
+        47.3872,
+        4.538,
+        6.680375957600266
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_310",
+      "material": "R-3010_ClausBed3_To_E-303_SulfurCond3",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        47.6128,
+        4.442,
+        6.652375957600266,
+        47.640800000000006,
+        4.538,
+        6.680375957600266
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_311",
+      "material": "SULFUR_YELLOW",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        50.207499999999996,
+        2.6199999999999997,
+        6.82,
+        51.0,
+        2.98,
+        7.18
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_312",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        50.1675,
+        2.4579999999999997,
+        6.658,
+        50.247499999999995,
+        3.142,
+        7.342
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_313",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        50.1615,
+        2.788,
+        7.273300000000001,
+        50.253499999999995,
+        2.812,
+        7.2973
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_314",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        50.1615,
+        3.0350770476997,
+        7.13065,
+        50.253499999999995,
+        3.0590770476997,
+        7.154649999999999
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_315",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        50.1615,
+        3.0350770476997,
+        6.845350000000001,
+        50.253499999999995,
+        3.0590770476997,
+        6.86935
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_316",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        50.1615,
+        2.788,
+        6.7027,
+        50.253499999999995,
+        2.812,
+        6.726699999999999
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_317",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        50.1615,
+        2.5409229523002996,
+        6.845350000000001,
+        50.253499999999995,
+        2.5649229523002997,
+        6.86935
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_318",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        50.1615,
+        2.5409229523002996,
+        7.13065,
+        50.253499999999995,
+        2.5649229523002997,
+        7.154649999999999
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_319",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        50.96,
+        2.4579999999999997,
+        6.658,
+        51.04,
+        3.142,
+        7.342
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_320",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        50.954,
+        2.788,
+        7.273300000000001,
+        51.046,
+        2.812,
+        7.2973
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_321",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        50.954,
+        3.0350770476997,
+        7.13065,
+        51.046,
+        3.0590770476997,
+        7.154649999999999
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_322",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        50.954,
+        3.0350770476997,
+        6.845350000000001,
+        51.046,
+        3.0590770476997,
+        6.86935
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_323",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        50.954,
+        2.788,
+        6.7027,
+        51.046,
+        2.812,
+        6.726699999999999
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_324",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        50.954,
+        2.5409229523002996,
+        6.845350000000001,
+        51.046,
+        2.5649229523002997,
+        6.86935
+      ]
+    },
+    {
+      "body_name": "U600_Claus_3_Body_325",
+      "material": "BL_OUT_MoltenSulfur",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        50.954,
+        2.5409229523002996,
+        7.13065,
+        51.046,
+        2.5649229523002997,
+        7.154649999999999
+      ]
+    }
+  ]
+}

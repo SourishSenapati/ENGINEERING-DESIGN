@@ -1,0 +1,2569 @@
+{
+  "unit_id": "U500_VDU_Vacuum_ToJets",
+  "stem": "U500_VDU_Vacuum_ToJets_Complete",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_Complete.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_Complete.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U500_VDU_Vacuum_ToJets_Complete.glb",
+  "bodies": 196,
+  "vertices": 37831,
+  "faces": 36288,
+  "nodes": 114,
+  "bbox": [
+    12.277156829833984,
+    0.0,
+    -7.230000019073486,
+    27.3125,
+    28.247499465942383,
+    8.75
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U500_VDU_Vac_Body_001",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-102_VDU_Shell",
+      "bbox": [
+        12.27,
+        7.5,
+        -7.23,
+        20.73,
+        23.5,
+        1.2300000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_002",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-102_VDU_TopHead",
+      "bbox": [
+        12.27,
+        23.5,
+        -7.23,
+        20.73,
+        25.615000000000002,
+        1.2300000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_003",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-102_VDU_BotHead",
+      "bbox": [
+        12.27,
+        5.385,
+        -7.23,
+        20.73,
+        7.5,
+        1.2300000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_004",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "T-102_VDU_StructPacking_1",
+      "bbox": [
+        12.702517499999999,
+        10.0,
+        -6.7974825,
+        20.2974825,
+        14.5,
+        0.7974825000000001
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_005",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "T-102_VDU_StructPacking_2",
+      "bbox": [
+        12.702517499999999,
+        17.0,
+        -6.7974825,
+        20.2974825,
+        21.5,
+        0.7974825000000001
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_006",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "T-102_VDU_BottomPool",
+      "bbox": [
+        12.742491,
+        7.62,
+        -6.757509000000001,
+        20.257509,
+        8.78,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_007",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-102_VDU_OvhdNozzle",
+      "bbox": [
+        16.05,
+        25.465000000000003,
+        -3.45,
+        16.95,
+        27.518500000000003,
+        -2.55
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_008",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-102_VDU_PSV_Inlet",
+      "bbox": [
+        14.452499999999999,
+        24.9805,
+        -3.7785,
+        14.740499999999999,
+        25.4925,
+        -3.4905
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_009",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-102_VDU_PSV_InletFlange",
+      "bbox": [
+        14.308499999999999,
+        24.9805,
+        -3.9225,
+        14.8845,
+        25.1085,
+        -3.3465000000000003
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_010",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-102_VDU_PSV_InletFlange_Neck",
+      "bbox": [
+        14.42658,
+        25.1085,
+        -3.80442,
+        14.766419999999998,
+        25.2109,
+        -3.46458
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_011",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-102_VDU_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        14.8201,
+        24.9725,
+        -3.6485,
+        14.848099999999999,
+        25.1165,
+        -3.6205000000000003
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_012",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-102_VDU_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        14.5825,
+        24.9725,
+        -3.4109,
+        14.610499999999998,
+        25.1165,
+        -3.3829000000000002
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_013",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-102_VDU_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        14.344899999999999,
+        24.9725,
+        -3.6485,
+        14.372899999999998,
+        25.1165,
+        -3.6205000000000003
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_014",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-102_VDU_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        14.5825,
+        24.9725,
+        -3.8861,
+        14.610499999999998,
+        25.1165,
+        -3.8581000000000003
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_015",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-102_VDU_PSV_Body",
+      "bbox": [
+        14.337299999999999,
+        25.4925,
+        -3.8937,
+        14.855699999999999,
+        26.0685,
+        -3.3753
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_016",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "T-102_VDU_PSV_Bonnet",
+      "bbox": [
+        14.3949,
+        26.0685,
+        -3.8361,
+        14.798099999999998,
+        26.7725,
+        -3.4329
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_017",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "T-102_VDU_PSV_Outlet",
+      "bbox": [
+        14.596499999999999,
+        25.5213,
+        -3.8105,
+        15.3005,
+        25.873299999999997,
+        -3.4585
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_018",
+      "material": "SS316L_POLISHED",
+      "subtag": "T-102_NarrowBoot",
+      "bbox": [
+        15.0,
+        1.8,
+        -4.5,
+        18.0,
+        7.6,
+        -1.5
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_019",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "T-102_MainSkirt",
+      "bbox": [
+        12.35,
+        0.0,
+        -7.15,
+        20.65,
+        7.5,
+        1.1500000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_020",
+      "material": "COPPER_COIL",
+      "subtag": "E-101_UpperPACooler",
+      "bbox": [
+        21.0,
+        18.42,
+        3.42,
+        25.0,
+        19.58,
+        4.58
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_021",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-101_UpperPACooler_FlangeL",
+      "bbox": [
+        20.9594,
+        18.333,
+        3.333,
+        21.0406,
+        19.667,
+        4.667
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-101_UpperPACooler_FlangeL_Bolts_01",
+      "bbox": [
+        20.9534,
+        18.988,
+        4.5738,
+        21.0466,
+        19.012,
+        4.597799999999999
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_023",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-101_UpperPACooler_FlangeL_Bolts_02",
+      "bbox": [
+        20.9534,
+        19.5738,
+        3.988,
+        21.0466,
+        19.5978,
+        4.012
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_024",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-101_UpperPACooler_FlangeL_Bolts_03",
+      "bbox": [
+        20.9534,
+        18.988,
+        3.4022,
+        21.0466,
+        19.012,
+        3.4262
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_025",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-101_UpperPACooler_FlangeL_Bolts_04",
+      "bbox": [
+        20.9534,
+        18.4022,
+        3.988,
+        21.0466,
+        18.4262,
+        4.012
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_026",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-101_UpperPACooler_FlangeR",
+      "bbox": [
+        24.9594,
+        18.333,
+        3.333,
+        25.0406,
+        19.667,
+        4.667
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_027",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-101_UpperPACooler_FlangeR_Bolts_01",
+      "bbox": [
+        24.9534,
+        18.988,
+        4.5738,
+        25.0466,
+        19.012,
+        4.597799999999999
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-101_UpperPACooler_FlangeR_Bolts_02",
+      "bbox": [
+        24.9534,
+        19.5738,
+        3.988,
+        25.0466,
+        19.5978,
+        4.012
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_029",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-101_UpperPACooler_FlangeR_Bolts_03",
+      "bbox": [
+        24.9534,
+        18.988,
+        3.4022,
+        25.0466,
+        19.012,
+        3.4262
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-101_UpperPACooler_FlangeR_Bolts_04",
+      "bbox": [
+        24.9534,
+        18.4022,
+        3.988,
+        25.0466,
+        18.4262,
+        4.012
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_031",
+      "material": "COPPER_COIL",
+      "subtag": "E-102_LowerPACooler",
+      "bbox": [
+        21.0,
+        11.42,
+        3.42,
+        25.0,
+        12.58,
+        4.58
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-102_LowerPACooler_FlangeL",
+      "bbox": [
+        20.9594,
+        11.333,
+        3.333,
+        21.0406,
+        12.667,
+        4.667
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-102_LowerPACooler_FlangeL_Bolts_01",
+      "bbox": [
+        20.9534,
+        11.988,
+        4.5738,
+        21.0466,
+        12.012,
+        4.597799999999999
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-102_LowerPACooler_FlangeL_Bolts_02",
+      "bbox": [
+        20.9534,
+        12.573799999999999,
+        3.988,
+        21.0466,
+        12.5978,
+        4.012
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-102_LowerPACooler_FlangeL_Bolts_03",
+      "bbox": [
+        20.9534,
+        11.988,
+        3.4022,
+        21.0466,
+        12.012,
+        3.4262
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-102_LowerPACooler_FlangeL_Bolts_04",
+      "bbox": [
+        20.9534,
+        11.4022,
+        3.988,
+        21.0466,
+        11.426200000000001,
+        4.012
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_037",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-102_LowerPACooler_FlangeR",
+      "bbox": [
+        24.9594,
+        11.333,
+        3.333,
+        25.0406,
+        12.667,
+        4.667
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_038",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-102_LowerPACooler_FlangeR_Bolts_01",
+      "bbox": [
+        24.9534,
+        11.988,
+        4.5738,
+        25.0466,
+        12.012,
+        4.597799999999999
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_039",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-102_LowerPACooler_FlangeR_Bolts_02",
+      "bbox": [
+        24.9534,
+        12.573799999999999,
+        3.988,
+        25.0466,
+        12.5978,
+        4.012
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_040",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-102_LowerPACooler_FlangeR_Bolts_03",
+      "bbox": [
+        24.9534,
+        11.988,
+        3.4022,
+        25.0466,
+        12.012,
+        3.4262
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_041",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "E-102_LowerPACooler_FlangeR_Bolts_04",
+      "bbox": [
+        24.9534,
+        11.4022,
+        3.988,
+        25.0466,
+        11.426200000000001,
+        4.012
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_042",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        20.57,
+        19.0,
+        -3.16,
+        20.89,
+        20.5,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_043",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        20.73,
+        18.84,
+        -3.16,
+        21.0,
+        19.16,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_044",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        20.84,
+        18.84,
+        -3.0,
+        21.16,
+        19.16,
+        4.0
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_045",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        20.5252,
+        18.7952,
+        -3.2048,
+        20.9348,
+        19.2048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_046",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        20.5252,
+        18.7952,
+        -3.2048,
+        20.9348,
+        19.2048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_047",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        20.7952,
+        18.7952,
+        -3.2048,
+        21.2048,
+        19.2048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_048",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        20.7952,
+        18.7952,
+        -3.2048,
+        21.2048,
+        19.2048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_049",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        20.426000000000002,
+        20.42,
+        -3.304,
+        21.034,
+        20.5,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_050",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        20.5412,
+        20.356,
+        -3.1888,
+        20.9188,
+        20.42,
+        -2.8112
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_051",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        20.9696,
+        20.412000000000003,
+        -3.014,
+        20.9976,
+        20.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_052",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        20.8428,
+        20.412000000000003,
+        -2.7943759576002662,
+        20.8708,
+        20.508,
+        -2.7663759576002667
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_053",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        20.5892,
+        20.412000000000003,
+        -2.7943759576002662,
+        20.6172,
+        20.508,
+        -2.7663759576002667
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_054",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        20.462400000000002,
+        20.412000000000003,
+        -3.014,
+        20.4904,
+        20.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_055",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        20.5892,
+        20.412000000000003,
+        -3.2336240423997333,
+        20.6172,
+        20.508,
+        -3.2056240423997338
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_056",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        20.8428,
+        20.412000000000003,
+        -3.2336240423997333,
+        20.8708,
+        20.508,
+        -3.2056240423997338
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_057",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        20.696,
+        18.696,
+        3.96,
+        21.304,
+        19.304,
+        4.04
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_058",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        21.2416,
+        18.988,
+        3.954,
+        21.2656,
+        19.012,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_059",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        21.1148,
+        19.207624042399733,
+        3.954,
+        21.1388,
+        19.231624042399734,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_060",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        20.8612,
+        19.207624042399733,
+        3.954,
+        20.8852,
+        19.231624042399734,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_061",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        20.7344,
+        18.988,
+        3.954,
+        20.7584,
+        19.012,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_062",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        20.8612,
+        18.768375957600266,
+        3.954,
+        20.8852,
+        18.792375957600267,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_063",
+      "material": "VDU_UPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        21.1148,
+        18.768375957600266,
+        3.954,
+        21.1388,
+        18.792375957600267,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_064",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        24.84,
+        18.84,
+        4.0,
+        25.16,
+        19.16,
+        6.2
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_065",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        16.5,
+        18.84,
+        6.04,
+        25.0,
+        19.16,
+        6.36
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_066",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        16.34,
+        18.84,
+        1.2300000000000004,
+        16.66,
+        19.16,
+        6.2
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_067",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        16.34,
+        19.0,
+        1.0700000000000005,
+        16.66,
+        21.5,
+        1.3900000000000003
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_068",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        24.7952,
+        18.7952,
+        5.9952000000000005,
+        25.2048,
+        19.2048,
+        6.4048
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_069",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        24.7952,
+        18.7952,
+        5.9952000000000005,
+        25.2048,
+        19.2048,
+        6.4048
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_070",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        16.2952,
+        18.7952,
+        5.9952000000000005,
+        16.7048,
+        19.2048,
+        6.4048
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_071",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        16.2952,
+        18.7952,
+        5.9952000000000005,
+        16.7048,
+        19.2048,
+        6.4048
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_072",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        16.2952,
+        18.7952,
+        1.0252000000000003,
+        16.7048,
+        19.2048,
+        1.4348000000000005
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_073",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        16.2952,
+        18.7952,
+        1.0252000000000003,
+        16.7048,
+        19.2048,
+        1.4348000000000005
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_074",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        24.696,
+        18.696,
+        3.96,
+        25.304,
+        19.304,
+        4.04
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_075",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        25.2416,
+        18.988,
+        3.954,
+        25.2656,
+        19.012,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_076",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        25.1148,
+        19.207624042399733,
+        3.954,
+        25.1388,
+        19.231624042399734,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_077",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        24.8612,
+        19.207624042399733,
+        3.954,
+        24.8852,
+        19.231624042399734,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_078",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        24.7344,
+        18.988,
+        3.954,
+        24.7584,
+        19.012,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_079",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        24.8612,
+        18.768375957600266,
+        3.954,
+        24.8852,
+        18.792375957600267,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_080",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        25.1148,
+        18.768375957600266,
+        3.954,
+        25.1388,
+        18.792375957600267,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_081",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        16.196,
+        21.42,
+        0.9260000000000004,
+        16.804,
+        21.5,
+        1.5340000000000005
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_082",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        16.3112,
+        21.356,
+        1.0412000000000003,
+        16.6888,
+        21.42,
+        1.4188000000000005
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_083",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        16.7396,
+        21.412000000000003,
+        1.2160000000000004,
+        16.767599999999998,
+        21.508,
+        1.2440000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_084",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        16.6128,
+        21.412000000000003,
+        1.435624042399734,
+        16.6408,
+        21.508,
+        1.463624042399734
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_085",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        16.3592,
+        21.412000000000003,
+        1.435624042399734,
+        16.3872,
+        21.508,
+        1.463624042399734
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_086",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        16.232400000000002,
+        21.412000000000003,
+        1.2160000000000004,
+        16.2604,
+        21.508,
+        1.2440000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_087",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        16.3592,
+        21.412000000000003,
+        0.9963759576002669,
+        16.3872,
+        21.508,
+        1.024375957600267
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_088",
+      "material": "VDU_UPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        16.6128,
+        21.412000000000003,
+        0.9963759576002669,
+        16.6408,
+        21.508,
+        1.024375957600267
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_089",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        20.57,
+        12.0,
+        -3.16,
+        20.89,
+        13.5,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_090",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        20.73,
+        11.84,
+        -3.16,
+        21.0,
+        12.16,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_091",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        20.84,
+        11.84,
+        -3.0,
+        21.16,
+        12.16,
+        4.0
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_092",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        20.5252,
+        11.7952,
+        -3.2048,
+        20.9348,
+        12.2048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_093",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        20.5252,
+        11.7952,
+        -3.2048,
+        20.9348,
+        12.2048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_094",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        20.7952,
+        11.7952,
+        -3.2048,
+        21.2048,
+        12.2048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_095",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        20.7952,
+        11.7952,
+        -3.2048,
+        21.2048,
+        12.2048,
+        -2.7952
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_096",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        20.426000000000002,
+        13.42,
+        -3.304,
+        21.034,
+        13.5,
+        -2.696
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_097",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        20.5412,
+        13.356,
+        -3.1888,
+        20.9188,
+        13.42,
+        -2.8112
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_098",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        20.9696,
+        13.412,
+        -3.014,
+        20.9976,
+        13.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_099",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        20.8428,
+        13.412,
+        -2.7943759576002662,
+        20.8708,
+        13.508,
+        -2.7663759576002667
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_100",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        20.5892,
+        13.412,
+        -2.7943759576002662,
+        20.6172,
+        13.508,
+        -2.7663759576002667
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_101",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        20.462400000000002,
+        13.412,
+        -3.014,
+        20.4904,
+        13.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_102",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        20.5892,
+        13.412,
+        -3.2336240423997333,
+        20.6172,
+        13.508,
+        -3.2056240423997338
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_103",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        20.8428,
+        13.412,
+        -3.2336240423997333,
+        20.8708,
+        13.508,
+        -3.2056240423997338
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_104",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        20.696,
+        11.696,
+        3.96,
+        21.304,
+        12.304,
+        4.04
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_105",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        21.2416,
+        11.988,
+        3.954,
+        21.2656,
+        12.012,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_106",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        21.1148,
+        12.207624042399733,
+        3.954,
+        21.1388,
+        12.231624042399734,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_107",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        20.8612,
+        12.207624042399733,
+        3.954,
+        20.8852,
+        12.231624042399734,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_108",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        20.7344,
+        11.988,
+        3.954,
+        20.7584,
+        12.012,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_109",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        20.8612,
+        11.768375957600266,
+        3.954,
+        20.8852,
+        11.792375957600267,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_110",
+      "material": "VDU_LPA_Out",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        21.1148,
+        11.768375957600266,
+        3.954,
+        21.1388,
+        11.792375957600267,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_111",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        24.84,
+        11.84,
+        4.0,
+        25.16,
+        12.16,
+        6.2
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_112",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        16.5,
+        11.84,
+        6.04,
+        25.0,
+        12.16,
+        6.36
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_113",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        16.34,
+        11.84,
+        1.2300000000000004,
+        16.66,
+        12.16,
+        6.2
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_114",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        16.34,
+        12.0,
+        1.0700000000000005,
+        16.66,
+        14.5,
+        1.3900000000000003
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_115",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        24.7952,
+        11.7952,
+        5.9952000000000005,
+        25.2048,
+        12.2048,
+        6.4048
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_116",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        24.7952,
+        11.7952,
+        5.9952000000000005,
+        25.2048,
+        12.2048,
+        6.4048
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_117",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        16.2952,
+        11.7952,
+        5.9952000000000005,
+        16.7048,
+        12.2048,
+        6.4048
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_118",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        16.2952,
+        11.7952,
+        5.9952000000000005,
+        16.7048,
+        12.2048,
+        6.4048
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_119",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        16.2952,
+        11.7952,
+        1.0252000000000003,
+        16.7048,
+        12.2048,
+        1.4348000000000005
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_120",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        16.2952,
+        11.7952,
+        1.0252000000000003,
+        16.7048,
+        12.2048,
+        1.4348000000000005
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_121",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        24.696,
+        11.696,
+        3.96,
+        25.304,
+        12.304,
+        4.04
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_122",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        25.2416,
+        11.988,
+        3.954,
+        25.2656,
+        12.012,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_123",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        25.1148,
+        12.207624042399733,
+        3.954,
+        25.1388,
+        12.231624042399734,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_124",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        24.8612,
+        12.207624042399733,
+        3.954,
+        24.8852,
+        12.231624042399734,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_125",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        24.7344,
+        11.988,
+        3.954,
+        24.7584,
+        12.012,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_126",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        24.8612,
+        11.768375957600266,
+        3.954,
+        24.8852,
+        11.792375957600267,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_127",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        25.1148,
+        11.768375957600266,
+        3.954,
+        25.1388,
+        11.792375957600267,
+        4.046
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_128",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        16.196,
+        14.42,
+        0.9260000000000004,
+        16.804,
+        14.5,
+        1.5340000000000005
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_129",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        16.3112,
+        14.356,
+        1.0412000000000003,
+        16.6888,
+        14.42,
+        1.4188000000000005
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_130",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        16.7396,
+        14.412,
+        1.2160000000000004,
+        16.767599999999998,
+        14.508,
+        1.2440000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_131",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        16.6128,
+        14.412,
+        1.435624042399734,
+        16.6408,
+        14.508,
+        1.463624042399734
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_132",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        16.3592,
+        14.412,
+        1.435624042399734,
+        16.3872,
+        14.508,
+        1.463624042399734
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_133",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        16.232400000000002,
+        14.412,
+        1.2160000000000004,
+        16.2604,
+        14.508,
+        1.2440000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_134",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        16.3592,
+        14.412,
+        0.9963759576002669,
+        16.3872,
+        14.508,
+        1.024375957600267
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_135",
+      "material": "VDU_LPA_Ret",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        16.6128,
+        14.412,
+        0.9963759576002669,
+        16.6408,
+        14.508,
+        1.024375957600267
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_136",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "J-101_SteamEjector",
+      "bbox": [
+        18.0,
+        26.85,
+        -3.65,
+        23.0,
+        28.15,
+        -2.35
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_137",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "J-101_SteamEjector_FlangeL",
+      "bbox": [
+        17.9545,
+        26.7525,
+        -3.7475,
+        18.0455,
+        28.2475,
+        -2.2525
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_138",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "J-101_SteamEjector_FlangeL_Bolts_01",
+      "bbox": [
+        17.9485,
+        27.488,
+        -2.3555,
+        18.0515,
+        27.512,
+        -2.3315
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_139",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "J-101_SteamEjector_FlangeL_Bolts_02",
+      "bbox": [
+        17.9485,
+        28.1445,
+        -3.012,
+        18.0515,
+        28.1685,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_140",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "J-101_SteamEjector_FlangeL_Bolts_03",
+      "bbox": [
+        17.9485,
+        27.488,
+        -3.6685,
+        18.0515,
+        27.512,
+        -3.6445
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_141",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "J-101_SteamEjector_FlangeL_Bolts_04",
+      "bbox": [
+        17.9485,
+        26.8315,
+        -3.012,
+        18.0515,
+        26.8555,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_142",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "J-101_SteamEjector_FlangeR",
+      "bbox": [
+        22.9545,
+        26.7525,
+        -3.7475,
+        23.0455,
+        28.2475,
+        -2.2525
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_143",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "J-101_SteamEjector_FlangeR_Bolts_01",
+      "bbox": [
+        22.9485,
+        27.488,
+        -2.3555,
+        23.0515,
+        27.512,
+        -2.3315
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_144",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "J-101_SteamEjector_FlangeR_Bolts_02",
+      "bbox": [
+        22.9485,
+        28.1445,
+        -3.012,
+        23.0515,
+        28.1685,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_145",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "J-101_SteamEjector_FlangeR_Bolts_03",
+      "bbox": [
+        22.9485,
+        27.488,
+        -3.6685,
+        23.0515,
+        27.512,
+        -3.6445
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_146",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "J-101_SteamEjector_FlangeR_Bolts_04",
+      "bbox": [
+        22.9485,
+        26.8315,
+        -3.012,
+        23.0515,
+        26.8555,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_147",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-103_BarometricDrum_Saddle",
+      "bbox": [
+        22.33,
+        0.0,
+        6.475,
+        22.97,
+        18.1875,
+        8.125
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_148",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-103_BarometricDrum_Saddle",
+      "bbox": [
+        25.03,
+        0.0,
+        6.475,
+        25.67,
+        18.1875,
+        8.125
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_149",
+      "material": "SS304_SATIN",
+      "subtag": "V-103_BarometricDrum_Shell",
+      "bbox": [
+        21.75,
+        17.75,
+        6.25,
+        26.25,
+        20.25,
+        8.75
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_150",
+      "material": "SS304_SATIN",
+      "subtag": "V-103_BarometricDrum_LeftHead",
+      "bbox": [
+        20.6875,
+        17.75,
+        6.25,
+        21.75,
+        20.25,
+        8.75
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_151",
+      "material": "SS304_SATIN",
+      "subtag": "V-103_BarometricDrum_RightHead",
+      "bbox": [
+        26.25,
+        17.75,
+        6.25,
+        27.3125,
+        20.25,
+        8.75
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_152",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-103_BarometricDrum_TopNozzle",
+      "bbox": [
+        23.725,
+        20.0625,
+        7.074999999999999,
+        24.275,
+        20.95,
+        7.625
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_153",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        16.26,
+        27.5,
+        -3.24,
+        16.74,
+        27.518500000000003,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_154",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        16.5,
+        27.26,
+        -3.24,
+        18.0,
+        27.74,
+        -2.76
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_155",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        16.1928,
+        27.1928,
+        -3.3072,
+        16.8072,
+        27.8072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_156",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        16.1928,
+        27.1928,
+        -3.3072,
+        16.8072,
+        27.8072,
+        -2.6928
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_157",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        16.044,
+        27.417700000000004,
+        -3.456,
+        16.956,
+        27.518500000000003,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_158",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        16.2168,
+        27.337060000000005,
+        -3.2832,
+        16.7832,
+        27.417700000000004,
+        -2.7168
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_159",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        16.866400000000002,
+        27.409700000000004,
+        -3.014,
+        16.8944,
+        27.526500000000002,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_160",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        16.6762,
+        27.409700000000004,
+        -2.6845639364003993,
+        16.7042,
+        27.526500000000002,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_161",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        16.2958,
+        27.409700000000004,
+        -2.6845639364003993,
+        16.3238,
+        27.526500000000002,
+        -2.6565639364003997
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_162",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        16.1056,
+        27.409700000000004,
+        -3.014,
+        16.133599999999998,
+        27.526500000000002,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_163",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        16.2958,
+        27.409700000000004,
+        -3.3434360635996003,
+        16.3238,
+        27.526500000000002,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_164",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        16.6762,
+        27.409700000000004,
+        -3.3434360635996003,
+        16.7042,
+        27.526500000000002,
+        -3.3154360635996007
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_165",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        17.9496,
+        27.044,
+        -3.456,
+        18.0504,
+        27.956,
+        -2.544
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_166",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        17.9436,
+        27.488,
+        -2.6316,
+        18.0564,
+        27.512,
+        -2.6076
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_167",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        17.9436,
+        27.8174360635996,
+        -2.8218,
+        18.0564,
+        27.841436063599602,
+        -2.7978
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_168",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        17.9436,
+        27.8174360635996,
+        -3.2022,
+        18.0564,
+        27.841436063599602,
+        -3.1782
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_169",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        17.9436,
+        27.488,
+        -3.3924,
+        18.0564,
+        27.512,
+        -3.3684
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_170",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        17.9436,
+        27.158563936400398,
+        -3.2022,
+        18.0564,
+        27.1825639364004,
+        -3.1782
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_171",
+      "material": "VDU_To_Jets",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        17.9436,
+        27.158563936400398,
+        -2.8218,
+        18.0564,
+        27.1825639364004,
+        -2.7978
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_172",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        22.8,
+        27.3,
+        -3.0,
+        23.2,
+        27.7,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_173",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        23.0,
+        27.3,
+        7.3,
+        24.0,
+        27.7,
+        7.7
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_174",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        23.8,
+        27.3,
+        7.35,
+        24.2,
+        27.7,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_175",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        23.8,
+        20.95,
+        7.1499999999999995,
+        24.2,
+        27.5,
+        7.55
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_176",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        22.744,
+        27.244,
+        7.244,
+        23.256,
+        27.756,
+        7.756
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_177",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        22.744,
+        27.244,
+        7.244,
+        23.256,
+        27.756,
+        7.756
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_178",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        23.744,
+        27.244,
+        7.244,
+        24.256,
+        27.756,
+        7.756
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_179",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        23.744,
+        27.244,
+        7.244,
+        24.256,
+        27.756,
+        7.756
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_180",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        23.744,
+        27.244,
+        7.093999999999999,
+        24.256,
+        27.756,
+        7.606
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_181",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        23.744,
+        27.244,
+        7.093999999999999,
+        24.256,
+        27.756,
+        7.606
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_182",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        22.62,
+        27.12,
+        -3.042,
+        23.38,
+        27.88,
+        -2.958
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_183",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        23.305,
+        27.488,
+        -3.0479999999999996,
+        23.329,
+        27.512,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_184",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        23.1465,
+        27.762530052999665,
+        -3.0479999999999996,
+        23.1705,
+        27.786530052999666,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_185",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        22.8295,
+        27.762530052999665,
+        -3.0479999999999996,
+        22.8535,
+        27.786530052999666,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_186",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        22.671,
+        27.488,
+        -3.0479999999999996,
+        22.695,
+        27.512,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_187",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        22.8295,
+        27.213469947000334,
+        -3.0479999999999996,
+        22.8535,
+        27.237469947000335,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_188",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        23.1465,
+        27.213469947000334,
+        -3.0479999999999996,
+        23.1705,
+        27.237469947000335,
+        -2.9520000000000004
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_189",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        23.62,
+        20.95,
+        6.97,
+        24.38,
+        21.034,
+        7.7299999999999995
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_190",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        23.764,
+        21.034,
+        7.114,
+        24.236,
+        21.1012,
+        7.585999999999999
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_191",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        24.303,
+        20.942,
+        7.335999999999999,
+        24.331,
+        21.041999999999998,
+        7.364
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_192",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        24.1445,
+        20.942,
+        7.610530052999667,
+        24.1725,
+        21.041999999999998,
+        7.638530052999667
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_193",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        23.8275,
+        20.942,
+        7.610530052999667,
+        23.8555,
+        21.041999999999998,
+        7.638530052999667
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_194",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        23.669,
+        20.942,
+        7.335999999999999,
+        23.697,
+        21.041999999999998,
+        7.364
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_195",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        23.8275,
+        20.942,
+        7.061469947000332,
+        23.8555,
+        21.041999999999998,
+        7.089469947000333
+      ]
+    },
+    {
+      "body_name": "U500_VDU_Vac_Body_196",
+      "material": "Jets_To_Barometric",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        24.1445,
+        20.942,
+        7.061469947000332,
+        24.1725,
+        21.041999999999998,
+        7.089469947000333
+      ]
+    }
+  ]
+}

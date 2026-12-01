@@ -1,0 +1,1945 @@
+{
+  "unit_id": "U700_Interconnecting_Piping",
+  "stem": "U700_Interconnecting_Piping_Shared",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U700_Interconnecting_Piping_Shared.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U700_Interconnecting_Piping_Shared.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U700_Interconnecting_Piping_Shared.glb",
+  "bodies": 148,
+  "vertices": 25012,
+  "faces": 23828,
+  "nodes": 82,
+  "bbox": [
+    -49.06480026245117,
+    0.5460000038146973,
+    -11.255999565124512,
+    26.8799991607666,
+    45.25600051879883,
+    12.380000114440918
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U700_Interco_Body_001",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -49.0,
+        3.92,
+        -3.2800000000000002,
+        -44.5,
+        4.48,
+        -2.7199999999999998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_002",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -49.0588,
+        3.668,
+        -3.532,
+        -48.9412,
+        4.732,
+        -2.468
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_003",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -49.0648,
+        4.188000000000001,
+        -2.5682,
+        -48.9352,
+        4.212,
+        -2.5442
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_004",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -49.0648,
+        4.572342074199534,
+        -2.7901,
+        -48.9352,
+        4.596342074199534,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_005",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -49.0648,
+        4.572342074199534,
+        -3.2338999999999998,
+        -48.9352,
+        4.596342074199534,
+        -3.2098999999999998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_006",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -49.0648,
+        4.188000000000001,
+        -3.4558,
+        -48.9352,
+        4.212,
+        -3.4318
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_007",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -49.0648,
+        3.8036579258004664,
+        -3.2339,
+        -48.9352,
+        3.8276579258004664,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_008",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -49.0648,
+        3.8036579258004664,
+        -2.7901,
+        -48.9352,
+        3.8276579258004664,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_009",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -44.5588,
+        3.668,
+        -3.532,
+        -44.4412,
+        4.732,
+        -2.468
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_010",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -44.5648,
+        4.188000000000001,
+        -2.5682,
+        -44.4352,
+        4.212,
+        -2.5442
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_011",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -44.5648,
+        4.572342074199534,
+        -2.7901,
+        -44.4352,
+        4.596342074199534,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_012",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -44.5648,
+        4.572342074199534,
+        -3.2338999999999998,
+        -44.4352,
+        4.596342074199534,
+        -3.2098999999999998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_013",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -44.5648,
+        4.188000000000001,
+        -3.4558,
+        -44.4352,
+        4.212,
+        -3.4318
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_014",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -44.5648,
+        3.8036579258004664,
+        -3.2339,
+        -44.4352,
+        3.8276579258004664,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_015",
+      "material": "Raw_Crude_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -44.5648,
+        3.8036579258004664,
+        -2.7901,
+        -44.4352,
+        3.8276579258004664,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_016",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -42.5,
+        0.69,
+        7.29,
+        -40.0,
+        1.01,
+        7.61
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_017",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -42.54,
+        0.546,
+        7.146,
+        -42.46,
+        1.154,
+        7.7540000000000004
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_018",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -42.546,
+        0.838,
+        7.6916,
+        -42.454,
+        0.862,
+        7.715599999999999
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_019",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -42.546,
+        1.0576240423997336,
+        7.564800000000001,
+        -42.454,
+        1.0816240423997336,
+        7.5888
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_020",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -42.546,
+        1.0576240423997336,
+        7.3112,
+        -42.454,
+        1.0816240423997336,
+        7.3351999999999995
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_021",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -42.546,
+        0.838,
+        7.184400000000001,
+        -42.454,
+        0.862,
+        7.2084
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_022",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -42.546,
+        0.6183759576002663,
+        7.3112,
+        -42.454,
+        0.6423759576002663,
+        7.3351999999999995
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_023",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -42.546,
+        0.6183759576002663,
+        7.564800000000001,
+        -42.454,
+        0.6423759576002663,
+        7.5888
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_024",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -40.04,
+        0.546,
+        7.146,
+        -39.96,
+        1.154,
+        7.7540000000000004
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_025",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -40.046,
+        0.838,
+        7.6916,
+        -39.954,
+        0.862,
+        7.715599999999999
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_026",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -40.046,
+        1.0576240423997336,
+        7.564800000000001,
+        -39.954,
+        1.0816240423997336,
+        7.5888
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_027",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -40.046,
+        1.0576240423997336,
+        7.3112,
+        -39.954,
+        1.0816240423997336,
+        7.3351999999999995
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_028",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -40.046,
+        0.838,
+        7.184400000000001,
+        -39.954,
+        0.862,
+        7.2084
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_029",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -40.046,
+        0.6183759576002663,
+        7.3112,
+        -39.954,
+        0.6423759576002663,
+        7.3351999999999995
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_030",
+      "material": "WashWater_Supply_In",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -40.046,
+        0.6183759576002663,
+        7.564800000000001,
+        -39.954,
+        0.6423759576002663,
+        7.5888
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_031",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -29.5,
+        3.92,
+        -3.2800000000000002,
+        -24.65,
+        4.48,
+        -2.7199999999999998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_032",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -29.5588,
+        3.668,
+        -3.532,
+        -29.4412,
+        4.732,
+        -2.468
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_033",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -29.5648,
+        4.188000000000001,
+        -2.5682,
+        -29.4352,
+        4.212,
+        -2.5442
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_034",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -29.5648,
+        4.572342074199534,
+        -2.7901,
+        -29.4352,
+        4.596342074199534,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_035",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -29.5648,
+        4.572342074199534,
+        -3.2338999999999998,
+        -29.4352,
+        4.596342074199534,
+        -3.2098999999999998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_036",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -29.5648,
+        4.188000000000001,
+        -3.4558,
+        -29.4352,
+        4.212,
+        -3.4318
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_037",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -29.5648,
+        3.8036579258004664,
+        -3.2339,
+        -29.4352,
+        3.8276579258004664,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_038",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -29.5648,
+        3.8036579258004664,
+        -2.7901,
+        -29.4352,
+        3.8276579258004664,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_039",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -24.7088,
+        3.668,
+        -3.532,
+        -24.591199999999997,
+        4.732,
+        -2.468
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_040",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -24.7148,
+        4.188000000000001,
+        -2.5682,
+        -24.585199999999997,
+        4.212,
+        -2.5442
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_041",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -24.7148,
+        4.572342074199534,
+        -2.7901,
+        -24.585199999999997,
+        4.596342074199534,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_042",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -24.7148,
+        4.572342074199534,
+        -3.2338999999999998,
+        -24.585199999999997,
+        4.596342074199534,
+        -3.2098999999999998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_043",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -24.7148,
+        4.188000000000001,
+        -3.4558,
+        -24.585199999999997,
+        4.212,
+        -3.4318
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_044",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -24.7148,
+        3.8036579258004664,
+        -3.2339,
+        -24.585199999999997,
+        3.8276579258004664,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_045",
+      "material": "Desalted_To_F101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -24.7148,
+        3.8036579258004664,
+        -2.7901,
+        -24.585199999999997,
+        3.8276579258004664,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_046",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_Body",
+      "bbox": [
+        -27.442,
+        3.8360000000000003,
+        -3.364,
+        -26.558,
+        4.564,
+        -2.636
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_047",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_FlangeL",
+      "bbox": [
+        -27.451,
+        3.7060000000000004,
+        -3.4939999999999998,
+        -27.433,
+        4.694,
+        -2.5060000000000002
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_048",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_FlangeL_Bolts_01",
+      "bbox": [
+        -27.457,
+        4.188000000000001,
+        -2.5999,
+        -27.427,
+        4.212,
+        -2.5759
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_049",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_FlangeL_Bolts_02",
+      "bbox": [
+        -27.457,
+        4.6001,
+        -3.012,
+        -27.427,
+        4.624099999999999,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_050",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_FlangeL_Bolts_03",
+      "bbox": [
+        -27.457,
+        4.188000000000001,
+        -3.4241,
+        -27.427,
+        4.212,
+        -3.4001
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_051",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_FlangeL_Bolts_04",
+      "bbox": [
+        -27.457,
+        3.7759,
+        -3.012,
+        -27.427,
+        3.7999,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_052",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_FlangeR",
+      "bbox": [
+        -26.567,
+        3.7060000000000004,
+        -3.4939999999999998,
+        -26.549,
+        4.694,
+        -2.5060000000000002
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_053",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_FlangeR_Bolts_01",
+      "bbox": [
+        -26.573,
+        4.188000000000001,
+        -2.5999,
+        -26.543,
+        4.212,
+        -2.5759
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_054",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_FlangeR_Bolts_02",
+      "bbox": [
+        -26.573,
+        4.6001,
+        -3.012,
+        -26.543,
+        4.624099999999999,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_055",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_FlangeR_Bolts_03",
+      "bbox": [
+        -26.573,
+        4.188000000000001,
+        -3.4241,
+        -26.543,
+        4.212,
+        -3.4001
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_056",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_FlangeR_Bolts_04",
+      "bbox": [
+        -26.573,
+        3.7759,
+        -3.012,
+        -26.543,
+        3.7999,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV101_DesaltedCrude_Bonnet",
+      "bbox": [
+        -27.1768,
+        4.408,
+        -3.1768,
+        -26.8232,
+        5.136,
+        -2.8232
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_058",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "XV101_DesaltedCrude_Handwheel",
+      "bbox": [
+        -27.507,
+        5.136,
+        -3.507,
+        -26.493,
+        5.158,
+        -2.493
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_059",
+      "material": "PIPING_H2_ROSE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -13.35,
+        4.88,
+        -3.32,
+        -4.0,
+        5.5200000000000005,
+        -2.68
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_060",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -13.4172,
+        4.5920000000000005,
+        -3.608,
+        -13.2828,
+        5.808,
+        -2.392
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_061",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -13.4232,
+        5.188000000000001,
+        -2.5048,
+        -13.2768,
+        5.212,
+        -2.4808
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_062",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -13.4232,
+        5.627248084799468,
+        -2.7584,
+        -13.2768,
+        5.651248084799467,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_063",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -13.4232,
+        5.627248084799468,
+        -3.2656,
+        -13.2768,
+        5.651248084799467,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_064",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -13.4232,
+        5.188000000000001,
+        -3.5192,
+        -13.2768,
+        5.212,
+        -3.4952
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_065",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -13.4232,
+        4.7487519152005335,
+        -3.2656,
+        -13.2768,
+        4.772751915200533,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_066",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -13.4232,
+        4.7487519152005335,
+        -2.7584,
+        -13.2768,
+        4.772751915200533,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_067",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -4.0672,
+        4.5920000000000005,
+        -3.608,
+        -3.9328,
+        5.808,
+        -2.392
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_068",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -4.0732,
+        5.188000000000001,
+        -2.5048,
+        -3.9268,
+        5.212,
+        -2.4808
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_069",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -4.0732,
+        5.627248084799468,
+        -2.7584,
+        -3.9268,
+        5.651248084799467,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_070",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -4.0732,
+        5.627248084799468,
+        -3.2656,
+        -3.9268,
+        5.651248084799467,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_071",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -4.0732,
+        5.188000000000001,
+        -3.5192,
+        -3.9268,
+        5.212,
+        -3.4952
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_072",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -4.0732,
+        4.7487519152005335,
+        -3.2656,
+        -3.9268,
+        4.772751915200533,
+        -3.2416
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_073",
+      "material": "TransferLine_F101_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -4.0732,
+        4.7487519152005335,
+        -2.7584,
+        -3.9268,
+        4.772751915200533,
+        -2.7344
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_074",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -5.5,
+        4.66,
+        -3.14,
+        -4.0,
+        4.9399999999999995,
+        -2.86
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_075",
+      "material": "Live_Steam_To_CDU",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -5.54,
+        4.534,
+        -3.266,
+        -5.46,
+        5.066,
+        -2.734
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_076",
+      "material": "Live_Steam_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -5.546,
+        4.788,
+        -2.7901,
+        -5.454,
+        4.811999999999999,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_077",
+      "material": "Live_Steam_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -5.546,
+        5.0099,
+        -3.012,
+        -5.454,
+        5.033899999999999,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_078",
+      "material": "Live_Steam_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -5.546,
+        4.788,
+        -3.2339,
+        -5.454,
+        4.811999999999999,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_079",
+      "material": "Live_Steam_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -5.546,
+        4.5661000000000005,
+        -3.012,
+        -5.454,
+        4.5901,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_080",
+      "material": "Live_Steam_To_CDU",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -4.04,
+        4.534,
+        -3.266,
+        -3.96,
+        5.066,
+        -2.734
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_081",
+      "material": "Live_Steam_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -4.046,
+        4.788,
+        -2.7901,
+        -3.954,
+        4.811999999999999,
+        -2.7661
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_082",
+      "material": "Live_Steam_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -4.046,
+        5.0099,
+        -3.012,
+        -3.954,
+        5.033899999999999,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_083",
+      "material": "Live_Steam_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -4.046,
+        4.788,
+        -3.2339,
+        -3.954,
+        4.811999999999999,
+        -3.2099
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_084",
+      "material": "Live_Steam_To_CDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -4.046,
+        4.5661000000000005,
+        -3.012,
+        -3.954,
+        4.5901,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_085",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.0,
+        1.9000000000000001,
+        -3.3,
+        8.5,
+        2.5,
+        -2.7
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_086",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        8.5,
+        1.9000000000000001,
+        -3.3,
+        12.27,
+        2.5,
+        -2.7
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_087",
+      "material": "CRUDE_OIL_DARK",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        11.969999999999999,
+        2.2,
+        -3.3,
+        12.57,
+        11.5,
+        -2.7
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_088",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        8.116,
+        1.8160000000000003,
+        -3.384,
+        8.884,
+        2.584,
+        -2.616
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_089",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        8.116,
+        1.8160000000000003,
+        -3.384,
+        8.884,
+        2.584,
+        -2.616
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_090",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        11.886,
+        1.8160000000000003,
+        -3.384,
+        12.654,
+        2.584,
+        -2.616
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_091",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        11.886,
+        1.8160000000000003,
+        -3.384,
+        12.654,
+        2.584,
+        -2.616
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_092",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -2.063,
+        1.6300000000000003,
+        -3.57,
+        -1.937,
+        2.77,
+        -2.43
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_093",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -2.069,
+        2.188,
+        -2.5365,
+        -1.931,
+        2.212,
+        -2.5125
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_094",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -2.069,
+        2.5997950794995006,
+        -2.77425,
+        -1.931,
+        2.6237950794995006,
+        -2.75025
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_095",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -2.069,
+        2.5997950794995006,
+        -3.2497499999999997,
+        -1.931,
+        2.6237950794995006,
+        -3.2257499999999997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_096",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -2.069,
+        2.188,
+        -3.4875,
+        -1.931,
+        2.212,
+        -3.4635
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_097",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -2.069,
+        1.7762049205004997,
+        -3.24975,
+        -1.931,
+        1.8002049205004997,
+        -3.22575
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_098",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -2.069,
+        1.7762049205004997,
+        -2.77425,
+        -1.931,
+        1.8002049205004997,
+        -2.75025
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_099",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        11.7,
+        11.374,
+        -3.57,
+        12.84,
+        11.5,
+        -2.43
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_100",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        11.916,
+        11.273200000000001,
+        -3.354,
+        12.623999999999999,
+        11.374,
+        -2.646
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_101",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        12.7315,
+        11.366000000000001,
+        -3.014,
+        12.7595,
+        11.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_102",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        12.49375,
+        11.366000000000001,
+        -2.6022049205004993,
+        12.521749999999999,
+        11.508,
+        -2.5742049205004998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_103",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        12.01825,
+        11.366000000000001,
+        -2.6022049205004993,
+        12.046249999999999,
+        11.508,
+        -2.5742049205004998
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_104",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        11.7805,
+        11.366000000000001,
+        -3.014,
+        11.808499999999999,
+        11.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_105",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        12.01825,
+        11.366000000000001,
+        -3.4257950794995002,
+        12.046249999999999,
+        11.508,
+        -3.3977950794995007
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_106",
+      "material": "CDU_RCO_To_VDU",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        12.49375,
+        11.366000000000001,
+        -3.4257950794995002,
+        12.521749999999999,
+        11.508,
+        -3.3977950794995007
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_107",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_Body",
+      "bbox": [
+        7.024,
+        1.8080000000000003,
+        -3.392,
+        7.976,
+        2.592,
+        -2.608
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_108",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_FlangeL",
+      "bbox": [
+        7.015,
+        1.6680000000000001,
+        -3.532,
+        7.033,
+        2.732,
+        -2.468
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_109",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_FlangeL_Bolts_01",
+      "bbox": [
+        7.0089999999999995,
+        2.188,
+        -2.5682,
+        7.039000000000001,
+        2.212,
+        -2.5442
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_110",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_FlangeL_Bolts_02",
+      "bbox": [
+        7.0089999999999995,
+        2.6318,
+        -3.012,
+        7.039000000000001,
+        2.6558,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_111",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_FlangeL_Bolts_03",
+      "bbox": [
+        7.0089999999999995,
+        2.188,
+        -3.4558,
+        7.039000000000001,
+        2.212,
+        -3.4318
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_112",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_FlangeL_Bolts_04",
+      "bbox": [
+        7.0089999999999995,
+        1.7442000000000002,
+        -3.012,
+        7.039000000000001,
+        1.7682000000000002,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_113",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_FlangeR",
+      "bbox": [
+        7.967,
+        1.6680000000000001,
+        -3.532,
+        7.985,
+        2.732,
+        -2.468
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_114",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_FlangeR_Bolts_01",
+      "bbox": [
+        7.960999999999999,
+        2.188,
+        -2.5682,
+        7.9910000000000005,
+        2.212,
+        -2.5442
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_115",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_FlangeR_Bolts_02",
+      "bbox": [
+        7.960999999999999,
+        2.6318,
+        -3.012,
+        7.9910000000000005,
+        2.6558,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_116",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_FlangeR_Bolts_03",
+      "bbox": [
+        7.960999999999999,
+        2.188,
+        -3.4558,
+        7.9910000000000005,
+        2.212,
+        -3.4318
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_117",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_FlangeR_Bolts_04",
+      "bbox": [
+        7.960999999999999,
+        1.7442000000000002,
+        -3.012,
+        7.9910000000000005,
+        1.7682000000000002,
+        -2.988
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_118",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "XV401_RCO_Control_Bonnet",
+      "bbox": [
+        7.3096,
+        2.4240000000000004,
+        -3.1904,
+        7.6904,
+        3.208,
+        -2.8096
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_119",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "XV401_RCO_Control_Handwheel",
+      "bbox": [
+        6.954,
+        3.208,
+        -3.5460000000000003,
+        8.046,
+        3.23,
+        -2.4539999999999997
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_120",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.2,
+        1.9,
+        11.8,
+        -1.8,
+        45.0,
+        12.2
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_121",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.2,
+        44.8,
+        -11.0,
+        -1.8,
+        45.2,
+        12.0
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_122",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -2.0,
+        44.8,
+        -11.2,
+        26.5,
+        45.2,
+        -10.8
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_123",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        26.3,
+        44.8,
+        -11.0,
+        26.7,
+        45.2,
+        8.0
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_124",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        26.3,
+        4.5,
+        7.8,
+        26.7,
+        45.0,
+        8.2
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_125",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.2560000000000002,
+        44.744,
+        11.744,
+        -1.744,
+        45.256,
+        12.256
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_126",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.2560000000000002,
+        44.744,
+        11.744,
+        -1.744,
+        45.256,
+        12.256
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_127",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.2560000000000002,
+        44.744,
+        -11.256,
+        -1.744,
+        45.256,
+        -10.744
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_128",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -2.2560000000000002,
+        44.744,
+        -11.256,
+        -1.744,
+        45.256,
+        -10.744
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_129",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        26.244,
+        44.744,
+        -11.256,
+        26.756,
+        45.256,
+        -10.744
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_130",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        26.244,
+        44.744,
+        -11.256,
+        26.756,
+        45.256,
+        -10.744
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_131",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        26.244,
+        44.744,
+        7.744,
+        26.756,
+        45.256,
+        8.256
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_132",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        26.244,
+        44.744,
+        7.744,
+        26.756,
+        45.256,
+        8.256
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_133",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -2.38,
+        1.9,
+        11.62,
+        -1.62,
+        1.984,
+        12.38
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_134",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -2.2359999999999998,
+        1.984,
+        11.764,
+        -1.764,
+        2.0512,
+        12.236
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_135",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -1.697,
+        1.892,
+        11.986,
+        -1.669,
+        1.992,
+        12.014
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_136",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -1.8555,
+        1.892,
+        12.260530052999668,
+        -1.8275,
+        1.992,
+        12.288530052999667
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_137",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -2.1725,
+        1.892,
+        12.260530052999668,
+        -2.1445000000000003,
+        1.992,
+        12.288530052999667
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_138",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -2.331,
+        1.892,
+        11.986,
+        -2.3030000000000004,
+        1.992,
+        12.014
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_139",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        -2.1725,
+        1.892,
+        11.711469947000333,
+        -2.1445000000000003,
+        1.992,
+        11.739469947000332
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_140",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        -1.8555,
+        1.892,
+        11.711469947000333,
+        -1.8275,
+        1.992,
+        11.739469947000332
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_141",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        26.12,
+        4.5,
+        7.62,
+        26.88,
+        4.584,
+        8.38
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_142",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        26.264,
+        4.584,
+        7.764,
+        26.736,
+        4.651199999999999,
+        8.236
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_143",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        26.803,
+        4.492,
+        7.986,
+        26.831,
+        4.592,
+        8.014
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_144",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        26.6445,
+        4.492,
+        8.260530052999668,
+        26.6725,
+        4.592,
+        8.288530052999667
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_145",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        26.3275,
+        4.492,
+        8.260530052999668,
+        26.3555,
+        4.592,
+        8.288530052999667
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_146",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        26.169,
+        4.492,
+        7.986,
+        26.197,
+        4.592,
+        8.014
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_147",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        26.3275,
+        4.492,
+        7.7114699470003325,
+        26.3555,
+        4.592,
+        7.739469947000333
+      ]
+    },
+    {
+      "body_name": "U700_Interco_Body_148",
+      "material": "UnstabNaphtha_To_Stab",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        26.6445,
+        4.492,
+        7.7114699470003325,
+        26.6725,
+        4.592,
+        7.739469947000333
+      ]
+    }
+  ]
+}

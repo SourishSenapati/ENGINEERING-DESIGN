@@ -1,0 +1,1958 @@
+{
+  "unit_id": "U600_Cat_Desulf_R1_R2",
+  "stem": "U600_Cat_Desulf_R1_R2_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U600_Cat_Desulf_R1_R2_HalfCut.glb",
+  "bodies": 149,
+  "vertices": 23980,
+  "faces": 20540,
+  "nodes": 107,
+  "bbox": [
+    36.665000915527344,
+    0.0,
+    -4.679999828338623,
+    48.04600143432617,
+    16.23040008544922,
+    8.050000190734863
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U600_Cat_Des_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-203_CatDesulf_R1_Skirt",
+      "bbox": [
+        37.03,
+        0.0,
+        -4.47,
+        39.97,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_002",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-203_CatDesulf_R1_Skirt_CutEdgeR",
+      "bbox": [
+        39.82,
+        0.0,
+        -3.0675,
+        39.97,
+        2.5,
+        -2.9325
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_003",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-203_CatDesulf_R1_Skirt_CutEdgeL",
+      "bbox": [
+        37.03,
+        0.0,
+        -3.0675,
+        37.18,
+        2.5,
+        -2.9325
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_004",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_BaseRing",
+      "bbox": [
+        36.82,
+        0.05,
+        -4.68,
+        40.18,
+        0.16999999999999998,
+        -1.3199999999999998
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_005",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_BaseRing_Neck",
+      "bbox": [
+        36.907,
+        0.16999999999999998,
+        -4.593,
+        40.093,
+        0.266,
+        -1.407
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_006",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_Shell",
+      "bbox": [
+        37.0,
+        2.5,
+        -4.5,
+        40.0,
+        14.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-203_CatDesulf_R1_Shell_CutEdgeR",
+      "bbox": [
+        39.9175,
+        2.5,
+        -3.037125,
+        40.0,
+        14.5,
+        -2.962875
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_008",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-203_CatDesulf_R1_Shell_CutEdgeL",
+      "bbox": [
+        37.0,
+        2.5,
+        -3.037125,
+        37.0825,
+        14.5,
+        -2.962875
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_009",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_TopHead_T1",
+      "bbox": [
+        37.0,
+        14.5,
+        -4.5,
+        40.0,
+        14.625,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_010",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_TopHead_T2",
+      "bbox": [
+        37.0511112605664,
+        14.625,
+        -4.4488887394336025,
+        39.9488887394336,
+        14.75,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_011",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_TopHead_T3",
+      "bbox": [
+        37.20096189432334,
+        14.75,
+        -4.299038105676658,
+        39.79903810567666,
+        14.875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_012",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_TopHead_T4",
+      "bbox": [
+        37.43933982822018,
+        14.875,
+        -4.060660171779821,
+        39.56066017177982,
+        15.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_013",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_TopHead_T5",
+      "bbox": [
+        37.75,
+        15.0,
+        -3.75,
+        39.25,
+        15.125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_014",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_TopHead_T6",
+      "bbox": [
+        38.11177143234622,
+        15.125,
+        -3.388228567653781,
+        38.88822856765378,
+        15.25,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_015",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_BotHead_T1",
+      "bbox": [
+        37.0,
+        2.375,
+        -4.5,
+        40.0,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_016",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_BotHead_T2",
+      "bbox": [
+        37.0511112605664,
+        2.25,
+        -4.4488887394336025,
+        39.9488887394336,
+        2.375,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_017",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_BotHead_T3",
+      "bbox": [
+        37.20096189432334,
+        2.125,
+        -4.299038105676658,
+        39.79903810567666,
+        2.25,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_018",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_BotHead_T4",
+      "bbox": [
+        37.43933982822018,
+        2.0,
+        -4.060660171779821,
+        39.56066017177982,
+        2.125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_019",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_BotHead_T5",
+      "bbox": [
+        37.75,
+        1.875,
+        -3.75,
+        39.25,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_020",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "R-203_CatDesulf_R1_BotHead_T6",
+      "bbox": [
+        38.11177143234622,
+        1.75,
+        -3.388228567653781,
+        38.88822856765378,
+        1.875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_021",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_OvhdNozzle",
+      "bbox": [
+        38.14,
+        15.1,
+        -3.36,
+        38.86,
+        16.05,
+        -2.64
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_PSV_Inlet",
+      "bbox": [
+        37.730500000000006,
+        15.025,
+        -3.3195,
+        37.9195,
+        15.361,
+        -3.1305
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_023",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_PSV_InletFlange",
+      "bbox": [
+        37.636,
+        15.025,
+        -3.414,
+        38.014,
+        15.109,
+        -3.036
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_024",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_PSV_InletFlange_Neck",
+      "bbox": [
+        37.71349,
+        15.109,
+        -3.33651,
+        37.936510000000006,
+        15.1762,
+        -3.11349
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_025",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        37.966925,
+        15.017000000000001,
+        -3.239,
+        37.99492500000001,
+        15.116999999999999,
+        -3.2110000000000003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_026",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        37.811,
+        15.017000000000001,
+        -3.083075,
+        37.839000000000006,
+        15.116999999999999,
+        -3.0550750000000004
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_027",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        37.655075,
+        15.017000000000001,
+        -3.239,
+        37.683075,
+        15.116999999999999,
+        -3.2110000000000003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_028",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        37.811,
+        15.017000000000001,
+        -3.3949249999999997,
+        37.839000000000006,
+        15.116999999999999,
+        -3.366925
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_029",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-203_CatDesulf_R1_PSV_Body",
+      "bbox": [
+        37.654900000000005,
+        15.361,
+        -3.3951000000000002,
+        37.9951,
+        15.739,
+        -3.0549
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_030",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-203_CatDesulf_R1_PSV_Bonnet",
+      "bbox": [
+        37.6927,
+        15.739,
+        -3.3573,
+        37.957300000000004,
+        16.201,
+        -3.0927000000000002
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_031",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-203_CatDesulf_R1_PSV_Outlet",
+      "bbox": [
+        37.825,
+        15.3799,
+        -3.3405,
+        38.287000000000006,
+        15.6109,
+        -3.1095
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_032",
+      "material": "CATALYST_ZEOLITE_TAN",
+      "subtag": "Bauxite_Bed_R1",
+      "bbox": [
+        37.18,
+        5.0,
+        -4.32,
+        39.82,
+        12.2,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_033",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-204_CatDesulf_R2_Skirt",
+      "bbox": [
+        41.83,
+        0.0,
+        -4.47,
+        44.769999999999996,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_034",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-204_CatDesulf_R2_Skirt_CutEdgeR",
+      "bbox": [
+        44.62,
+        0.0,
+        -3.0675,
+        44.769999999999996,
+        2.5,
+        -2.9325
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_035",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-204_CatDesulf_R2_Skirt_CutEdgeL",
+      "bbox": [
+        41.83,
+        0.0,
+        -3.0675,
+        41.98,
+        2.5,
+        -2.9325
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_BaseRing",
+      "bbox": [
+        41.62,
+        0.05,
+        -4.68,
+        44.98,
+        0.16999999999999998,
+        -1.3199999999999998
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_037",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_BaseRing_Neck",
+      "bbox": [
+        41.706999999999994,
+        0.16999999999999998,
+        -4.593,
+        44.893,
+        0.266,
+        -1.407
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_038",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_Shell",
+      "bbox": [
+        41.8,
+        2.5,
+        -4.5,
+        44.8,
+        14.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_039",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-204_CatDesulf_R2_Shell_CutEdgeR",
+      "bbox": [
+        44.717499999999994,
+        2.5,
+        -3.037125,
+        44.8,
+        14.5,
+        -2.962875
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_040",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-204_CatDesulf_R2_Shell_CutEdgeL",
+      "bbox": [
+        41.8,
+        2.5,
+        -3.037125,
+        41.8825,
+        14.5,
+        -2.962875
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_041",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_TopHead_T1",
+      "bbox": [
+        41.8,
+        14.5,
+        -4.5,
+        44.8,
+        14.625,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_042",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_TopHead_T2",
+      "bbox": [
+        41.8511112605664,
+        14.625,
+        -4.4488887394336025,
+        44.748888739433596,
+        14.75,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_043",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_TopHead_T3",
+      "bbox": [
+        42.00096189432334,
+        14.75,
+        -4.299038105676658,
+        44.599038105676655,
+        14.875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_044",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_TopHead_T4",
+      "bbox": [
+        42.239339828220174,
+        14.875,
+        -4.060660171779821,
+        44.36066017177982,
+        15.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_045",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_TopHead_T5",
+      "bbox": [
+        42.55,
+        15.0,
+        -3.75,
+        44.05,
+        15.125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_046",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_TopHead_T6",
+      "bbox": [
+        42.911771432346214,
+        15.125,
+        -3.388228567653781,
+        43.68822856765378,
+        15.25,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_047",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_BotHead_T1",
+      "bbox": [
+        41.8,
+        2.375,
+        -4.5,
+        44.8,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_048",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_BotHead_T2",
+      "bbox": [
+        41.8511112605664,
+        2.25,
+        -4.4488887394336025,
+        44.748888739433596,
+        2.375,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_049",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_BotHead_T3",
+      "bbox": [
+        42.00096189432334,
+        2.125,
+        -4.299038105676658,
+        44.599038105676655,
+        2.25,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_050",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_BotHead_T4",
+      "bbox": [
+        42.239339828220174,
+        2.0,
+        -4.060660171779821,
+        44.36066017177982,
+        2.125,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_051",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_BotHead_T5",
+      "bbox": [
+        42.55,
+        1.875,
+        -3.75,
+        44.05,
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_052",
+      "material": "RESIN_AMBER",
+      "subtag": "R-204_CatDesulf_R2_BotHead_T6",
+      "bbox": [
+        42.911771432346214,
+        1.75,
+        -3.388228567653781,
+        43.68822856765378,
+        1.875,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_053",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_OvhdNozzle",
+      "bbox": [
+        42.94,
+        15.1,
+        -3.36,
+        43.66,
+        16.05,
+        -2.64
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_054",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_PSV_Inlet",
+      "bbox": [
+        42.5305,
+        15.025,
+        -3.3195,
+        42.7195,
+        15.361,
+        -3.1305
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_055",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_PSV_InletFlange",
+      "bbox": [
+        42.436,
+        15.025,
+        -3.414,
+        42.814,
+        15.109,
+        -3.036
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_056",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_PSV_InletFlange_Neck",
+      "bbox": [
+        42.51349,
+        15.109,
+        -3.33651,
+        42.73651,
+        15.1762,
+        -3.11349
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_057",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        42.766925,
+        15.017000000000001,
+        -3.239,
+        42.794925000000006,
+        15.116999999999999,
+        -3.2110000000000003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_058",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        42.611,
+        15.017000000000001,
+        -3.083075,
+        42.639,
+        15.116999999999999,
+        -3.0550750000000004
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_059",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        42.455074999999994,
+        15.017000000000001,
+        -3.239,
+        42.483075,
+        15.116999999999999,
+        -3.2110000000000003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_060",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        42.611,
+        15.017000000000001,
+        -3.3949249999999997,
+        42.639,
+        15.116999999999999,
+        -3.366925
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_061",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-204_CatDesulf_R2_PSV_Body",
+      "bbox": [
+        42.4549,
+        15.361,
+        -3.3951000000000002,
+        42.7951,
+        15.739,
+        -3.0549
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_062",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-204_CatDesulf_R2_PSV_Bonnet",
+      "bbox": [
+        42.4927,
+        15.739,
+        -3.3573,
+        42.7573,
+        16.201,
+        -3.0927000000000002
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_063",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-204_CatDesulf_R2_PSV_Outlet",
+      "bbox": [
+        42.625,
+        15.3799,
+        -3.3405,
+        43.087,
+        15.6109,
+        -3.1095
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_064",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "Bauxite_Bed_R2",
+      "bbox": [
+        41.98,
+        5.0,
+        -4.32,
+        44.62,
+        12.2,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_065",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-202_Desulf_Sep_Saddle",
+      "bbox": [
+        38.552,
+        0.0,
+        6.598,
+        39.368,
+        3.285,
+        8.05
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_066",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-202_Desulf_Sep_Saddle",
+      "bbox": [
+        42.632,
+        0.0,
+        6.598,
+        43.448,
+        3.285,
+        8.05
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_067",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_Shell",
+      "bbox": [
+        37.6,
+        2.9,
+        6.4,
+        44.4,
+        5.1,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_068",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "V-202_Desulf_Sep_Shell_CutEdgeTop",
+      "bbox": [
+        37.6,
+        5.023,
+        7.465,
+        44.4,
+        5.1,
+        7.535
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_069",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "V-202_Desulf_Sep_Shell_CutEdgeBot",
+      "bbox": [
+        37.6,
+        2.9,
+        7.465,
+        44.4,
+        2.977,
+        7.535
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_070",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_LeftHead_T1",
+      "bbox": [
+        37.44416666666667,
+        2.9,
+        6.4,
+        37.6,
+        5.1,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_071",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_LeftHead_T2",
+      "bbox": [
+        37.288333333333334,
+        2.9374815910820247,
+        6.437481591082024,
+        37.44416666666667,
+        5.062518408917976,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_072",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_LeftHead_T3",
+      "bbox": [
+        37.1325,
+        3.0473720558371173,
+        6.547372055837117,
+        37.288333333333334,
+        4.952627944162883,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_073",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_LeftHead_T4",
+      "bbox": [
+        36.97666666666667,
+        3.2221825406947975,
+        6.7221825406947975,
+        37.1325,
+        4.7778174593052025,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_074",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_LeftHead_T5",
+      "bbox": [
+        36.82083333333333,
+        3.4499999999999997,
+        6.95,
+        36.97666666666667,
+        4.55,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_075",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_LeftHead_T6",
+      "bbox": [
+        36.665,
+        3.715299050387227,
+        7.215299050387227,
+        36.82083333333333,
+        4.284700949612773,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_076",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_RightHead_T1",
+      "bbox": [
+        44.4,
+        2.9,
+        6.4,
+        44.55583333333333,
+        5.1,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_077",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_RightHead_T2",
+      "bbox": [
+        44.55583333333333,
+        2.9374815910820247,
+        6.437481591082024,
+        44.711666666666666,
+        5.062518408917976,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_078",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_RightHead_T3",
+      "bbox": [
+        44.711666666666666,
+        3.0473720558371173,
+        6.547372055837117,
+        44.8675,
+        4.952627944162883,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_079",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_RightHead_T4",
+      "bbox": [
+        44.8675,
+        3.2221825406947975,
+        6.7221825406947975,
+        45.02333333333333,
+        4.7778174593052025,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_080",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_RightHead_T5",
+      "bbox": [
+        45.02333333333333,
+        3.4499999999999997,
+        6.95,
+        45.17916666666667,
+        4.55,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_081",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-202_Desulf_Sep_RightHead_T6",
+      "bbox": [
+        45.17916666666667,
+        3.715299050387227,
+        7.215299050387227,
+        45.335,
+        4.284700949612773,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_082",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-202_Desulf_Sep_TopNozzle",
+      "bbox": [
+        40.758,
+        4.9350000000000005,
+        7.126,
+        41.242,
+        5.8,
+        7.61
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_083",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        38.32,
+        16.0,
+        -3.18,
+        38.68,
+        16.05,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_084",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        38.5,
+        15.82,
+        -3.18,
+        41.8,
+        16.18,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_085",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        41.62,
+        10.0,
+        -3.18,
+        41.98,
+        16.0,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_086",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        38.2696,
+        15.7696,
+        -3.2304,
+        38.7304,
+        16.2304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_087",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        38.2696,
+        15.7696,
+        -3.2304,
+        38.7304,
+        16.2304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_088",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        41.569599999999994,
+        15.7696,
+        -3.2304,
+        42.0304,
+        16.2304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_089",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        41.569599999999994,
+        15.7696,
+        -3.2304,
+        42.0304,
+        16.2304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_090",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        38.158,
+        15.97,
+        -3.342,
+        38.842,
+        16.05,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_091",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        38.2876,
+        15.906,
+        -3.2124,
+        38.7124,
+        15.97,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_092",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        38.7713,
+        15.962000000000002,
+        -3.014,
+        38.7993,
+        16.058,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_093",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        38.62865,
+        15.962000000000002,
+        -2.7669229523002996,
+        38.656650000000006,
+        16.058,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_094",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        38.343349999999994,
+        15.962000000000002,
+        -2.7669229523002996,
+        38.37135,
+        16.058,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_095",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        38.2007,
+        15.962000000000002,
+        -3.014,
+        38.2287,
+        16.058,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_096",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        38.343349999999994,
+        15.962000000000002,
+        -3.2610770476997,
+        38.37135,
+        16.058,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_097",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        38.62865,
+        15.962000000000002,
+        -3.2610770476997,
+        38.656650000000006,
+        16.058,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_098",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        41.458,
+        10.0,
+        -3.342,
+        42.141999999999996,
+        10.08,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_099",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        41.587599999999995,
+        10.08,
+        -3.2124,
+        42.0124,
+        10.144,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_100",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        42.071299999999994,
+        9.992,
+        -3.014,
+        42.0993,
+        10.088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_101",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        41.92865,
+        9.992,
+        -2.7669229523002996,
+        41.95665,
+        10.088,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_102",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        41.64334999999999,
+        9.992,
+        -2.7669229523002996,
+        41.67135,
+        10.088,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_103",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        41.500699999999995,
+        9.992,
+        -3.014,
+        41.5287,
+        10.088,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_104",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        41.64334999999999,
+        9.992,
+        -3.2610770476997,
+        41.67135,
+        10.088,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_105",
+      "material": "R203_To_R204_Swing",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        41.92865,
+        9.992,
+        -3.2610770476997,
+        41.95665,
+        10.088,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_106",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        43.12,
+        16.0,
+        -3.18,
+        43.48,
+        16.05,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_107",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        43.12,
+        15.82,
+        -3.0,
+        43.48,
+        16.18,
+        7.4
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_108",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        41.0,
+        15.82,
+        7.220000000000001,
+        43.3,
+        16.18,
+        7.58
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_109",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        40.82,
+        15.82,
+        7.368,
+        41.18,
+        16.18,
+        7.4
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_110",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        40.82,
+        5.8,
+        7.188000000000001,
+        41.18,
+        16.0,
+        7.548
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_111",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        43.069599999999994,
+        15.7696,
+        -3.2304,
+        43.5304,
+        16.2304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_112",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        43.069599999999994,
+        15.7696,
+        -3.2304,
+        43.5304,
+        16.2304,
+        -2.7696
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_113",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        43.069599999999994,
+        15.7696,
+        7.1696,
+        43.5304,
+        16.2304,
+        7.630400000000001
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_114",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        43.069599999999994,
+        15.7696,
+        7.1696,
+        43.5304,
+        16.2304,
+        7.630400000000001
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_115",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        40.7696,
+        15.7696,
+        7.1696,
+        41.2304,
+        16.2304,
+        7.630400000000001
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_116",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        40.7696,
+        15.7696,
+        7.1696,
+        41.2304,
+        16.2304,
+        7.630400000000001
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_117",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        40.7696,
+        15.7696,
+        7.1376,
+        41.2304,
+        16.2304,
+        7.598400000000001
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_118",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        40.7696,
+        15.7696,
+        7.1376,
+        41.2304,
+        16.2304,
+        7.598400000000001
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_119",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        42.958,
+        15.97,
+        -3.342,
+        43.641999999999996,
+        16.05,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_120",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        43.087599999999995,
+        15.906,
+        -3.2124,
+        43.5124,
+        15.97,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_121",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        43.571299999999994,
+        15.962000000000002,
+        -3.014,
+        43.5993,
+        16.058,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_122",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        43.42865,
+        15.962000000000002,
+        -2.7669229523002996,
+        43.45665,
+        16.058,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_123",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        43.14334999999999,
+        15.962000000000002,
+        -2.7669229523002996,
+        43.17135,
+        16.058,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_124",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        43.000699999999995,
+        15.962000000000002,
+        -3.014,
+        43.0287,
+        16.058,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_125",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        43.14334999999999,
+        15.962000000000002,
+        -3.2610770476997,
+        43.17135,
+        16.058,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_126",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        43.42865,
+        15.962000000000002,
+        -3.2610770476997,
+        43.45665,
+        16.058,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_127",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        40.658,
+        5.8,
+        7.026000000000001,
+        41.342,
+        5.88,
+        7.71
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_128",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        40.7876,
+        5.88,
+        7.155600000000001,
+        41.2124,
+        5.944,
+        7.5804
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_129",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        41.2713,
+        5.792,
+        7.354,
+        41.2993,
+        5.888,
+        7.382000000000001
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_130",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        41.12865,
+        5.792,
+        7.6010770476997,
+        41.156650000000006,
+        5.888,
+        7.629077047699701
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_131",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        40.843349999999994,
+        5.792,
+        7.6010770476997,
+        40.87135,
+        5.888,
+        7.629077047699701
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_132",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        40.7007,
+        5.792,
+        7.354,
+        40.7287,
+        5.888,
+        7.382000000000001
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_133",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        40.843349999999994,
+        5.792,
+        7.1069229523003,
+        40.87135,
+        5.888,
+        7.1349229523003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_134",
+      "material": "R204_To_H2Sep",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        41.12865,
+        5.792,
+        7.1069229523003,
+        41.156650000000006,
+        5.888,
+        7.1349229523003
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_135",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        45.335,
+        3.82,
+        7.32,
+        48.0,
+        4.18,
+        7.68
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_136",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        45.295,
+        3.658,
+        7.158,
+        45.375,
+        4.342,
+        7.842
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_137",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        45.289,
+        3.988,
+        7.773300000000001,
+        45.381,
+        4.012,
+        7.7973
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_138",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        45.289,
+        4.235077047699701,
+        7.63065,
+        45.381,
+        4.2590770476997,
+        7.654649999999999
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_139",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        45.289,
+        4.235077047699701,
+        7.345350000000001,
+        45.381,
+        4.2590770476997,
+        7.36935
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_140",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        45.289,
+        3.988,
+        7.2027,
+        45.381,
+        4.012,
+        7.226699999999999
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_141",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        45.289,
+        3.7409229523003,
+        7.345350000000001,
+        45.381,
+        3.7649229523003,
+        7.36935
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_142",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        45.289,
+        3.7409229523003,
+        7.63065,
+        45.381,
+        3.7649229523003,
+        7.654649999999999
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_143",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        47.96,
+        3.658,
+        7.158,
+        48.04,
+        4.342,
+        7.842
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_144",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        47.954,
+        3.988,
+        7.773300000000001,
+        48.046,
+        4.012,
+        7.7973
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_145",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        47.954,
+        4.235077047699701,
+        7.63065,
+        48.046,
+        4.2590770476997,
+        7.654649999999999
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_146",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        47.954,
+        4.235077047699701,
+        7.345350000000001,
+        48.046,
+        4.2590770476997,
+        7.36935
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_147",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        47.954,
+        3.988,
+        7.2027,
+        48.046,
+        4.012,
+        7.226699999999999
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_148",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        47.954,
+        3.7409229523003,
+        7.345350000000001,
+        48.046,
+        3.7649229523003,
+        7.36935
+      ]
+    },
+    {
+      "body_name": "U600_Cat_Des_Body_149",
+      "material": "BL_OUT_SweetFuel",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        47.954,
+        3.7409229523003,
+        7.63065,
+        48.046,
+        3.7649229523003,
+        7.654649999999999
+      ]
+    }
+  ]
+}

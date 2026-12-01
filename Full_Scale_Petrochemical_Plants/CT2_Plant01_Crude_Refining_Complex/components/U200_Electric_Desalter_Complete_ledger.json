@@ -1,0 +1,619 @@
+{
+  "unit_id": "U200_Electric_Desalter",
+  "stem": "U200_Electric_Desalter_Complete",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_Complete.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_Complete.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant01_Crude_Refining_Complex\\components\\U200_Electric_Desalter_Complete.glb",
+  "bodies": 46,
+  "vertices": 8694,
+  "faces": 8256,
+  "nodes": 35,
+  "bbox": [
+    -44.529998779296875,
+    0.0,
+    -4.800000190734863,
+    -29.469999313354492,
+    8.600000381469727,
+    10.350000381469727
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U200_Electri_Body_001",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-101_Desalter_Saddle",
+      "bbox": [
+        -41.32,
+        0.0,
+        -4.476,
+        -39.88,
+        3.0300000000000002,
+        -2.1
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_002",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "V-101_Desalter_Saddle",
+      "bbox": [
+        -34.12,
+        0.0,
+        -4.476,
+        -32.68,
+        3.0300000000000002,
+        -2.1
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_003",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-101_Desalter_Shell",
+      "bbox": [
+        -43.0,
+        2.4000000000000004,
+        -4.8,
+        -31.0,
+        6.0,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_004",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-101_Desalter_LeftHead",
+      "bbox": [
+        -44.53,
+        2.4000000000000004,
+        -4.8,
+        -43.0,
+        6.0,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_005",
+      "material": "SS316L_POLISHED",
+      "subtag": "V-101_Desalter_RightHead",
+      "bbox": [
+        -31.0,
+        2.4000000000000004,
+        -4.8,
+        -29.47,
+        6.0,
+        -1.2
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_006",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "V-101_Desalter_HeavyPhase",
+      "bbox": [
+        -42.85,
+        2.62644,
+        -4.54008,
+        -31.15,
+        5.7066,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_007",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "V-101_Desalter_TopNozzle",
+      "bbox": [
+        -37.35,
+        5.73,
+        -3.5660000000000003,
+        -36.65,
+        6.8100000000000005,
+        -2.866
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_008",
+      "material": "GOLD_COATED_CONTACT",
+      "subtag": "HV_Electrode_25kV_Grid",
+      "bbox": [
+        -41.6,
+        4.55,
+        -4.0,
+        -32.4,
+        4.7,
+        -2.6
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_009",
+      "material": "TITANIUM_GRADE2",
+      "subtag": "Lower_Ground_Grid",
+      "bbox": [
+        -41.6,
+        3.9000000000000004,
+        -4.0,
+        -32.4,
+        4.05,
+        -2.6
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_010",
+      "material": "CERAMIC_BUSHING_BROWN",
+      "subtag": "HV_Bushing",
+      "bbox": [
+        -39.019999999999996,
+        6.0,
+        -3.72,
+        -38.58,
+        7.4,
+        -3.28
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_011",
+      "material": "TRANSFORMER_STEEL",
+      "subtag": "AC_Transformer_30kV",
+      "bbox": [
+        -39.6,
+        7.4,
+        -4.2,
+        -38.0,
+        8.600000000000001,
+        -2.8
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_012",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "P-101_WashPump_Baseplate",
+      "bbox": [
+        -40.85,
+        0.0,
+        7.35,
+        -39.15,
+        0.22,
+        10.35
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_013",
+      "material": "SS316L_POLISHED",
+      "subtag": "P-101_WashPump_Volute",
+      "bbox": [
+        -40.52,
+        0.32999999999999996,
+        8.05,
+        -39.48,
+        1.37,
+        8.85
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_014",
+      "material": "SS316L_POLISHED",
+      "subtag": "P-101_WashPump_SuctionNozzle",
+      "bbox": [
+        -40.18,
+        0.6699999999999999,
+        7.45,
+        -39.82,
+        1.03,
+        8.05
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_015",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_SuctionFlange",
+      "bbox": [
+        -40.34,
+        0.51,
+        7.4,
+        -39.66,
+        1.19,
+        7.5
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_016",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_SuctionFlange_Bolts_01",
+      "bbox": [
+        -39.728,
+        0.838,
+        7.394,
+        -39.704,
+        0.862,
+        7.506
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_017",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_SuctionFlange_Bolts_02",
+      "bbox": [
+        -40.012,
+        1.1219999999999999,
+        7.394,
+        -39.988,
+        1.146,
+        7.506
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_018",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_SuctionFlange_Bolts_03",
+      "bbox": [
+        -40.296,
+        0.838,
+        7.394,
+        -40.272,
+        0.862,
+        7.506
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_019",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_SuctionFlange_Bolts_04",
+      "bbox": [
+        -40.012,
+        0.5539999999999999,
+        7.394,
+        -39.988,
+        0.578,
+        7.506
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_020",
+      "material": "SS316L_POLISHED",
+      "subtag": "P-101_WashPump_DischargeNozzle",
+      "bbox": [
+        -40.16,
+        1.25,
+        8.34,
+        -39.84,
+        2.0,
+        8.66
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_021",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_DischargeFlange",
+      "bbox": [
+        -40.32,
+        2.0,
+        8.18,
+        -39.68,
+        2.1,
+        8.82
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_DischargeFlange_Neck",
+      "bbox": [
+        -40.1888,
+        2.1,
+        8.3112,
+        -39.8112,
+        2.18,
+        8.6888
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_023",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_DischargeFlange_Bolts_01",
+      "bbox": [
+        -39.75,
+        1.992,
+        8.486,
+        -39.721999999999994,
+        2.108,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_024",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_DischargeFlange_Bolts_02",
+      "bbox": [
+        -40.014,
+        1.992,
+        8.75,
+        -39.986,
+        2.108,
+        8.777999999999999
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_025",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_DischargeFlange_Bolts_03",
+      "bbox": [
+        -40.278000000000006,
+        1.992,
+        8.486,
+        -40.25,
+        2.108,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_026",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "P-101_WashPump_DischargeFlange_Bolts_04",
+      "bbox": [
+        -40.014,
+        1.992,
+        8.222000000000001,
+        -39.986,
+        2.108,
+        8.25
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_027",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "P-101_WashPump_CouplingGuard",
+      "bbox": [
+        -40.26,
+        0.59,
+        8.85,
+        -39.74,
+        1.1099999999999999,
+        9.2
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_028",
+      "material": "MOTOR_IEC_BLUE",
+      "subtag": "P-101_WashPump_DriveMotor",
+      "bbox": [
+        -40.44,
+        0.41,
+        9.2,
+        -39.56,
+        1.29,
+        10.3
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_029",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -40.14,
+        2.0,
+        8.36,
+        -39.86,
+        6.8,
+        8.64
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_030",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -40.0,
+        6.66,
+        8.36,
+        -37.0,
+        6.9399999999999995,
+        8.64
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_031",
+      "material": "BRINE_WATER_BLUE",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        -37.14,
+        6.66,
+        -3.2,
+        -36.86,
+        6.9399999999999995,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_032",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -40.1792,
+        6.6208,
+        8.3208,
+        -39.8208,
+        6.9792,
+        8.6792
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_033",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -40.1792,
+        6.6208,
+        8.3208,
+        -39.8208,
+        6.9792,
+        8.6792
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_034",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -37.1792,
+        6.6208,
+        8.3208,
+        -36.8208,
+        6.9792,
+        8.6792
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_035",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        -37.1792,
+        6.6208,
+        8.3208,
+        -36.8208,
+        6.9792,
+        8.6792
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_036",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -40.266,
+        2.0,
+        8.234,
+        -39.734,
+        2.08,
+        8.766
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_037",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        -40.1652,
+        2.08,
+        8.3348,
+        -39.8348,
+        2.144,
+        8.6652
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_038",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -39.792100000000005,
+        1.992,
+        8.486,
+        -39.7641,
+        2.088,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_039",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -40.014,
+        1.992,
+        8.7079,
+        -39.986,
+        2.088,
+        8.735899999999999
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_040",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -40.2359,
+        1.992,
+        8.486,
+        -40.207899999999995,
+        2.088,
+        8.514
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_041",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -40.014,
+        1.992,
+        8.264100000000001,
+        -39.986,
+        2.088,
+        8.2921
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_042",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        -37.266,
+        6.534,
+        -3.24,
+        -36.734,
+        7.066,
+        -3.16
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_043",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        -36.7901,
+        6.788,
+        -3.246,
+        -36.7661,
+        6.811999999999999,
+        -3.1540000000000004
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_044",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        -37.012,
+        7.0099,
+        -3.246,
+        -36.988,
+        7.033899999999999,
+        -3.1540000000000004
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_045",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        -37.2339,
+        6.788,
+        -3.246,
+        -37.2099,
+        6.811999999999999,
+        -3.1540000000000004
+      ]
+    },
+    {
+      "body_name": "U200_Electri_Body_046",
+      "material": "WashWater_To_V101",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        -37.012,
+        6.5661000000000005,
+        -3.246,
+        -36.988,
+        6.5901,
+        -3.1540000000000004
+      ]
+    }
+  ]
+}

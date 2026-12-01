@@ -1,0 +1,437 @@
+{
+  "unit_id": "U400_Delayed_Coker_Twin",
+  "stem": "U400_Delayed_Coker_Twin_Complete",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_Complete.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_Complete.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant02_HeavyOil_FCC_Coker_Sweetening\\components\\U400_Delayed_Coker_Twin_Complete.glb",
+  "bodies": 32,
+  "vertices": 9658,
+  "faces": 9412,
+  "nodes": 30,
+  "bbox": [
+    5.0,
+    0.0,
+    -7.5,
+    23.5,
+    64.0,
+    1.5
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U400_Delayed_Body_001",
+      "material": "SIEMENS_PLINTH_RAL7022",
+      "subtag": "Coker_Deck_10m",
+      "bbox": [
+        5.0,
+        0.0,
+        -7.5,
+        23.5,
+        10.0,
+        1.5
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_002",
+      "material": "SS316L_POLISHED",
+      "subtag": "D-202A_Coker_Active_Shell",
+      "bbox": [
+        5.7,
+        10.5,
+        -6.8,
+        13.3,
+        36.0,
+        0.7999999999999998
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_003",
+      "material": "SS316L_POLISHED",
+      "subtag": "D-202A_Coker_Active_TopHead",
+      "bbox": [
+        5.7,
+        36.0,
+        -6.8,
+        13.3,
+        37.9,
+        0.7999999999999998
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_004",
+      "material": "SS316L_POLISHED",
+      "subtag": "D-202A_Coker_Active_BotHead",
+      "bbox": [
+        5.7,
+        8.6,
+        -6.8,
+        13.3,
+        10.5,
+        0.7999999999999998
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_005",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202A_Coker_Active_OvhdNozzle",
+      "bbox": [
+        9.05,
+        37.75,
+        -3.45,
+        9.95,
+        39.61,
+        -2.55
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_006",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202A_Coker_Active_PSV_Inlet",
+      "bbox": [
+        7.646,
+        37.33,
+        -3.714,
+        7.934,
+        37.842,
+        -3.4259999999999997
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_007",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202A_Coker_Active_PSV_InletFlange",
+      "bbox": [
+        7.502,
+        37.33,
+        -3.8579999999999997,
+        8.078,
+        37.458,
+        -3.282
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_008",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202A_Coker_Active_PSV_InletFlange_Neck",
+      "bbox": [
+        7.62008,
+        37.458,
+        -3.7399199999999997,
+        7.95992,
+        37.5604,
+        -3.40008
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_009",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202A_Coker_Active_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        8.0136,
+        37.321999999999996,
+        -3.5839999999999996,
+        8.041599999999999,
+        37.466,
+        -3.556
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_010",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202A_Coker_Active_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        7.776,
+        37.321999999999996,
+        -3.3463999999999996,
+        7.804,
+        37.466,
+        -3.3184
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_011",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202A_Coker_Active_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        7.5384,
+        37.321999999999996,
+        -3.5839999999999996,
+        7.566400000000001,
+        37.466,
+        -3.556
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_012",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202A_Coker_Active_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        7.776,
+        37.321999999999996,
+        -3.8215999999999997,
+        7.804,
+        37.466,
+        -3.7936
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_013",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "D-202A_Coker_Active_PSV_Body",
+      "bbox": [
+        7.5308,
+        37.842,
+        -3.8291999999999997,
+        8.0492,
+        38.418,
+        -3.3108
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_014",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "D-202A_Coker_Active_PSV_Bonnet",
+      "bbox": [
+        7.5884,
+        38.418,
+        -3.7716,
+        7.9916,
+        39.122,
+        -3.3684
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_015",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202A_Coker_Active_PSV_Outlet",
+      "bbox": [
+        7.79,
+        37.870799999999996,
+        -3.746,
+        8.494,
+        38.2228,
+        -3.3939999999999997
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_016",
+      "material": "COKE_CARBON_BLACK",
+      "subtag": "Green_PetCoke_Bed",
+      "bbox": [
+        6.05,
+        11.2,
+        -6.45,
+        12.95,
+        27.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_017",
+      "material": "SS316L_POLISHED",
+      "subtag": "D-202B_Coker_Cutting_Shell",
+      "bbox": [
+        15.2,
+        10.5,
+        -6.8,
+        22.8,
+        36.0,
+        0.7999999999999998
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_018",
+      "material": "SS316L_POLISHED",
+      "subtag": "D-202B_Coker_Cutting_TopHead",
+      "bbox": [
+        15.2,
+        36.0,
+        -6.8,
+        22.8,
+        37.9,
+        0.7999999999999998
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_019",
+      "material": "SS316L_POLISHED",
+      "subtag": "D-202B_Coker_Cutting_BotHead",
+      "bbox": [
+        15.2,
+        8.6,
+        -6.8,
+        22.8,
+        10.5,
+        0.7999999999999998
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_020",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202B_Coker_Cutting_OvhdNozzle",
+      "bbox": [
+        18.55,
+        37.75,
+        -3.45,
+        19.45,
+        39.61,
+        -2.55
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_021",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202B_Coker_Cutting_PSV_Inlet",
+      "bbox": [
+        17.146,
+        37.33,
+        -3.714,
+        17.433999999999997,
+        37.842,
+        -3.4259999999999997
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_022",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202B_Coker_Cutting_PSV_InletFlange",
+      "bbox": [
+        17.002,
+        37.33,
+        -3.8579999999999997,
+        17.578,
+        37.458,
+        -3.282
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_023",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202B_Coker_Cutting_PSV_InletFlange_Neck",
+      "bbox": [
+        17.120079999999998,
+        37.458,
+        -3.7399199999999997,
+        17.45992,
+        37.5604,
+        -3.40008
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_024",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202B_Coker_Cutting_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        17.5136,
+        37.321999999999996,
+        -3.5839999999999996,
+        17.5416,
+        37.466,
+        -3.556
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_025",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202B_Coker_Cutting_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        17.276,
+        37.321999999999996,
+        -3.3463999999999996,
+        17.304,
+        37.466,
+        -3.3184
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_026",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202B_Coker_Cutting_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        17.0384,
+        37.321999999999996,
+        -3.5839999999999996,
+        17.066399999999998,
+        37.466,
+        -3.556
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_027",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202B_Coker_Cutting_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        17.276,
+        37.321999999999996,
+        -3.8215999999999997,
+        17.304,
+        37.466,
+        -3.7936
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_028",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "D-202B_Coker_Cutting_PSV_Body",
+      "bbox": [
+        17.0308,
+        37.842,
+        -3.8291999999999997,
+        17.5492,
+        38.418,
+        -3.3108
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_029",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "D-202B_Coker_Cutting_PSV_Bonnet",
+      "bbox": [
+        17.0884,
+        38.418,
+        -3.7716,
+        17.4916,
+        39.122,
+        -3.3684
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "D-202B_Coker_Cutting_PSV_Outlet",
+      "bbox": [
+        17.29,
+        37.870799999999996,
+        -3.746,
+        17.994,
+        38.2228,
+        -3.3939999999999997
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_031",
+      "material": "SAFETY_YELLOW_OSHA",
+      "subtag": "Decoking_Derrick_26m",
+      "bbox": [
+        17.5,
+        39.2,
+        -4.5,
+        20.5,
+        64.0,
+        -1.5
+      ]
+    },
+    {
+      "body_name": "U400_Delayed_Body_032",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Hydro_Jet_Lance",
+      "bbox": [
+        18.78,
+        16.0,
+        -3.22,
+        19.22,
+        63.5,
+        -2.78
+      ]
+    }
+  ]
+}

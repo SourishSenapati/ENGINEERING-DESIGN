@@ -1,0 +1,1763 @@
+{
+  "unit_id": "U500_CokeOven_FischerTropsch",
+  "stem": "U500_CokeOven_FischerTropsch_HalfCut",
+  "sldprt": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_HalfCut.SLDPRT",
+  "step": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_HalfCut.STEP",
+  "glb": "d:\\CompeteEnginner\\models_3d\\ct2_end_to_end_plants\\CT2_Plant04_Petrochemicals_Cracker_FT_Polymers\\components\\U500_CokeOven_FischerTropsch_HalfCut.glb",
+  "bodies": 134,
+  "vertices": 21198,
+  "faces": 18564,
+  "nodes": 101,
+  "bbox": [
+    6.0,
+    0.0,
+    -6.0,
+    22.29199981689453,
+    28.087600708007812,
+    10.067999839782715
+  ],
+  "body_ledger": [
+    {
+      "body_name": "U500_CokeOve_Body_001",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-402_CokeOven_Floor",
+      "bbox": [
+        6.0,
+        0.5,
+        -6.0,
+        16.0,
+        0.85,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_002",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-402_CokeOven_Roof",
+      "bbox": [
+        6.0,
+        9.15,
+        -6.0,
+        16.0,
+        9.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_003",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-402_CokeOven_BackWall",
+      "bbox": [
+        6.0,
+        0.5,
+        -6.0,
+        16.0,
+        9.5,
+        -5.65
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_004",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-402_CokeOven_LeftWall",
+      "bbox": [
+        6.0,
+        0.5,
+        -6.0,
+        6.35,
+        9.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_005",
+      "material": "REFRACTORY_BRICK",
+      "subtag": "F-402_CokeOven_RightWall",
+      "bbox": [
+        15.65,
+        0.5,
+        -6.0,
+        16.0,
+        9.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_006",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-402_CokeOven_CutL",
+      "bbox": [
+        6.0,
+        0.5,
+        -3.1575,
+        6.35,
+        9.5,
+        -2.8425
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_007",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "F-402_CokeOven_CutR",
+      "bbox": [
+        15.65,
+        0.5,
+        -3.1575,
+        16.0,
+        9.5,
+        -2.8425
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_008",
+      "material": "COKE_CARBON_BLACK",
+      "subtag": "Coke_Charge_Bed",
+      "bbox": [
+        8.8,
+        1.0,
+        -5.2,
+        13.2,
+        6.2,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_009",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-405_FT_Arge_Skirt",
+      "bbox": [
+        18.932,
+        0.0,
+        -4.568,
+        22.068,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_010",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-405_FT_Arge_Skirt_CutEdgeR",
+      "bbox": [
+        21.908,
+        0.0,
+        -3.072,
+        22.068,
+        2.5,
+        -2.928
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_011",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-405_FT_Arge_Skirt_CutEdgeL",
+      "bbox": [
+        18.932,
+        0.0,
+        -3.072,
+        19.092,
+        2.5,
+        -2.928
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_012",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_BaseRing",
+      "bbox": [
+        18.708,
+        0.05,
+        -4.792,
+        22.292,
+        0.178,
+        -1.2079999999999997
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_013",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_BaseRing_Neck",
+      "bbox": [
+        18.8008,
+        0.178,
+        -4.6992,
+        22.1992,
+        0.2804,
+        -1.3008
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_014",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_Shell",
+      "bbox": [
+        18.9,
+        2.5,
+        -4.6,
+        22.1,
+        17.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_015",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-405_FT_Arge_Shell_CutEdgeR",
+      "bbox": [
+        22.012,
+        2.5,
+        -3.0396,
+        22.1,
+        17.5,
+        -2.9604
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_016",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-405_FT_Arge_Shell_CutEdgeL",
+      "bbox": [
+        18.9,
+        2.5,
+        -3.0396,
+        18.988,
+        17.5,
+        -2.9604
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_017",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_TopHead_T1",
+      "bbox": [
+        18.9,
+        17.5,
+        -4.6,
+        22.1,
+        17.633333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_018",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_TopHead_T2",
+      "bbox": [
+        18.95451867793749,
+        17.633333333333333,
+        -4.54548132206251,
+        22.04548132206251,
+        17.766666666666666,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_019",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_TopHead_T3",
+      "bbox": [
+        19.1143593539449,
+        17.766666666666666,
+        -4.385640646055102,
+        21.8856406460551,
+        17.9,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_020",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_TopHead_T4",
+      "bbox": [
+        19.368629150101523,
+        17.9,
+        -4.1313708498984765,
+        21.631370849898477,
+        18.033333333333335,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_021",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_TopHead_T5",
+      "bbox": [
+        19.7,
+        18.033333333333335,
+        -3.8000000000000003,
+        21.3,
+        18.166666666666668,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_022",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_TopHead_T6",
+      "bbox": [
+        20.085889527835967,
+        18.166666666666668,
+        -3.414110472164033,
+        20.914110472164033,
+        18.3,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_023",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_BotHead_T1",
+      "bbox": [
+        18.9,
+        2.3666666666666667,
+        -4.6,
+        22.1,
+        2.5,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_024",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_BotHead_T2",
+      "bbox": [
+        18.95451867793749,
+        2.2333333333333334,
+        -4.54548132206251,
+        22.04548132206251,
+        2.3666666666666667,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_025",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_BotHead_T3",
+      "bbox": [
+        19.1143593539449,
+        2.1,
+        -4.385640646055102,
+        21.8856406460551,
+        2.2333333333333334,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_026",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_BotHead_T4",
+      "bbox": [
+        19.368629150101523,
+        1.9666666666666668,
+        -4.1313708498984765,
+        21.631370849898477,
+        2.1,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_027",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_BotHead_T5",
+      "bbox": [
+        19.7,
+        1.8333333333333333,
+        -3.8000000000000003,
+        21.3,
+        1.9666666666666668,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_028",
+      "material": "SS316L_POLISHED",
+      "subtag": "R-405_FT_Arge_BotHead_T6",
+      "bbox": [
+        20.085889527835967,
+        1.7,
+        -3.414110472164033,
+        20.914110472164033,
+        1.8333333333333333,
+        -3.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_029",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_OvhdNozzle",
+      "bbox": [
+        20.116,
+        18.150000000000002,
+        -3.384,
+        20.884,
+        19.1,
+        -2.616
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_030",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_PSV_Inlet",
+      "bbox": [
+        19.6792,
+        18.06,
+        -3.3408,
+        19.8808,
+        18.4184,
+        -3.1392
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_031",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_PSV_InletFlange",
+      "bbox": [
+        19.578400000000002,
+        18.06,
+        -3.4416,
+        19.9816,
+        18.1496,
+        -3.0384
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_032",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_PSV_InletFlange_Neck",
+      "bbox": [
+        19.661056000000002,
+        18.1496,
+        -3.358944,
+        19.898944,
+        18.22128,
+        -3.1210560000000003
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_033",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        19.93232,
+        18.052,
+        -3.254,
+        19.96032,
+        18.1576,
+        -3.2260000000000004
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_034",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        19.766000000000002,
+        18.052,
+        -3.08768,
+        19.794,
+        18.1576,
+        -3.0596800000000006
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_035",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        19.599680000000003,
+        18.052,
+        -3.254,
+        19.62768,
+        18.1576,
+        -3.2260000000000004
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_036",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        19.766000000000002,
+        18.052,
+        -3.42032,
+        19.794,
+        18.1576,
+        -3.3923200000000002
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_037",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-405_FT_Arge_PSV_Body",
+      "bbox": [
+        19.598560000000003,
+        18.4184,
+        -3.42144,
+        19.96144,
+        18.8216,
+        -3.0585600000000004
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_038",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-405_FT_Arge_PSV_Bonnet",
+      "bbox": [
+        19.63888,
+        18.8216,
+        -3.38112,
+        19.921120000000002,
+        19.3144,
+        -3.0988800000000003
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_039",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-405_FT_Arge_PSV_Outlet",
+      "bbox": [
+        19.78,
+        18.43856,
+        -3.3632000000000004,
+        20.2728,
+        18.68496,
+        -3.1168
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_040",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "Arge_CoFe_Tube_-0.65",
+      "bbox": [
+        19.69,
+        4.0,
+        -3.16,
+        20.01,
+        15.8,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_041",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "Arge_CoFe_Tube_+0.00",
+      "bbox": [
+        20.34,
+        4.0,
+        -3.16,
+        20.66,
+        15.8,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_042",
+      "material": "CATALYST_PT_GOLD",
+      "subtag": "Arge_CoFe_Tube_+0.65",
+      "bbox": [
+        20.99,
+        4.0,
+        -3.16,
+        21.31,
+        15.8,
+        -2.84
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_043",
+      "material": "STRUCTURAL_SLATE_IS800",
+      "subtag": "R-406_FT_Synthol_Skirt",
+      "bbox": [
+        14.628,
+        0.0,
+        7.128,
+        17.372,
+        2.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_044",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-406_FT_Synthol_Skirt_CutEdgeR",
+      "bbox": [
+        17.232,
+        0.0,
+        8.437,
+        17.372,
+        2.5,
+        8.563
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_045",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-406_FT_Synthol_Skirt_CutEdgeL",
+      "bbox": [
+        14.628,
+        0.0,
+        8.437,
+        14.768,
+        2.5,
+        8.563
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_046",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_BaseRing",
+      "bbox": [
+        14.432,
+        0.05,
+        6.932,
+        17.568,
+        0.16999999999999998,
+        10.068
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_047",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_BaseRing_Neck",
+      "bbox": [
+        14.5132,
+        0.16999999999999998,
+        7.0132,
+        17.4868,
+        0.266,
+        9.9868
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_048",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_Shell",
+      "bbox": [
+        14.6,
+        2.5,
+        7.1,
+        17.4,
+        26.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_049",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-406_FT_Synthol_Shell_CutEdgeR",
+      "bbox": [
+        17.32,
+        2.5,
+        8.464,
+        17.4,
+        26.5,
+        8.536
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_050",
+      "material": "SECTION_CUT_EDGE",
+      "subtag": "R-406_FT_Synthol_Shell_CutEdgeL",
+      "bbox": [
+        14.6,
+        2.5,
+        8.464,
+        14.68,
+        26.5,
+        8.536
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_051",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_TopHead_T1",
+      "bbox": [
+        14.6,
+        26.5,
+        7.1,
+        17.4,
+        26.616666666666667,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_052",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_TopHead_T2",
+      "bbox": [
+        14.647703843195304,
+        26.616666666666667,
+        7.147703843195305,
+        17.352296156804695,
+        26.733333333333334,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_053",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_TopHead_T3",
+      "bbox": [
+        14.787564434701785,
+        26.733333333333334,
+        7.287564434701785,
+        17.212435565298215,
+        26.85,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_054",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_TopHead_T4",
+      "bbox": [
+        15.010050506338834,
+        26.85,
+        7.510050506338834,
+        16.989949493661168,
+        26.966666666666665,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_055",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_TopHead_T5",
+      "bbox": [
+        15.3,
+        26.966666666666665,
+        7.8,
+        16.7,
+        27.083333333333332,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_056",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_TopHead_T6",
+      "bbox": [
+        15.63765333685647,
+        27.083333333333332,
+        8.13765333685647,
+        16.36234666314353,
+        27.2,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_057",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_BotHead_T1",
+      "bbox": [
+        14.6,
+        2.3833333333333333,
+        7.1,
+        17.4,
+        2.5,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_058",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_BotHead_T2",
+      "bbox": [
+        14.647703843195304,
+        2.2666666666666666,
+        7.147703843195305,
+        17.352296156804695,
+        2.3833333333333333,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_059",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_BotHead_T3",
+      "bbox": [
+        14.787564434701785,
+        2.15,
+        7.287564434701785,
+        17.212435565298215,
+        2.2666666666666666,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_060",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_BotHead_T4",
+      "bbox": [
+        15.010050506338834,
+        2.033333333333333,
+        7.510050506338834,
+        16.989949493661168,
+        2.15,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_061",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_BotHead_T5",
+      "bbox": [
+        15.3,
+        1.9166666666666665,
+        7.8,
+        16.7,
+        2.033333333333333,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_062",
+      "material": "PIPING_N2_AMBER",
+      "subtag": "R-406_FT_Synthol_BotHead_T6",
+      "bbox": [
+        15.63765333685647,
+        1.8,
+        8.13765333685647,
+        16.36234666314353,
+        1.9166666666666665,
+        8.5
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_063",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_OvhdNozzle",
+      "bbox": [
+        15.664,
+        27.05,
+        8.164,
+        16.336,
+        28.0,
+        8.836
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_064",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_PSV_Inlet",
+      "bbox": [
+        15.281799999999999,
+        26.99,
+        8.201799999999999,
+        15.4582,
+        27.3036,
+        8.3782
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_065",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_PSV_InletFlange",
+      "bbox": [
+        15.1936,
+        26.99,
+        8.1136,
+        15.546399999999998,
+        27.068399999999997,
+        8.466399999999998
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_066",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_PSV_InletFlange_Neck",
+      "bbox": [
+        15.265924,
+        27.068399999999997,
+        8.185924,
+        15.474075999999998,
+        27.131119999999996,
+        8.394075999999998
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_067",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_PSV_InletFlange_Bolts_01",
+      "bbox": [
+        15.50153,
+        26.982,
+        8.276,
+        15.52953,
+        27.076399999999996,
+        8.303999999999998
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_068",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_PSV_InletFlange_Bolts_02",
+      "bbox": [
+        15.356,
+        26.982,
+        8.42153,
+        15.383999999999999,
+        27.076399999999996,
+        8.44953
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_069",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_PSV_InletFlange_Bolts_03",
+      "bbox": [
+        15.210469999999999,
+        26.982,
+        8.276,
+        15.238469999999998,
+        27.076399999999996,
+        8.303999999999998
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_070",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_PSV_InletFlange_Bolts_04",
+      "bbox": [
+        15.356,
+        26.982,
+        8.130469999999999,
+        15.383999999999999,
+        27.076399999999996,
+        8.158469999999998
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_071",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-406_FT_Synthol_PSV_Body",
+      "bbox": [
+        15.21124,
+        27.3036,
+        8.13124,
+        15.528759999999998,
+        27.656399999999998,
+        8.448759999999998
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_072",
+      "material": "SAFETY_RED_VALVE",
+      "subtag": "R-406_FT_Synthol_PSV_Bonnet",
+      "bbox": [
+        15.246519999999999,
+        27.656399999999998,
+        8.166519999999998,
+        15.49348,
+        28.0876,
+        8.41348
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_073",
+      "material": "FLANGE_FORGED_SS",
+      "subtag": "R-406_FT_Synthol_PSV_Outlet",
+      "bbox": [
+        15.37,
+        27.321239999999996,
+        8.1822,
+        15.8012,
+        27.536839999999998,
+        8.397799999999998
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_074",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        10.78,
+        9.5,
+        -3.22,
+        11.22,
+        12.0,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_075",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        11.0,
+        11.78,
+        -3.22,
+        18.9,
+        12.22,
+        -2.78
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_076",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        10.7184,
+        11.7184,
+        -3.2816,
+        11.2816,
+        12.2816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_077",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        10.7184,
+        11.7184,
+        -3.2816,
+        11.2816,
+        12.2816,
+        -2.7184
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_078",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        10.582,
+        9.5,
+        -3.418,
+        11.418,
+        9.5924,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_079",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        10.7404,
+        9.5924,
+        -3.2596,
+        11.2596,
+        9.666319999999999,
+        -2.7404
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_080",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        11.334700000000002,
+        9.492,
+        -3.014,
+        11.3627,
+        9.600399999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_081",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        11.160350000000001,
+        9.492,
+        -2.712016941700366,
+        11.18835,
+        9.600399999999999,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_082",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        10.81165,
+        9.492,
+        -2.712016941700366,
+        10.839649999999999,
+        9.600399999999999,
+        -2.6840169417003663
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_083",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        10.6373,
+        9.492,
+        -3.014,
+        10.665299999999998,
+        9.600399999999999,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_084",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        10.81165,
+        9.492,
+        -3.3159830582996337,
+        10.839649999999999,
+        9.600399999999999,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_085",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        11.160350000000001,
+        9.492,
+        -3.3159830582996337,
+        11.18835,
+        9.600399999999999,
+        -3.287983058299634
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_086",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        18.8538,
+        11.582,
+        -3.418,
+        18.946199999999997,
+        12.418,
+        -2.582
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_087",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        18.8478,
+        11.988,
+        -2.6633,
+        18.952199999999998,
+        12.012,
+        -2.6393
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_088",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        18.8478,
+        12.289983058299633,
+        -2.83765,
+        18.952199999999998,
+        12.313983058299634,
+        -2.81365
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_089",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        18.8478,
+        12.289983058299633,
+        -3.18635,
+        18.952199999999998,
+        12.313983058299634,
+        -3.16235
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_090",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        18.8478,
+        11.988,
+        -3.3607,
+        18.952199999999998,
+        12.012,
+        -3.3367
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_091",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        18.8478,
+        11.686016941700366,
+        -3.18635,
+        18.952199999999998,
+        11.710016941700367,
+        -3.16235
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_092",
+      "material": "CokeSyngas_To_Arge",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        18.8478,
+        11.686016941700366,
+        -2.83765,
+        18.952199999999998,
+        11.710016941700367,
+        -2.81365
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_093",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        10.78,
+        7.5,
+        -0.22,
+        11.22,
+        14.0,
+        0.22
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_094",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        10.78,
+        13.78,
+        0.0,
+        11.22,
+        14.22,
+        4.0
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_095",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        11.0,
+        13.78,
+        3.78,
+        16.0,
+        14.22,
+        4.22
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_096",
+      "material": "PIPING_DI_CYAN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        15.78,
+        13.78,
+        4.0,
+        16.22,
+        14.22,
+        7.1
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_097",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        10.7184,
+        13.7184,
+        -0.2816,
+        11.2816,
+        14.2816,
+        0.2816
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_098",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        10.7184,
+        13.7184,
+        -0.2816,
+        11.2816,
+        14.2816,
+        0.2816
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_099",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        10.7184,
+        13.7184,
+        3.7184,
+        11.2816,
+        14.2816,
+        4.2816
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_100",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        10.7184,
+        13.7184,
+        3.7184,
+        11.2816,
+        14.2816,
+        4.2816
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_101",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        15.7184,
+        13.7184,
+        3.7184,
+        16.2816,
+        14.2816,
+        4.2816
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_102",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_Elbow",
+      "bbox": [
+        15.7184,
+        13.7184,
+        3.7184,
+        16.2816,
+        14.2816,
+        4.2816
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_103",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        10.582,
+        7.5,
+        -0.418,
+        11.418,
+        7.5924,
+        0.418
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_104",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        10.7404,
+        7.5924,
+        -0.2596,
+        11.2596,
+        7.66632,
+        0.2596
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_105",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        11.334700000000002,
+        7.492,
+        -0.014,
+        11.3627,
+        7.6004,
+        0.014
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_106",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        11.160350000000001,
+        7.492,
+        0.2879830582996337,
+        11.18835,
+        7.6004,
+        0.31598305829963375
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_107",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        10.81165,
+        7.492,
+        0.2879830582996338,
+        10.839649999999999,
+        7.6004,
+        0.3159830582996338
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_108",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        10.6373,
+        7.492,
+        -0.013999999999999957,
+        10.665299999999998,
+        7.6004,
+        0.014000000000000044
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_109",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        10.81165,
+        7.492,
+        -0.31598305829963375,
+        10.839649999999999,
+        7.6004,
+        -0.2879830582996337
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_110",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        11.160350000000001,
+        7.492,
+        -0.31598305829963375,
+        11.18835,
+        7.6004,
+        -0.2879830582996337
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_111",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        15.582,
+        13.582,
+        7.0538,
+        16.418,
+        14.418,
+        7.146199999999999
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_112",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        16.3367,
+        13.988,
+        7.0478,
+        16.3607,
+        14.012,
+        7.1522
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_113",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        16.16235,
+        14.289983058299633,
+        7.0478,
+        16.18635,
+        14.313983058299634,
+        7.1522
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_114",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        15.813649999999999,
+        14.289983058299633,
+        7.0478,
+        15.83765,
+        14.313983058299634,
+        7.1522
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_115",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        15.639299999999999,
+        13.988,
+        7.0478,
+        15.6633,
+        14.012,
+        7.1522
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_116",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        15.813649999999999,
+        13.686016941700366,
+        7.0478,
+        15.83765,
+        13.710016941700367,
+        7.1522
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_117",
+      "material": "CokeSyngas_To_Synthol",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        16.16235,
+        13.686016941700366,
+        7.0478,
+        16.18635,
+        13.710016941700367,
+        7.1522
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_118",
+      "material": "PRODUCT_GREEN",
+      "subtag": "Process_Pipe",
+      "bbox": [
+        20.32,
+        19.1,
+        -3.18,
+        20.68,
+        20.5,
+        -2.82
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_119",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        20.158,
+        19.1,
+        -3.342,
+        20.842,
+        19.18,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_120",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        20.2876,
+        19.18,
+        -3.2124,
+        20.7124,
+        19.244,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_121",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        20.7713,
+        19.092000000000002,
+        -3.014,
+        20.7993,
+        19.188,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_122",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        20.62865,
+        19.092000000000002,
+        -2.7669229523002996,
+        20.65665,
+        19.188,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_123",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        20.34335,
+        19.092000000000002,
+        -2.7669229523002996,
+        20.37135,
+        19.188,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_124",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        20.2007,
+        19.092000000000002,
+        -3.014,
+        20.2287,
+        19.188,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_125",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        20.34335,
+        19.092000000000002,
+        -3.2610770476997,
+        20.37135,
+        19.188,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_126",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        20.62865,
+        19.092000000000002,
+        -3.2610770476997,
+        20.65665,
+        19.188,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_127",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange",
+      "bbox": [
+        20.158,
+        20.42,
+        -3.342,
+        20.842,
+        20.5,
+        -2.658
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_128",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Neck",
+      "bbox": [
+        20.2876,
+        20.356,
+        -3.2124,
+        20.7124,
+        20.42,
+        -2.7876
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_129",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_01",
+      "bbox": [
+        20.7713,
+        20.412000000000003,
+        -3.014,
+        20.7993,
+        20.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_130",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_02",
+      "bbox": [
+        20.62865,
+        20.412000000000003,
+        -2.7669229523002996,
+        20.65665,
+        20.508,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_131",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_03",
+      "bbox": [
+        20.34335,
+        20.412000000000003,
+        -2.7669229523002996,
+        20.37135,
+        20.508,
+        -2.7389229523003
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_132",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_04",
+      "bbox": [
+        20.2007,
+        20.412000000000003,
+        -3.014,
+        20.2287,
+        20.508,
+        -2.986
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_133",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_05",
+      "bbox": [
+        20.34335,
+        20.412000000000003,
+        -3.2610770476997,
+        20.37135,
+        20.508,
+        -3.2330770476997004
+      ]
+    },
+    {
+      "body_name": "U500_CokeOve_Body_134",
+      "material": "BL_OUT_FTWax",
+      "subtag": "Process_Pipe_TermFlange_Bolts_06",
+      "bbox": [
+        20.62865,
+        20.412000000000003,
+        -3.2610770476997,
+        20.65665,
+        20.508,
+        -3.2330770476997004
+      ]
+    }
+  ]
+}
